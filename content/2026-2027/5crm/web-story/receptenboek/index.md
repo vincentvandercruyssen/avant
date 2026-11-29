@@ -26,8 +26,11 @@ indieningen:
         gewicht: 1
         criterium: "De opdrachtvoorschriften en bestandsconventies toepassen voor het onderzoeksdocument (VoornaamA_Receptenboek-Onderzoek.pdf)."
       - code: "CRS02"
-        gewicht: 1
+        gewicht: 2
         criterium: "Drie culinaire websites doelgericht onderzoeken op navigatie, structuur en benodigde semantische elementen."
+      - code: "04.01"
+        gewicht: 1
+        criterium: "Het voorbereidingsdocument overzichtelijk opmaken met duidelijke titels, lijsten en verzorgde tekst (zonder kopieerrestanten) en correct exporteren als PDF of ODT."
       - code: "CRS20"
         gewicht: 1
         criterium: "Teksten, ingrediënten, bereidingsstappen en rechtenvrije beeldassets ordelijk verzamelen en bundelen."

@@ -45,3 +45,28 @@
 * **CRS24:** Een overzichtelijk UI/UX-wireframe uittekenen met de centrale mascotte, interactieve knoppen en pop-up lay-out.
 * **CRS04:** Inhoudsdocument, wireframes en bronvermelding ordelijk bijhouden in `01_voorbereiding/` op de OneDrive-vakmap.
 * **GEC01:** De tussentijdse deadline en inleverafspraken voor de voorbereiding stipt naleven.
+
+## Les 3 30/11/2026 (Web)
+
+### Infographic: Voorbereiding inhoud afwerken, klikbaar wireframe
+
+### Lesverloop & inhoud
+1. **Afronding en indiening voorbereiding:**
+   * Vervolledigen van de zes kernpunten, doelgroepgerichte formulering en bronvermelding in `VoornaamA_Infographic-Voorbereiding.pdf`.
+   * Bewaren in `VoornaamA_Infographic/01_voorbereiding/` en indienen via Smartschool (10u00).
+2. **Klassikale demo wireframe en prototype:**
+   * Bespreken van het voorbeeldwireframe in grijstinten op `1440 × 900 px` met geordende laaggroepen.
+   * Klikbare koppelingen tussen beginscherm, pop-upvenster en sluitknop in Adobe XD.
+3. **Uitwerking UI/UX-wireframe:**
+   * Uittekenen van het beginscherm met titel- en sloganzone, centraal canvas, mascottekader en zes icoonknoppen.
+   * Uitwerken van het pop-upscherm met verduisterde achtergrond, titelzone, sluitknop, tekstblok, media-placeholder en eventuele actieknop.
+4. **Prototype en oplevering:**
+   * Verbinden van de icoonknoppen met het pop-upscherm en de sluitknop terug naar het beginscherm, gevolgd door een kliktest.
+   * Bewaren als `VoornaamA_Infographic-Wireframe.xd` in `VoornaamA_Infographic/01_voorbereiding/` en indienen via Smartschool.
+
+### Leerplandoelen
+* **CRS01:** Productievereisten en bestandsnaamgeving toepassen voor het voorbereidingsdocument (`VoornaamA_Infographic-Voorbereiding.pdf`) en het wireframe (`VoornaamA_Infographic-Wireframe.xd`).
+* **CRS25:** De verzamelde inhoud en oplossingen helder en doelgroepgericht formuleren voor kinderen en jongeren.
+* **CRS24:** Een overzichtelijk en klikbaar UI/UX-wireframe uitwerken met de centrale mascotte, interactieve knoppen en pop-up lay-out.
+* **CRS04:** Voorbereidingsdocument en Adobe XD-wireframe ordelijk bewaren in `VoornaamA_Infographic/01_voorbereiding/` op de OneDrive-vakmap.
+* **GEC01:** De tussentijdse deadlines en inleverafspraken voor voorbereiding en wireframe stipt naleven.

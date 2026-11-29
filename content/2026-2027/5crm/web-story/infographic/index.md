@@ -124,10 +124,12 @@ Werk op een desktop-artboard van **`1440 px` breed** (start op `900 px` hoog, vr
 2. **Scherm 2, Hoofdpagina met geopende pop-up:**
    * Toon hetzelfde scherm op het moment dat een icoonknop is aangetikt en geef visueel aan hoe de pop-up functioneert (de pop-up opent als een venster boven op de hoofdpagina terwijl de achtergrond licht verduistert, via de sluitknop keert de bezoeker terug naar het beginscherm).
    * Teken de vaste indeling binnen het pop-upvenster: titelzone, sluitknop (`×`), tekstblok, placeholder voor een afbeelding of video-embed en een eventuele actieknop.
+3. **Prototype (klikbare werking):**
+   * Schakel in Adobe XD over naar het tabblad **Prototype**. Verbind de icoonknoppen met **Scherm 2**, en koppel de sluitknop (`×`) terug naar **Scherm 1**.
 
-> **Optioneel: Interactieve werking toevoegen.** Wil je het wireframe al klikbaar testen? Schakel in Adobe XD over naar het tabblad **Prototype**. Verbind een icoonknop met **Scherm 2**, en koppel de sluitknop (`×`) opnieuw terug naar **Scherm 1**.
+![Voorbeeld interactief wireframe in Adobe XD Prototype](img/wireframe-prototype.png)
 
-Exporteer beide schermen samen als `VoornaamA_Infographic-Wireframe.pdf` en dien in via Smartschool.
+Bewaar het bestand als `VoornaamA_Infographic-Wireframe.xd` en dien in via Smartschool.
 
 ## Opdracht
 

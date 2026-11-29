@@ -3,7 +3,7 @@
   "version": "2.2.0",
   "assignmentId": "5crm-receptenboek",
   "classGroup": "5CRM",
-  "lastUpdated": "2026-11-26T13:59:26.768+01:00",
+  "lastUpdated": "2026-11-27T11:44:09.151+01:00",
   "submissions": {
     "onderzoek": {
       "id": "onderzoek",
@@ -13,7 +13,8 @@
       "criteriaWeights": {
         "13.01": 1,
         "CRS01": 1,
-        "CRS02": 1,
+        "CRS02": 2,
+        "04.01": 1,
         "CRS20": 1,
         "CRS04": 1,
         "GEC01": 1
@@ -33,7 +34,7 @@
             },
             {
               "code": "CRS02",
-              "gewicht": 1
+              "gewicht": 2
             }
           ]
         },
@@ -41,6 +42,10 @@
           "id": "4.4",
           "naam": "Release & presentatie",
           "criteria": [
+            {
+              "code": "04.01",
+              "gewicht": 1
+            },
             {
               "code": "CRS20",
               "gewicht": 1
@@ -65,6 +70,7 @@
       "evaluations": {
         "0b2d4d6f3a": {
           "criteriaLevels": {
+            "04.01": 3,
             "13.01": 3,
             "CRS01": 3,
             "CRS02": 2,
@@ -74,13 +80,14 @@
           },
           "feedback": "Je document is verzorgd opgebouwd rond de Italiaanse keuken, met een sterke inleiding en drie eigen websites die je overzichtelijk per site bespreekt. De beschrijvingen van lettertypes en kleuren mochten wel wat concreter. Bij de recepten ontbreken nog metadata zoals bereidingstijd en porties en korte teasers voor de startpagina, en bij het derde gerecht bleef telkens de knoptekst Markeer als gereed staan in de ingrediëntenlijst. Je bestandsnaam en tijdige pdf-indiening zijn in orde (een extra docx hoeft er niet bij), maar bewaar het document ook in OneDrive. Verder een goed vertrekpunt.",
           "scores": {
-            "4.1": 5.3,
-            "4.4": 4,
+            "4.1": 5,
+            "4.4": 5,
             "4.6": 4
           }
         },
         "539ecc3e56": {
           "criteriaLevels": {
+            "04.01": 3,
             "13.01": 3,
             "CRS01": 3,
             "CRS02": 3,
@@ -97,6 +104,7 @@
         },
         "60c8618064": {
           "criteriaLevels": {
+            "04.01": 2,
             "13.01": 2,
             "CRS01": 2,
             "CRS02": 1,
@@ -106,13 +114,14 @@
           },
           "feedback": "Je werkte een duidelijk sushithema uit met drie complete recepten, foto's, metadata, genummerde stappen en bronnen, en bewaarde het bestand proper in OneDrive. Voor het websiteonderzoek gebruikte je de drie voorbeeldwebsites uit de opdracht in plaats van drie eigen bronnen en je voegde ze samen per vraag. In de receptteksten bleven enkele kopieerrestanten staan zoals verwijzingen naar een video en losse trefwoorden als inleiding bij Nigiri, en korte teasers voor de startpagina ontbreken nog. Het document werd pas vijf dagen na de deadline ingediend via Te laat. Houd deadlines nauwkeuriger in het oog.",
           "scores": {
-            "4.1": 3.3,
+            "4.1": 3,
             "4.4": 4,
             "4.6": 3
           }
         },
         "7b34d9351e": {
           "criteriaLevels": {
+            "04.01": 2,
             "13.01": 2,
             "CRS01": 2,
             "CRS02": 2,
@@ -129,30 +138,32 @@
         },
         "8ab009875a": {
           "criteriaLevels": {
-            "13.01": 2,
+            "04.01": 2,
+            "13.01": 1,
             "CRS01": 2,
             "CRS02": 1,
-            "CRS04": 3,
+            "CRS04": 2,
             "CRS20": 1,
             "GEC01": 2
           },
-          "feedback": "Je koos een herkenbaar Surinaams thema en werkte de introductie en ingrediëntenlijsten met foto's proper uit. Voor het websiteonderzoek gebruikte je de drie voorbeeldwebsites uit de opdracht in plaats van drie eigen bronnen, en je nam de antwoorden samen in plaats van elke site apart te bespreken. Bij de drie recepten mankeren de bereidingsstappen en het aantal porties volledig, en ook de korte teasers voor de startpagina ontbreken nog. Je document stond netjes in OneDrive en was op tijd klaar, maar werd geüpload in de map voor wireframes in plaats van bij het onderzoek. Vul de ontbrekende bereidingsstappen aan zodat je alle inhoud klaar hebt voor je website.",
+          "feedback": "Je koos een herkenbaar Surinaams thema en werkte de introductie en ingrediëntenlijsten met foto's proper uit. Voor het websiteonderzoek gebruikte je de drie voorbeeldwebsites uit de opdracht in plaats van drie eigen bronnen, en je nam de antwoorden samen in plaats van elke site apart te bespreken. Bij de drie recepten ontbreken de bereidingsstappen en het aantal porties, en ook de korte teaserzinnen voor de startpagina ontbreken. Je document is ordelijk en stond tijdig in OneDrive, maar werd geüpload in de map voor wireframes in plaats van bij het onderzoek.",
           "scores": {
-            "4.1": 3.3,
-            "4.4": 2,
-            "4.6": 5
+            "4.1": 2.5,
+            "4.4": 3,
+            "4.6": 4
           }
         },
         "8ec556f315": {
           "criteriaLevels": {
-            "13.01": 1,
+            "04.01": 2,
+            "13.01": 2,
             "CRS01": 2,
             "CRS02": 0,
             "CRS04": 2,
             "CRS20": 2,
             "GEC01": 2
           },
-          "feedback": "Je bundelde drie volledige recepten met ingrediënten, genummerde stappen, een warme introductie en foto's. Het eigenlijke onderzoek naar drie concrete culinaire websites ontbreekt echter: het eerste deel bestaat uit algemene ontwerprichtlijnen zonder één benoemde website. Bij de recepten bleven ook onafgewerkte sjabloonteksten staan zoals [websitenaam] - [link] en de opmerking om de metadata te controleren. Je bestand was op tijd klaar, maar werd in de uploadmap voor wireframes geplaatst en staat zelf niet in je OneDrive-map. Lees gegenereerde tekst altijd kritisch na en werk opdrachten concreet vanuit echte voorbeelden uit.",
+          "feedback": "Je bundelde drie volledige recepten met ingrediënten, genummerde stappen, een warme introductie en foto's. Het eigenlijke onderzoek naar drie concrete culinaire websites ontbreekt echter: het eerste deel bestaat uit algemene ontwerprichtlijnen zonder één benoemde website. Bij de recepten bleven ook onafgewerkte sjabloonteksten staan zoals \"[websitenaam] - [link]\" en de opmerking \"(schatting, controleer met je bron)\". Je bestand was op tijd klaar, maar werd in de uploadmap voor wireframes geplaatst. Lees gegenereerde tekst altijd kritisch na en werk opdrachten concreet vanuit echte voorbeelden uit. De inhoudelijk voorbereiding zit wel goed.",
           "scores": {
             "4.1": 2,
             "4.4": 4,
@@ -161,6 +172,7 @@
         },
         "9a8226cc52": {
           "criteriaLevels": {
+            "04.01": 1,
             "13.01": 0,
             "CRS01": 1,
             "CRS02": 0,
@@ -170,13 +182,14 @@
           },
           "feedback": "Je verzamelde op tijd drie recepten met foto's en plaatste de beelden al in OneDrive. Het eigenlijke websiteonderzoek met de vijf vragen ontbreekt echter volledig. Ook de inhoud van de recepten is sterk onvolledig: er is geen thema, geen tekst voor de landingspagina, geen inleiding of portie-aanduiding per gerecht en geen enkele bereidingsstap. Daarnaast werd een docx-bestand ingediend in plaats van een pdf of odt. Lees de opdrachtvereisten grondig door voor je indient.",
           "scores": {
-            "4.1": 0.7,
+            "4.1": 0.5,
             "4.4": 2,
             "4.6": 5
           }
         },
         "bcfe83d392": {
           "criteriaLevels": {
+            "04.01": 2,
             "13.01": 2,
             "CRS01": 3,
             "CRS02": 3,
@@ -186,13 +199,14 @@
           },
           "feedback": "Je bekeek drie eigen culinaire websites kritisch en beschreef in eigen woorden wat er goed of minder goed werkt, inclusief reclame en ontbrekende hoeveelheden. Zet de vragen of tussentitels er de volgende keer bij en kijk kleine spelfouten na. Je Aziatische thema en de drie gerechten vormen een leuk geheel, maar de bereidingsstappen staan als opsommingstekens in plaats van genummerd, het sushirecept stopt na het koken van de rijst en de bereidingstijd van de rendang klopt niet. Je pdf had de juiste naam en was ruim op tijd, maar stond niet in OneDrive. Verder een goede voorbereiding.",
           "scores": {
-            "4.1": 5.3,
+            "4.1": 5.5,
             "4.4": 4,
             "4.6": 4
           }
         },
         "c8424a486b": {
           "criteriaLevels": {
+            "04.01": 3,
             "13.01": 3,
             "CRS01": 2,
             "CRS02": 2,
@@ -202,13 +216,14 @@
           },
           "feedback": "Je leverde een overzichtelijk en volledig voorbereidingsdocument af rond de Nigeriaanse keuken, inclusief doelgroep, hoofdtitel, teasers, drie uitgewerkte recepten en een persoonlijke bronvermelding. De bespreking van de drie eigen websites is netjes opgebouwd met een besluit, maar blijft op vlak van kleuren, lettertypes en kaartopbouw vrij algemeen. Let op de bestandsnaamgeving (geen spaties en de afgesproken benaming) en bewaar naast je afbeeldingen ook het onderzoeksdocument zelf in OneDrive. Verder een solide voorbereiding.",
           "scores": {
-            "4.1": 4.7,
+            "4.1": 4.5,
             "4.4": 6,
             "4.6": 5
           }
         },
         "d61daca6ab": {
           "criteriaLevels": {
+            "04.01": 3,
             "13.01": 2,
             "CRS01": 3,
             "CRS02": 2,
@@ -218,13 +233,14 @@
           },
           "feedback": "Je onderzocht drie eigen websites en beantwoordde de vijf vragen overzichtelijk per site, al blijven de observaties over receptkaarten en receptdetails vrij algemeen. De drie taartrecepten zijn compleet uitgewerkt met foto's, metadata, ingrediënten, genummerde stappen en bronnen. Een korte introductieparagraaf en teasers voor de landingspagina ontbreken nog, en in de bronlinks bleven enkele kopieerrestanten staan. Bewaar je onderzoeksdocument en beeldassets vanaf het begin ook in je OneDrive-vakmap. Verder is dit een degelijk vertrekpunt.",
           "scores": {
-            "4.1": 4.7,
-            "4.4": 4,
+            "4.1": 4.5,
+            "4.4": 5,
             "4.6": 4
           }
         },
         "dc2916b34a": {
           "criteriaLevels": {
+            "04.01": 1,
             "13.01": 2,
             "CRS01": 1,
             "CRS02": 2,
@@ -234,7 +250,7 @@
           },
           "feedback": "Je beantwoordde de vijf vragen kort en helder voor drie websites, al komen twee van de drie sites uit de gegeven voorbeeldlijst in plaats van eigen keuzes. De receptinhoud is nog onafgewerkt: er ontbreekt een centraal thema met teksten voor de startpagina, de ingrediëntenlijst van de entrecote staat er dubbel in, bij Torta de Laranja ontbreekt de titel en de bereidingstijd en bij Shakshuka zijn de stappen niet genummerd. Je leverde een docx-bestand in met een afwijkende naam in plaats van een pdf of odt, en de bestanden stonden niet in OneDrive. Werk je voorbereiding de volgende keer zorgvuldiger af.",
           "scores": {
-            "4.1": 3.3,
+            "4.1": 3.5,
             "4.4": 2,
             "4.6": 4
           }
