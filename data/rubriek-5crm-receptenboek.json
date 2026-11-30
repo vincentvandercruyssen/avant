@@ -3,7 +3,7 @@
   "version": "2.2.0",
   "assignmentId": "5crm-receptenboek",
   "classGroup": "5CRM",
-  "lastUpdated": "2026-11-27T11:44:09.151+01:00",
+  "lastUpdated": "2026-11-30T11:28:01.436+01:00",
   "submissions": {
     "onderzoek": {
       "id": "onderzoek",
@@ -227,15 +227,15 @@
             "13.01": 2,
             "CRS01": 3,
             "CRS02": 2,
-            "CRS04": 1,
+            "CRS04": 2,
             "CRS20": 2,
             "GEC01": 3
           },
-          "feedback": "Je onderzocht drie eigen websites en beantwoordde de vijf vragen overzichtelijk per site, al blijven de observaties over receptkaarten en receptdetails vrij algemeen. De drie taartrecepten zijn compleet uitgewerkt met foto's, metadata, ingrediënten, genummerde stappen en bronnen. Een korte introductieparagraaf en teasers voor de landingspagina ontbreken nog, en in de bronlinks bleven enkele kopieerrestanten staan. Bewaar je onderzoeksdocument en beeldassets vanaf het begin ook in je OneDrive-vakmap. Verder is dit een degelijk vertrekpunt.",
+          "feedback": "Je onderzocht en beantwoordde de vijf vragen overzichtelijk per site, enkele observaties blijven wat algemeen. De drie taartrecepten zijn compleet uitgewerkt. Een korte introductieparagraaf en teasers voor de landingspagina ontbreken nog, in de bronlinks bleven enkele kopieerrestanten staan. Een duidelijke titel en naamvermelding in het document ontbreken, verder is dit een zeer degelijk vertrekpunt.",
           "scores": {
             "4.1": 4.5,
             "4.4": 5,
-            "4.6": 4
+            "4.6": 5
           }
         },
         "dc2916b34a": {

@@ -18,7 +18,7 @@
 * **CRS01:** De productievereisten (mobile-first, mappenstructuur, bestandsconventies) en naamgeving toepassen in `VoornaamA_Expopagina-Onderzoek.pdf`.
 * **CRS02:** Doelgericht HTML5-media-elementen en CSS-interacties plannen in functie van de mobiele expopagina.
 * **CRS25:** Alle eigen expo-teksten (titel, gedicht, korte reflectie op zwaartekracht en credits) volledig en doelgroepgericht bundelen.
-* **CRS26:** De visuele lijn (kleurenpalet en stijl uit Grafische vormgeving en de andere expo-opdrachten) opnemen in het ontwerpplan.
+* **CRS21:** Het eigen kleurenpalet en typografische keuzes afstemmen op de leesbaarheid en visuele lijn van het expo-project.
 * **CRS04:** Het onderzoeksdocument ordelijk beheren in `VoornaamA_Expopagina/01_onderzoek/` op de OneDrive-vakmap.
 
 ## Les 2 23/11/2026 (Web)
@@ -44,6 +44,31 @@
 * **CRS01:** De productievereisten (mobile-first, mappenstructuur, bestandsconventies) en naamgeving toepassen in `VoornaamA_Expopagina-Onderzoek.pdf` en `VoornaamA_Expopagina-Wireframe.pdf`.
 * **CRS03:** Vooraf een overzichtelijk mobile-first wireframe (390 px breed) uittekenen waarin hero, typoloops, audio en making-of logisch gestructureerd zijn.
 * **CRS24:** Een heldere verticale leesflow en ademruimte tussen de overlay-typoloops en de collage-hero plannen.
-* **CRS26:** De visuele lijn (kleurenpalet en stijl uit Grafische vormgeving en de andere expo-opdrachten, plus een minimale expo-balk) opnemen in het ontwerpplan.
+* **CRS21:** Typografische hiërarchie, contrast en kleurenpalet helder aftoetsen op smartphoneformaat.
 * **CRS04:** Het onderzoeksdocument en het wireframe ordelijk beheren in `VoornaamA_Expopagina/01_onderzoek/` op de OneDrive-vakmap.
 * **GEC01:** De tussentijdse deadline en inleverafspraken voor het onderzoek en wireframe stipt naleven.
+
+## Les 3 30/11/2026 (Web)
+
+### Expopagina: Voorbereiding afwerken, klikbaar wireframe
+
+### Lesverloop & inhoud
+1. **Afronding en indiening voorbereiding:**
+   * Vervolledigen van de drie mobiele onderzoeken, teksten (titel, gedicht en toelichting op zwaartekracht), kleurenpalet en zwaartekracht-accent in `VoornaamA_Expopagina-Onderzoek.pdf`.
+   * Bewaren in `VoornaamA_Expopagina/01_onderzoek/` op OneDrive en indienen via Smartschool.
+2. **Klassikale demo wireframe:**
+   * Bespreken van het mobiele voorbeeldwireframe (`390 px` breed) met geordende laaggroepen voor header, hero-podium met typoloop-zones, luistergedeelte, processectie en footer.
+   * Van neutraal skelet naar eerste visuele invulling met kleurenpalet, typografie en contrast op smartphoneformaat.
+3. **Uitwerking mobile-first wireframe:**
+   * Opbouwen van alle vijf secties op het mobiele artboard met aandacht voor verticale leesflow, ademruimte rond de typoloops en leesbaarheid op een klein scherm.
+   * Toevoegen van kleurenpalet, typografie en eventuele klikbare interacties in het prototype.
+4. **Export en oplevering wireframe:**
+   * Exporteren van het afgewerkte ontwerp als `VoornaamA_Expopagina-Wireframe.pdf`.
+   * Bewaren van bronbestand en PDF in `VoornaamA_Expopagina/01_onderzoek/` op OneDrive en indienen via Smartschool.
+
+### Leerplandoelen
+* **CRS01:** De productievereisten (mobile-first, mappenstructuur, bestandsconventies) en naamgeving toepassen in `VoornaamA_Expopagina-Onderzoek.pdf` en `VoornaamA_Expopagina-Wireframe.pdf`.
+* **CRS03:** Vooraf een overzichtelijk mobile-first wireframe (390 px breed) uittekenen waarin hero, typoloops, audio en making-of logisch gestructureerd zijn.
+* **CRS24:** Een heldere verticale leesflow en voldoende ademruimte tussen collage-hero en zwevende typoloops uitwerken.
+* **CRS21:** Typografische hiërarchie, contrast en leesbaarheid van titel, gedicht en toelichting helder aftoetsen op smartphoneformaat.
+* **GEC01:** De tussentijdse deadlines en inleverafspraken voor onderzoek en wireframe stipt naleven.

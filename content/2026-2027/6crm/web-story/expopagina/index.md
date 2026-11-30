@@ -16,42 +16,61 @@ software:
   - "CSS3"
   - "Browser DevTools (Mobile View)"
 indieningen:
-  - id: "onderzoek-wireframe"
-    titel: "Beyond Gravity 1.1 Onderzoek en mobile-first wireframe"
-    deadline: 2026-12-18
+  - id: "onderzoek"
+    titel: "Expopagina 1.1 Onderzoek"
+    deadline: 2026-11-30
     lesuren: 2
     gewicht: 4
     leerplandoelen:
       - code: "13.01"
         gewicht: 1
-        criterium: "Drie digitale expo's, poëziepagina's of mobiele artiestenwebsites doelgericht onderzoeken op smartphoneformaat."
+        criterium: "Drie digitale expo's, poëziepagina's of mobiele artiestenwebsites doelgericht onderzoeken en analyseren op smartphoneformaat."
       - code: "CRS01"
         gewicht: 1
         criterium: "De productievereisten (mobile-first, mappenstructuur, bestandsconventies) en naamgeving toepassen in VoornaamA_Expopagina-Onderzoek.pdf."
       - code: "CRS02"
         gewicht: 1
-        criterium: "Doelgericht HTML5-media-elementen (video, audio) en CSS-positioneringstechnieken (relative/absolute, mix-blend-mode, @keyframes) plannen."
-      - code: "CRS03"
-        gewicht: 1
-        criterium: "Vooraf een overzichtelijk mobile-first wireframe (390 px breed) uittekenen waarin hero, typoloops, audio en making-of logisch gestructureerd zijn."
-      - code: "CRS24"
-        gewicht: 1
-        criterium: "Een heldere verticale leesflow en ademruimte tussen de overlay-typoloops en de collage-hero plannen."
+        criterium: "Doelgericht HTML5-media-elementen (video, audio) en een eigen CSS-zwaartekrachtaccent plannen in functie van de mobiele expopagina."
       - code: "CRS25"
         gewicht: 1
         criterium: "Alle eigen expo-teksten (titel, gedicht, korte reflectie op zwaartekracht en credits) volledig en doelgroepgericht bundelen."
-      - code: "CRS26"
+      - code: "CRS21"
         gewicht: 1
-        criterium: "De visuele lijn (kleurenpalet en stijl uit Grafische vormgeving en de andere expo-opdrachten, plus een minimale expo-balk) opnemen in het ontwerpplan."
+        criterium: "Het eigen kleurenpalet en typografische keuzes (achtergrond, tekst, accent en lettertypes) afstemmen op leesbaarheid en de visuele lijn van het expo-project."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het onderzoeksdocument, de wireframeschets en verzamelde webassets ordelijk beheren in de OneDrive-vakmap."
+        criterium: "Het onderzoeksdocument en verzamelde bronnen ordelijk beheren in de OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
-        criterium: "De tussentijdse deadline en inleverafspraken voor het onderzoek en wireframe stipt naleven."
+        criterium: "De tussentijdse deadline en inleverafspraken voor het onderzoek stipt naleven."
+
+  - id: "wireframe"
+    titel: "Expopagina 1.2 Wireframe"
+    deadline: 2026-11-30
+    lesuren: 2
+    gewicht: 4
+    leerplandoelen:
+      - code: "CRS01"
+        gewicht: 1
+        criterium: "De productievereisten (mobile-first 390 px breed) en naamgeving toepassen voor VoornaamA_Expopagina-Wireframe.pdf."
+      - code: "CRS03"
+        gewicht: 1
+        criterium: "Vooraf een overzichtelijk mobile-first wireframe (390 px breed) uittekenen waarin header, hero, typoloops, audio, making-of, affiches en footer logisch gestructureerd zijn."
+      - code: "CRS21"
+        gewicht: 1
+        criterium: "Typografische hiërarchie, contrast en leesbaarheid van titel, gedicht en toelichting helder aftoetsen op smartphoneformaat."
+      - code: "CRS24"
+        gewicht: 1
+        criterium: "Een heldere verticale leesflow en voldoende ademruimte tussen de overlay-typoloops en de collage-hero uitwerken."
+      - code: "CRS04"
+        gewicht: 1
+        criterium: "Het ontwerpbestand en de PDF-export overzichtelijk beheren in de map 01_onderzoek op OneDrive."
+      - code: "GEC01"
+        gewicht: 1
+        criterium: "De tussentijdse deadline en inleverafspraken voor het wireframe stipt naleven."
 
   - id: "oplevering"
-    titel: "Beyond Gravity 2.1 Digitale expopagina"
+    titel: "Expopagina 2.1 Digitale expopagina"
     deadline: 2027-01-22
     lesuren: 6
     gewicht: 14
@@ -71,9 +90,6 @@ indieningen:
       - code: "CRS24"
         gewicht: 1
         criterium: "Een uitgebalanceerde mobiele lay-out (390 px tot desktop) bouwen met doordachte position: absolute coördinaten voor de opduikende typoloops."
-      - code: "CRS26"
-        gewicht: 1
-        criterium: "De visuele consistentie met jouw andere expo-opdrachten (o.a. Grafische vormgeving en Collageanimatie) en de minimale header/footer consequent integreren."
       - code: "CRS29"
         gewicht: 1
         criterium: "Een eigenzinnige digitale expo-ervaring met subtiele CSS-zwaartekrachtbeweging of interactie opleveren voor Bib Couwelaar."
