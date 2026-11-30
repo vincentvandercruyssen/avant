@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="688" height="270" viewBox="0 0 688 270">
+  <rect x="0.5" y="0.5" width="687" height="269" fill="#ebebeb" stroke="#8c8c8c" stroke-width="1" />
+  <line x1="1" y1="1" x2="687" y2="269" stroke="#bebebe" stroke-width="1" />
+  <line x1="687" y1="1" x2="1" y2="269" stroke="#bebebe" stroke-width="1" />
+  <rect x="204" y="112" width="280" height="46" fill="#ffffff" stroke="#a0a0a0" stroke-width="1" />
+  <text x="344" y="141" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#5a5a5a">Afbeelding (placeholder)</text>
+</svg>

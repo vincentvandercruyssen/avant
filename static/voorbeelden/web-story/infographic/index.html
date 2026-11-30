@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Titel campagne - Interactieve infographic</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Titel campagne</h1>
+    <p>Korte, activerende slogan over het gekozen waterprobleem voor jouw doelgroep.</p>
+  </header>
+
+  <main id="infographic">
+    <img class="mascotte" src="img/mascotte.svg" alt="Centrale watermascotte (loop)">
+
+    <button class="icoonknop" id="icoon-1" popovertarget="modal-1">
+      <img src="img/icoon-1.svg" alt="Icoon 1">
+      <span>Icoon 1</span>
+    </button>
+
+    <button class="icoonknop" id="icoon-2" popovertarget="modal-2">
+      <img src="img/icoon-2.svg" alt="Icoon 2">
+      <span>Icoon 2</span>
+    </button>
+
+    <button class="icoonknop" id="icoon-3" popovertarget="modal-3">
+      <img src="img/icoon-3.svg" alt="Icoon 3">
+      <span>Icoon 3</span>
+    </button>
+
+    <button class="icoonknop" id="icoon-4" popovertarget="modal-4">
+      <img src="img/icoon-4.svg" alt="Icoon 4">
+      <span>Icoon 4</span>
+    </button>
+
+    <button class="icoonknop" id="icoon-5" popovertarget="modal-5">
+      <img src="img/icoon-5.svg" alt="Icoon 5">
+      <span>Icoon 5</span>
+    </button>
+
+    <button class="icoonknop" id="icoon-6" popovertarget="modal-6">
+      <img src="img/icoon-6.svg" alt="Icoon 6">
+      <span>Icoon 6</span>
+    </button>
+
+    <!-- Pop-up 1: Kernvraag -->
+    <div id="modal-1" popover>
+      <div class="modal-header">
+        <h2>Kernpunt 1: De kernvraag</h2>
+        <button class="sluitknop" popovertarget="modal-1" popovertargetaction="hide" aria-label="Sluiten">&times;</button>
+      </div>
+      <p><strong>Waarom is zuinig omgaan met water zo belangrijk?</strong></p>
+      <p>Dit is een korte voorbeeldtekst voor het eerste kernpunt. Hier leg je in twee of drie duidelijke zinnen uit wat jouw doelgroep zeker moet weten over het gekozen waterprobleem.</p>
+      <img class="modal-media" src="img/media-placeholder.svg" alt="Placeholder afbeelding bij kernpunt 1">
+      <button class="actieknop" popovertarget="modal-5">Actietip / Meer info</button>
+    </div>
+
+    <!-- Pop-up 2: Probleemstelling -->
+    <div id="modal-2" popover>
+      <div class="modal-header">
+        <h2>Kernpunt 2: Probleemstelling</h2>
+        <button class="sluitknop" popovertarget="modal-2" popovertargetaction="hide" aria-label="Sluiten">&times;</button>
+      </div>
+      <p><strong>Wat is er precies aan de hand?</strong></p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Elke dag gaat er ongemerkt veel proper drinkwater verloren door kleine gewoontes thuis en op school.</p>
+      <img class="modal-media" src="img/media-placeholder.svg" alt="Placeholder afbeelding bij kernpunt 2">
+      <button class="actieknop" popovertarget="modal-5">Actietip / Meer info</button>
+    </div>
+
+    <!-- Pop-up 3: Oorzaken -->
+    <div id="modal-3" popover>
+      <div class="modal-header">
+        <h2>Kernpunt 3: Oorzaken</h2>
+        <button class="sluitknop" popovertarget="modal-3" popovertargetaction="hide" aria-label="Sluiten">&times;</button>
+      </div>
+      <p><strong>Hoe ontstaat dit waterprobleem?</strong></p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Beschrijf hier kort en begrijpelijk welke factoren of dagelijkse keuzes het probleem veroorzaken.</p>
+      <img class="modal-media" src="img/media-placeholder.svg" alt="Placeholder afbeelding bij kernpunt 3">
+      <button class="actieknop" popovertarget="modal-5">Actietip / Meer info</button>
+    </div>
+
+    <!-- Pop-up 4: Gevolgen -->
+    <div id="modal-4" popover>
+      <div class="modal-header">
+        <h2>Kernpunt 4: Gevolgen</h2>
+        <button class="sluitknop" popovertarget="modal-4" popovertargetaction="hide" aria-label="Sluiten">&times;</button>
+      </div>
+      <p><strong>Wie ondervindt er schade van?</strong></p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Geef hier een concreet voorbeeld van de gevolgen voor mensen, dieren en de natuur rondom ons.</p>
+      <img class="modal-media" src="img/media-placeholder.svg" alt="Placeholder afbeelding bij kernpunt 4">
+      <button class="actieknop" popovertarget="modal-5">Actietip / Meer info</button>
+    </div>
+
+    <!-- Pop-up 5: Oplossing / Actietip -->
+    <div id="modal-5" popover>
+      <div class="modal-header">
+        <h2>Kernpunt 5: Oplossing &amp; actietip</h2>
+        <button class="sluitknop" popovertarget="modal-5" popovertargetaction="hide" aria-label="Sluiten">&times;</button>
+      </div>
+      <p><strong>Wat kan jij vandaag zelf doen?</strong></p>
+      <p>Draai de kraan dicht tijdens het tandenpoetsen, vang regenwater op voor de planten en kies vaker voor een herbruikbare drinkfles. Kleine stappen maken samen een groot verschil.</p>
+      <img class="modal-media" src="img/media-placeholder.svg" alt="Placeholder afbeelding bij kernpunt 5">
+      <button class="actieknop" popovertarget="modal-6">Bekijk de video</button>
+    </div>
+
+    <!-- Pop-up 6: Videobron -->
+    <div id="modal-6" popover>
+      <div class="modal-header">
+        <h2>Kernpunt 6: Bekijk de video</h2>
+        <button class="sluitknop" popovertarget="modal-6" popovertargetaction="hide" aria-label="Sluiten">&times;</button>
+      </div>
+      <p><strong>Korte uitleg bij de video</strong></p>
+      <p>In deze kindvriendelijke video ontdek je hoe de waterkringloop werkt en waarom elke druppel telt.</p>
+      <iframe
+        class="video"
+        src="https://www.youtube-nocookie.com/embed/yVQEslsaIgY"
+        title="Paxi - The water cycle"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+      <button class="actieknop" popovertarget="modal-6" popovertargetaction="hide">Terug naar overzicht</button>
+    </div>
+  </main>
+</body>
+
+</html>

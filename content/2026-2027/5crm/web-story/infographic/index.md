@@ -196,6 +196,8 @@ Bouw de interactieve pagina in Visual Studio Code met semantische HTML5 en modul
    ```
 4. Style de pop-upvensters (`[popover]`, `[popover]::backdrop`) met een rustige achtergrond, zachte afgeronde hoeken en een heldere typografische hiërarchie.
 
+{{< demo_embed dir="voorbeelden/web-story/infographic" title="Infographic" files="index.html" height="580px" >}}
+
 ## Oplevering
 
 Lever het volledige webproject in als één ZIP-bestand via Smartschool:

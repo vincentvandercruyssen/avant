@@ -53,7 +53,7 @@
 ### Lesverloop & inhoud
 1. **Afronding en indiening voorbereiding:**
    * Vervolledigen van de zes kernpunten, doelgroepgerichte formulering en bronvermelding in `VoornaamA_Infographic-Voorbereiding.pdf`.
-   * Bewaren in `VoornaamA_Infographic/01_voorbereiding/` en indienen via Smartschool (10u00).
+   * Bewaren in `VoornaamA_Infographic/01_voorbereiding/` en indienen via Smartschool.
 2. **Klassikale demo wireframe en prototype:**
    * Bespreken van het voorbeeldwireframe in grijstinten op `1440 × 900 px` met geordende laaggroepen.
    * Klikbare koppelingen tussen beginscherm, pop-upvenster en sluitknop in Adobe XD.

@@ -1,0 +1,184 @@
+/* Algemene stijl */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px 36px;
+  background-color: #ffffff;
+  color: #404040;
+  font-family: sans-serif;
+  line-height: 1.5;
+}
+
+/* Header met titel en slogan */
+
+header {
+  max-width: 600px;
+  margin: 0 auto 24px;
+  padding: 16px 24px;
+  background-color: #f5f5f5;
+  border: 1px solid #bebebe;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 8px;
+  font-size: 26px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+header p {
+  margin: 0;
+  color: #707070;
+  font-size: 14px;
+}
+
+/* Centraal canvas met mascotte */
+
+#infographic {
+  position: relative;
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+  aspect-ratio: 1000 / 680;
+  background-color: #fafafa;
+  border: 2px dashed #b4b4b4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mascotte {
+  width: 30%;
+  height: auto;
+  display: block;
+}
+
+/* Interactieve icoonknoppen rond de mascotte */
+
+.icoonknop {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 11%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  color: #5a5a5a;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  white-space: nowrap;
+  transition: transform 0.25s ease;
+}
+
+.icoonknop img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.icoonknop:hover {
+  transform: translate(-50%, -50%) scale(1.12);
+}
+
+/* Coördinaten per icoonknop (percentages) */
+
+#icoon-1 { top: 20%; left: 15%; }
+#icoon-2 { top: 52%; left: 10%; }
+#icoon-3 { top: 82%; left: 17%; }
+#icoon-4 { top: 20%; left: 85%; }
+#icoon-5 { top: 52%; left: 90%; }
+#icoon-6 { top: 82%; left: 83%; }
+
+/* Pop-upvensters */
+
+[popover] {
+  margin: auto;
+  width: 90%;
+  max-width: 680px;
+  padding: 28px 32px;
+  background-color: #ffffff;
+  border: 2px solid #646464;
+  color: #404040;
+}
+
+[popover]::backdrop {
+  background-color: rgba(0, 0, 0, 0.45);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #d2d2d2;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.sluitknop {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  background-color: #f0f0f0;
+  border: 1px solid #707070;
+  color: #505050;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.sluitknop:hover {
+  background-color: #e1e1e1;
+}
+
+[popover] p {
+  margin: 0 0 10px;
+  font-size: 15px;
+}
+
+.modal-media {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 16px 0 20px;
+}
+
+.video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 16px 0 20px;
+  border: 1px solid #8c8c8c;
+}
+
+.actieknop {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #e1e1e1;
+  border: 1px solid #707070;
+  color: #464646;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.actieknop:hover {
+  background-color: #d2d2d2;
+}
