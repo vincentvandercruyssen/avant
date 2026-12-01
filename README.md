@@ -2,11 +2,9 @@
 
 Statische [Hugo](https://gohugo.io/)-site voor lesmateriaal en cursussen.
 
-**Live site:** https://vincentvandercruyssen.github.io/avant/
-
 ## Lokaal bouwen
 
-Vereisten: **Hugo Extended** (zie `.hugo-version`) en **Node.js**.
+Vereisten: **Hugo Extended** (zie `.hugo-version`) voor het bouwen van de site, en optioneel **Node.js** voor lokale ontwikkelscripts (`npm run dev`).
 
 ```bash
 # Lokale ontwikkelserver starten

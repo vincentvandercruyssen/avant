@@ -17,10 +17,10 @@ software:
   - "Browser DevTools (Mobile View)"
 indieningen:
   - id: "onderzoek"
-    titel: "Expopagina 1.1 Onderzoek"
+    titel: "Expopagina Onderzoek"
     deadline: 2026-11-30
     lesuren: 2
-    gewicht: 4
+    gewicht: 3
     leerplandoelen:
       - code: "13.01"
         gewicht: 1
@@ -45,10 +45,10 @@ indieningen:
         criterium: "De tussentijdse deadline en inleverafspraken voor het onderzoek stipt naleven."
 
   - id: "wireframe"
-    titel: "Expopagina 1.2 Wireframe"
+    titel: "Expopagina Wireframe"
     deadline: 2026-11-30
     lesuren: 2
-    gewicht: 4
+    gewicht: 3
     leerplandoelen:
       - code: "CRS01"
         gewicht: 1
@@ -70,10 +70,10 @@ indieningen:
         criterium: "De tussentijdse deadline en inleverafspraken voor het wireframe stipt naleven."
 
   - id: "oplevering"
-    titel: "Expopagina 2.1 Digitale expopagina"
+    titel: "Expopagina Oplevering"
     deadline: 2027-01-22
     lesuren: 6
-    gewicht: 14
+    gewicht: 15
     leerplandoelen:
       - code: "15.04"
         gewicht: 1

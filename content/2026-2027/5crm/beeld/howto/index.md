@@ -84,7 +84,7 @@ Een sterke how-to- of process-video toont in sneltempo hoe een creatief werk ont
 
 Je levert een video af in verticaal formaat (**9:16**, 1080 × 1920 px voor Reels/TikTok/Shorts) of breedbeeld (**16:9**, 1920 × 1080 px).
 
-{{< pinboard url="https://www.pinterest.com/vincentvandercruyssen/water-beeld-howto/" >}}
+{{< pinboard url="https://www.pinterest.com/vincentvandercruyssen/water-howto/" >}}
 
 ## Onderzoek
 

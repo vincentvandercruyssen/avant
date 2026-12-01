@@ -35,7 +35,7 @@ indieningen:
         criterium: "Een originele visuele choreografie bedenken waarin objecten en texturen reageren op zwaartekracht."
       - code: "CRS24"
         gewicht: 1
-        criterium: "Voortbouwend op de compositieschets uit Beeld een overzichtelijk storyboard en shotlist uittekenen met voldoende ademruimte voor de zwevende typoloops."
+        criterium: "Voortbouwend op de compositieschets uit Beeld een overzichtelijk storyboard en shotlist uittekenen met voldoende witruimte voor de zwevende typoloops."
       - code: "CRS04"
         gewicht: 1
         criterium: "Het onderzoeksdocument en referentieclips ordelijk bijhouden in VoornaamA_Collage/01_onderzoek/ op de OneDrive-vakmap."

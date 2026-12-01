@@ -83,7 +83,7 @@ Je levert geen willekeurige snapshots in, maar grafisch inzetbare textuurlagen:
 * Als sfeerlaag voor de interactieve webcampagne in Web+Story.
 * Als textuurlaag voor de mascotte, typografie en overlays.
 
-{{< pinboard url="https://www.pinterest.com/vincentvandercruyssen/water-beeld-texturen/" >}}
+{{< pinboard url="https://www.pinterest.com/vincentvandercruyssen/water-texturen/" >}}
 
 ## Onderzoek
 

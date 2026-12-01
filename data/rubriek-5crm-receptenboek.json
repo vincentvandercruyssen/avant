@@ -3,7 +3,7 @@
   "version": "2.2.0",
   "assignmentId": "5crm-receptenboek",
   "classGroup": "5CRM",
-  "lastUpdated": "2026-11-30T11:28:01.436+01:00",
+  "lastUpdated": "2026-11-30T16:07:17.482+01:00",
   "submissions": {
     "onderzoek": {
       "id": "onderzoek",
@@ -88,18 +88,18 @@
         "539ecc3e56": {
           "criteriaLevels": {
             "04.01": 3,
-            "13.01": 3,
+            "13.01": 2,
             "CRS01": 3,
             "CRS02": 3,
-            "CRS04": 3,
+            "CRS04": 2,
             "CRS20": 3,
             "GEC01": 3
           },
-          "feedback": "Je onderzocht drie eigen culinaire websites grondig en inspecteerde zelfs de gebruikte lettertypes en lijsttypes in de broncode. Bij de vraag over receptkaarten beschrijf je eerder de detailpagina dan de overzichtskaart, en onder call-to-actions som je enkel sociale media op. Je eigen inhoud voor het visthema is volledig en verzorgd, met drie uitgewerkte recepten, bronnen en vier foto's die meteen netjes in je OneDrive-map zaten. Kijk enkel nog kleine kopieerfoutjes in de ingrediëntenlijst van het derde gerecht na. Sterk en grondig voorbereid.",
+          "feedback": "Je onderzocht drie eigen culinaire websites grondig en inspecteerde zelfs de gebruikte lettertypes en lijsttypes in de broncode. Bij de vraag over receptkaarten beschrijf je eerder de detailpagina dan de overzichtskaart. Call-to-actions kan meer zijn dan sociale media, bijvoorbeeld abonneren op een nieuwsbrief. Je eigen inhoud voor het visthema is volledig en verzorgd. Een duidelijke titel en naamvermelding in het document ontbreken, verder sterk en grondig voorbereid.",
           "scores": {
-            "4.1": 6,
+            "4.1": 5.5,
             "4.4": 6,
-            "4.6": 6
+            "4.6": 5
           }
         },
         "60c8618064": {
@@ -112,7 +112,7 @@
             "CRS20": 2,
             "GEC01": 0
           },
-          "feedback": "Je werkte een duidelijk sushithema uit met drie complete recepten, foto's, metadata, genummerde stappen en bronnen, en bewaarde het bestand proper in OneDrive. Voor het websiteonderzoek gebruikte je de drie voorbeeldwebsites uit de opdracht in plaats van drie eigen bronnen en je voegde ze samen per vraag. In de receptteksten bleven enkele kopieerrestanten staan zoals verwijzingen naar een video en losse trefwoorden als inleiding bij Nigiri, en korte teasers voor de startpagina ontbreken nog. Het document werd pas vijf dagen na de deadline ingediend via Te laat. Houd deadlines nauwkeuriger in het oog.",
+          "feedback": "Je werkte een duidelijk sushithema uit. Voor het websiteonderzoek gebruikte je de drie voorbeeldwebsites uit de opdracht in plaats van drie eigen bronnen en je voegde ze samen per vraag. In de receptteksten bleven enkele kopieerrestanten staan zoals verwijzingen naar een video en losse trefwoorden als inleiding bij Nigiri, en korte teasers voor de startpagina ontbreken nog. Het document werd laattijdig ingediend via Te laat. Houd deadlines nauwkeuriger in het oog.",
           "scores": {
             "4.1": 3,
             "4.4": 4,
@@ -125,15 +125,15 @@
             "13.01": 2,
             "CRS01": 2,
             "CRS02": 2,
-            "CRS04": 1,
+            "CRS04": 2,
             "CRS20": 2,
             "GEC01": 3
           },
-          "feedback": "Je koos een leuk thema rond de Latijns-Amerikaanse keuken en besprak drie eigen websites aan de hand van de vijf vragen. De antwoorden blijven nog wat algemeen en missen geregeld leestekens. Bij de verzamelde inhoud ontbreken een introductieparagraaf en teasers voor de startpagina, bij twee recepten ontbreekt de metadata en de ingrediënten van Ropa Vieja bleven in het Engels staan. De bestandsnaam wijkt licht af van de afspraak en je leverde zowel een odt als een pdf in, terwijl het document niet in OneDrive stond. Verder een bruikbare basis om mee te starten.",
+          "feedback": "Je koos een leuk thema rond de Latijns-Amerikaanse keuken. De antwoorden en bespreking van de websites blijven soms wat algemeen en missen geregeld leestekens. Met de receptkaarten werd wat anders bedoeld. Bij de verzamelde inhoud ontbreken een introductieparagraaf en teasers voor de startpagina. Bij twee recepten ontbreekt de metadata en de ingrediënten van ropa vieja bleven in het Engels staan. Een duidelijke naamvermelding in het document ontbreekt, verder een goede basis.",
           "scores": {
             "4.1": 4,
             "4.4": 4,
-            "4.6": 4
+            "4.6": 5
           }
         },
         "8ab009875a": {
@@ -206,18 +206,18 @@
         },
         "c8424a486b": {
           "criteriaLevels": {
-            "04.01": 3,
+            "04.01": 2,
             "13.01": 3,
             "CRS01": 2,
-            "CRS02": 2,
+            "CRS02": 3,
             "CRS04": 2,
             "CRS20": 3,
             "GEC01": 3
           },
-          "feedback": "Je leverde een overzichtelijk en volledig voorbereidingsdocument af rond de Nigeriaanse keuken, inclusief doelgroep, hoofdtitel, teasers, drie uitgewerkte recepten en een persoonlijke bronvermelding. De bespreking van de drie eigen websites is netjes opgebouwd met een besluit, maar blijft op vlak van kleuren, lettertypes en kaartopbouw vrij algemeen. Let op de bestandsnaamgeving (geen spaties en de afgesproken benaming) en bewaar naast je afbeeldingen ook het onderzoeksdocument zelf in OneDrive. Verder een solide voorbereiding.",
+          "feedback": "Je leverde een overzichtelijk en volledig voorbereidingsdocument af rond de Nigeriaanse keuken. De bespreking van de drie eigen websites is netjes opgebouwd met een besluit, maar blijft op vlak van kleuren en lettertypes wat algemeen. Een duidelijke naamvermelding en een duidelijkere hiërarchie in de lay-out van het document ontbreken. Verder is dit een sterke voorbereiding.",
           "scores": {
-            "4.1": 4.5,
-            "4.4": 6,
+            "4.1": 5.5,
+            "4.4": 5,
             "4.6": 5
           }
         },
@@ -240,18 +240,18 @@
         },
         "dc2916b34a": {
           "criteriaLevels": {
-            "04.01": 1,
-            "13.01": 2,
-            "CRS01": 1,
+            "04.01": 2,
+            "13.01": 1,
+            "CRS01": 2,
             "CRS02": 2,
             "CRS04": 1,
             "CRS20": 1,
             "GEC01": 3
           },
-          "feedback": "Je beantwoordde de vijf vragen kort en helder voor drie websites, al komen twee van de drie sites uit de gegeven voorbeeldlijst in plaats van eigen keuzes. De receptinhoud is nog onafgewerkt: er ontbreekt een centraal thema met teksten voor de startpagina, de ingrediëntenlijst van de entrecote staat er dubbel in, bij Torta de Laranja ontbreekt de titel en de bereidingstijd en bij Shakshuka zijn de stappen niet genummerd. Je leverde een docx-bestand in met een afwijkende naam in plaats van een pdf of odt, en de bestanden stonden niet in OneDrive. Werk je voorbereiding de volgende keer zorgvuldiger af.",
+          "feedback": "Je beantwoordde de vijf vragen kort en helder voor drie websites, al komen twee van de drie sites uit de gegeven voorbeeldlijst. De inhoud van de recepten heeft nog wat onvolledigheden: er ontbreekt een centraal thema met teksten voor de startpagina, de ingrediëntenlijst van de entrecote staat er dubbel in en bij Torta de Laranja ontbreken de titel en de bereidingstijd. De structuur en vormgeving zijn telkens wat anders. Een duidelijke naamvermelding in het document ontbreekt, verder is het een goede basis.",
           "scores": {
             "4.1": 3.5,
-            "4.4": 2,
+            "4.4": 3,
             "4.6": 4
           }
         }

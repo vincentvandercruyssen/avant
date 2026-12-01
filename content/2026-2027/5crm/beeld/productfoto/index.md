@@ -86,7 +86,7 @@ Je past studiotechnieken toe:
 
 Je fotografeert in een fotostudio (neutrale achtergrond) of kiest een verzorgde setting met een subtiele achtergrond.
 
-{{< pinboard url="https://www.pinterest.com/vincentvandercruyssen/water-beeld-productfoto/" >}}
+{{< pinboard url="https://www.pinterest.com/vincentvandercruyssen/water-productfoto/" >}}
 
 ## Onderzoek
 
