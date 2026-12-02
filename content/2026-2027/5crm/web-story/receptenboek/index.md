@@ -104,7 +104,7 @@ indieningen:
         gewicht: 1
         criterium: "Vlot en efficiënt werken met een professionele code-editor (Visual Studio Code)."
       - code: "CRS18"
-        gewicht: 2
+        gewicht: 1
         criterium: "Een semantisch correcte, functionele en gestijlde multipage website (Receptenboek) met coherente navigatie realiseren."
       - code: "CRS20"
         gewicht: 1
@@ -113,7 +113,7 @@ indieningen:
         gewicht: 1
         criterium: "Typografische hiërarchie, card-componenten en leesbaarheid doordacht vormgeven via CSS-stijlregels."
       - code: "CRS22"
-        gewicht: 2
+        gewicht: 1
         criterium: "Lay-outsystemen (Flexbox voor navigatie en Grid voor cards en side-by-side presentaties) doelgericht opzetten."
       - code: "CRS23"
         gewicht: 1

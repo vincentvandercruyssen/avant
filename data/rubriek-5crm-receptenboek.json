@@ -3,7 +3,7 @@
   "version": "2.2.0",
   "assignmentId": "5crm-receptenboek",
   "classGroup": "5CRM",
-  "lastUpdated": "2026-11-30T16:07:17.482+01:00",
+  "lastUpdated": "2026-12-02T21:07:06.315+01:00",
   "submissions": {
     "onderzoek": {
       "id": "onderzoek",
@@ -74,15 +74,15 @@
             "13.01": 3,
             "CRS01": 3,
             "CRS02": 2,
-            "CRS04": 1,
+            "CRS04": 2,
             "CRS20": 2,
             "GEC01": 3
           },
-          "feedback": "Je document is verzorgd opgebouwd rond de Italiaanse keuken, met een sterke inleiding en drie eigen websites die je overzichtelijk per site bespreekt. De beschrijvingen van lettertypes en kleuren mochten wel wat concreter. Bij de recepten ontbreken nog metadata zoals bereidingstijd en porties en korte teasers voor de startpagina, en bij het derde gerecht bleef telkens de knoptekst Markeer als gereed staan in de ingrediëntenlijst. Je bestandsnaam en tijdige pdf-indiening zijn in orde (een extra docx hoeft er niet bij), maar bewaar het document ook in OneDrive. Verder een goed vertrekpunt.",
+          "feedback": "Je document is verzorgd opgebouwd rond de Italiaanse keuken, met een sterke inleiding en drie eigen websites die je overzichtelijk per site bespreekt. De beschrijvingen van lettertypes en kleuren konden concreter. Bij de recepten ontbreken nog gegevens zoals bereidingstijd, porties en korte teasers voor de startpagina, en bij het derde gerecht bleef telkens de knoptekst \"Markeer als gereed\" staan in de ingrediëntenlijst. Een duidelijke naamvermelding in het document ontbreekt, verder is dit een zeer goed vertrekpunt.",
           "scores": {
             "4.1": 5,
             "4.4": 5,
-            "4.6": 4
+            "4.6": 5
           }
         },
         "539ecc3e56": {
@@ -107,16 +107,16 @@
             "04.01": 2,
             "13.01": 2,
             "CRS01": 2,
-            "CRS02": 1,
-            "CRS04": 3,
+            "CRS02": 2,
+            "CRS04": 2,
             "CRS20": 2,
             "GEC01": 0
           },
-          "feedback": "Je werkte een duidelijk sushithema uit. Voor het websiteonderzoek gebruikte je de drie voorbeeldwebsites uit de opdracht in plaats van drie eigen bronnen en je voegde ze samen per vraag. In de receptteksten bleven enkele kopieerrestanten staan zoals verwijzingen naar een video en losse trefwoorden als inleiding bij Nigiri, en korte teasers voor de startpagina ontbreken nog. Het document werd laattijdig ingediend via Te laat. Houd deadlines nauwkeuriger in het oog.",
+          "feedback": "Je werkte een duidelijk sushithema uit. Voor het websiteonderzoek gebruikte je de drie voorbeeldwebsites uit de opdracht in plaats van eigen bronnen en je voegde ze samen per vraag. De korte teasers voor de startpagina ontbreken nog. De structuur en vormgeving van het document konden consistenter. Een duidelijke naamvermelding in het document ontbreekt. Het document werd laattijdig ingediend. Verder een goede basis.",
           "scores": {
-            "4.1": 3,
+            "4.1": 4,
             "4.4": 4,
-            "4.6": 3
+            "4.6": 2
           }
         },
         "7b34d9351e": {
@@ -129,7 +129,7 @@
             "CRS20": 2,
             "GEC01": 3
           },
-          "feedback": "Je koos een leuk thema rond de Latijns-Amerikaanse keuken. De antwoorden en bespreking van de websites blijven soms wat algemeen en missen geregeld leestekens. Met de receptkaarten werd wat anders bedoeld. Bij de verzamelde inhoud ontbreken een introductieparagraaf en teasers voor de startpagina. Bij twee recepten ontbreekt de metadata en de ingrediënten van ropa vieja bleven in het Engels staan. Een duidelijke naamvermelding in het document ontbreekt, verder een goede basis.",
+          "feedback": "Je koos een leuk thema rond de Latijns-Amerikaanse keuken. De antwoorden en bespreking van de websites blijven soms wat algemeen en missen geregeld leestekens. Met de receptkaarten werd wat anders bedoeld. Bij de verzamelde inhoud ontbreken een introductieparagraaf en teasers voor de startpagina. Bij twee recepten ontbreekt de gegevens en de ingrediënten van ropa vieja bleven in het Engels staan. Een duidelijke naamvermelding in het document ontbreekt, verder een goede basis.",
           "scores": {
             "4.1": 4,
             "4.4": 4,
@@ -172,19 +172,19 @@
         },
         "9a8226cc52": {
           "criteriaLevels": {
-            "04.01": 1,
+            "04.01": 0,
             "13.01": 0,
             "CRS01": 1,
             "CRS02": 0,
-            "CRS04": 2,
+            "CRS04": 1,
             "CRS20": 1,
-            "GEC01": 3
+            "GEC01": 1
           },
-          "feedback": "Je verzamelde op tijd drie recepten met foto's en plaatste de beelden al in OneDrive. Het eigenlijke websiteonderzoek met de vijf vragen ontbreekt echter volledig. Ook de inhoud van de recepten is sterk onvolledig: er is geen thema, geen tekst voor de landingspagina, geen inleiding of portie-aanduiding per gerecht en geen enkele bereidingsstap. Daarnaast werd een docx-bestand ingediend in plaats van een pdf of odt. Lees de opdrachtvereisten grondig door voor je indient.",
+          "feedback": "Je verzamelde op tijd drie recepten met foto's. Het eigenlijke websiteonderzoek met de vijf vragen ontbreekt volledig. Ook de inhoud van de recepten is onvolledig: er is geen thema, geen tekst voor de landingspagina, geen inleiding of portie-aanduiding per gerecht en geen enkele bereidingsstap. Lees de opdrachtvereisten grondig door voor je indient.",
           "scores": {
             "4.1": 0.5,
-            "4.4": 2,
-            "4.6": 5
+            "4.4": 1,
+            "4.6": 2
           }
         },
         "bcfe83d392": {
@@ -192,16 +192,16 @@
             "04.01": 2,
             "13.01": 2,
             "CRS01": 3,
-            "CRS02": 3,
-            "CRS04": 1,
+            "CRS02": 2,
+            "CRS04": 2,
             "CRS20": 2,
             "GEC01": 3
           },
-          "feedback": "Je bekeek drie eigen culinaire websites kritisch en beschreef in eigen woorden wat er goed of minder goed werkt, inclusief reclame en ontbrekende hoeveelheden. Zet de vragen of tussentitels er de volgende keer bij en kijk kleine spelfouten na. Je Aziatische thema en de drie gerechten vormen een leuk geheel, maar de bereidingsstappen staan als opsommingstekens in plaats van genummerd, het sushirecept stopt na het koken van de rijst en de bereidingstijd van de rendang klopt niet. Je pdf had de juiste naam en was ruim op tijd, maar stond niet in OneDrive. Verder een goede voorbereiding.",
+          "feedback": "Je bekeek drie eigen culinaire websites kritisch en beschreef in eigen woorden wat er goed of minder goed werkt, inclusief reclame en ontbrekende hoeveelheden. Zet de vragen of tussentitels er wel bij en kijk kleine spelfouten na. Je Aziatisch thema en de drie gerechten vormen een leuk geheel, maar de bereidingsstappen staan als opsommingstekens in plaats van genummerd. Het sushirecept stopt na het koken van de rijst en de bereidingstijden kloppen niet overal. Een duidelijke titel en naamvermelding in het document ontbreken. Verder een goede voorbereiding!",
           "scores": {
-            "4.1": 5.5,
+            "4.1": 4.5,
             "4.4": 4,
-            "4.6": 4
+            "4.6": 5
           }
         },
         "c8424a486b": {
@@ -248,7 +248,7 @@
             "CRS20": 1,
             "GEC01": 3
           },
-          "feedback": "Je beantwoordde de vijf vragen kort en helder voor drie websites, al komen twee van de drie sites uit de gegeven voorbeeldlijst. De inhoud van de recepten heeft nog wat onvolledigheden: er ontbreekt een centraal thema met teksten voor de startpagina, de ingrediëntenlijst van de entrecote staat er dubbel in en bij Torta de Laranja ontbreken de titel en de bereidingstijd. De structuur en vormgeving zijn telkens wat anders. Een duidelijke naamvermelding in het document ontbreekt, verder is het een goede basis.",
+          "feedback": "Je beantwoordde de vijf vragen kort en helder voor drie websites, al komen twee van de drie sites uit de gegeven voorbeeldlijst. De inhoud van de recepten heeft nog wat onvolledigheden: er ontbreekt een centraal thema met teksten voor de startpagina, de ingrediëntenlijst van de entrecote staat er dubbel in en bij Torta de Laranja ontbreken de titel en de bereidingstijd. De structuur en vormgeving van het document konden consistenter. Een duidelijke naamvermelding in het document ontbreekt, verder is het een goede basis.",
           "scores": {
             "4.1": 3.5,
             "4.4": 3,
@@ -330,7 +330,7 @@
             "CRS22": 0,
             "GEC01": 0
           },
-          "feedback": "De wireframes en schetsen werden niet ingediend. Je kan dit nog in orde brengen via de map Te laat op Smartschool.",
+          "feedback": "De wireframes en schetsen werden niet ingediend. Je kan dit nog in orde brengen via de Te laat-map.",
           "scores": {
             "4.1": 0,
             "4.2": 0,
@@ -347,7 +347,7 @@
             "CRS22": 2,
             "GEC01": 3
           },
-          "feedback": "Je tekende beide pagina's overzichtelijk binnen duidelijke schermkaders en met een eigen, frisse vlakverdeling. Sterk dat je bij de receptpagina ook de li-tags binnen ul en ol correct aanduidde. De inhoud van de header (logo en nav) en de drie kleine kaartjes op de startpagina mochten wel wat concreter ingevuld worden, en tags zoals nav, main, section en a ontbreken nog. Zorg voor een iets scherpere foto en bewaar je schets ook in je OneDrive-map. Verder een goed bouwplan.",
+          "feedback": "Je tekende beide pagina's overzichtelijk binnen duidelijke schermkaders en met een eigen vlakverdeling. Sterk dat je bij de receptenpagina ook de li-tags binnen ul en ol correct aanduidde. De inhoud van de header (logo en nav) en de drie kleine kaartjes op de startpagina mochten wel wat concreter ingevuld worden, en tags zoals nav, main, section en a ontbreken nog. Zorg voor een iets scherpere foto. Verder is het een goed bouwplan.",
           "scores": {
             "4.1": 2.5,
             "4.2": 2,
@@ -359,16 +359,16 @@
             "CRS01": 1,
             "CRS02": 2,
             "CRS03": 3,
-            "CRS04": 3,
+            "CRS04": 2,
             "CRS21": 2,
             "CRS22": 3,
             "GEC01": 3
           },
-          "feedback": "Je werkte zowel de landingspagina als het receptsjabloon volledig uit binnen een schermkader, met kleurmarkeringen die de onderdelen duidelijk onderscheiden. De navigatie, het driekoloms kaartenraster en de zij-aan-zij receptopbouw zijn goed gepland en de bestanden staan netjes in OneDrive. De meeste tags staan op hun plaats, maar main, section, li en p ontbreken nog en header staat dubbel op de startpagina. De foto van de receptpagina is helaas onscherp en de bestandsnamen volgen het afgesproken patroon niet. Verder een duidelijk en bruikbaar bouwplan.",
+          "feedback": "Je werkte zowel de landingspagina als het receptsjabloon volledig uit binnen een schermkader met kleurmarkeringen die de onderdelen duidelijk onderscheiden. De navigatie, het driekoloms kaartenraster en de zij-aan-zij receptopbouw zijn goed gepland. De meeste tags staan op hun plaats, maar main, section, li en p ontbreken nog. De foto van de receptpagina is helaas onscherp en de bestandsnamen volgen de afspraken niet. Verder is dit een duidelijk en bruikbaar bouwplan.",
           "scores": {
             "4.1": 2.3,
             "4.2": 2.5,
-            "4.6": 3
+            "4.6": 2.5
           }
         },
         "7b34d9351e": {
@@ -381,7 +381,7 @@
             "CRS22": 2,
             "GEC01": 3
           },
-          "feedback": "Je leverde een verzorgd en compleet bouwplan voor beide pagina's naast elkaar binnen duidelijke schermkaders, met oog voor verhoudingen en consistente header en footer. Veel HTML-tags zoals header, nav, a, main, ul en li staan juist; enkel section, article, footer en ol voor de genummerde stappen ontbreken nog (daar staat p). Op de startpagina stapel je de drie recepten onder elkaar in plaats van in een driekoloms raster, al is het wel een duidelijke en doordachte keuze. Hernoem je bestand volgens de afspraak in plaats van Afbeelding.jpg en bewaar het in OneDrive. Verder een sterke schets.",
+          "feedback": "Je leverde een verzorgd en compleet bouwplan voor beide pagina's naast elkaar binnen duidelijke schermkaders, met oog voor verhoudingen en consistente header en footer. Veel HTML-tags zoals header, nav, a, main, ul en li staan juist; enkel section, article, footer en ol voor de genummerde stappen ontbreken nog. Hernoem je bestanden volgens de afspraak. Verder een sterke schets.",
           "scores": {
             "4.1": 2.3,
             "4.2": 2.5,
@@ -393,16 +393,16 @@
             "CRS01": 2,
             "CRS02": 2,
             "CRS03": 3,
-            "CRS04": 3,
-            "CRS21": 3,
+            "CRS04": 2,
+            "CRS21": 2,
             "CRS22": 3,
             "GEC01": 3
           },
-          "feedback": "Je tekende zowel de landingspagina als het receptsjabloon strak en ordelijk met een lat binnen duidelijke schermkaders. De horizontale navigatie, de drie receptkaarten naast elkaar en het zij-aan-zij blok op de receptpagina zijn helder gepland. De meeste tags staan op hun plaats, maar main, section, li en p ontbreken nog en header werd dubbel genoteerd op de startpagina. Dien je foto's voortaan als jpg, png of pdf in in plaats van HEIC en vermijd spaties of dubbele punten in bestandsnamen. Netjes bewaard in OneDrive en een sterk bouwplan om mee te coderen.",
+          "feedback": "Je tekende zowel de landingspagina als het receptsjabloon strak en ordelijk duidelijke schermkaders, afbeeldingen wat minder. De navigatie, de receptkaarten naast elkaar en het zij-aan-zij blok op de receptpagina zijn helder gepland. De meeste tags staan op hun plaats, maar main, section, li en p ontbreken nog. Een sterk bouwplan om mee aan de slag te gaan.",
           "scores": {
             "4.1": 2.5,
-            "4.2": 3,
-            "4.6": 3
+            "4.2": 2.5,
+            "4.6": 2.5
           }
         },
         "8ec556f315": {
@@ -425,17 +425,17 @@
         "9a8226cc52": {
           "criteriaLevels": {
             "CRS01": 2,
-            "CRS02": 1,
-            "CRS03": 3,
+            "CRS02": 0,
+            "CRS03": 1,
             "CRS04": 1,
-            "CRS21": 3,
+            "CRS21": 1,
             "CRS22": 2,
             "GEC01": 3
           },
-          "feedback": "Je maakte een verzorgde, scherpe schets van beide pagina's naast elkaar binnen duidelijke schermkaders, met een consistente header en footer. De gevraagde structuurtags zoals header, nav, main, section, article, footer en li ontbreken echter nog, en je gebruikt h2 op plaatsen waar gewone alinea's horen. Op de startpagina plaatste je de recepten onder elkaar in plaats van in een driekoloms kaartenraster. Let nog op de exacte bestandsnaam en bewaar je schets ook in OneDrive. Vormelijk een heldere en nette opzet.",
+          "feedback": "Je tekende beide pagina's naast elkaar binnen een schermkader, met een consistente header en footer. De schets oogt echter slordig. Bewaar meer orde door bijvoorbeeld te werken met een lat, en werk op de receptpagina ook de bereidingsstappen uit. Structuurtags zoals header, nav, main, section, article, footer, li en ol ontbreken nog, en je gebruikt h2 waar gewone alinea's horen. Let nog op de gevraagde bestandsnaam.",
           "scores": {
-            "4.1": 2.3,
-            "4.2": 2.5,
+            "4.1": 1,
+            "4.2": 1.5,
             "4.6": 2
           }
         },
@@ -449,7 +449,7 @@
             "CRS22": 0,
             "GEC01": 0
           },
-          "feedback": "De wireframes en schetsen werden niet ingediend. Je kan dit nog in orde brengen via de map Te laat op Smartschool.",
+          "feedback": "De wireframes en schetsen werden niet ingediend. Je kan dit nog in orde brengen via de Te laat-map.",
           "scores": {
             "4.1": 0,
             "4.2": 0,
@@ -466,7 +466,7 @@
             "CRS22": 3,
             "GEC01": 3
           },
-          "feedback": "Je schetste beide pagina's uitgebreid uit met een duidelijke navigatie, driekoloms kaartenraster, metadata en footer. De schets werd zichtbaar gemaakt op basis van een website die al gebouwd was, terwijl een wireframe juist dient om je structuur vooraf te plannen. Er staat geen schermkader rond de pagina's, de tweede foto is scheef genomen en de meeste HTML-tags ontbreken of staan als Engelse woorden genoteerd in plaats van concrete tags zoals nav, article, img, ul en ol. Hernoem je camerabestanden volgens de afspraak en bewaar de schetsen ook in OneDrive.",
+          "feedback": "Je schetste beide pagina's uitgebreid uit met een duidelijke navigatie, een driekoloms kaartenraster, gegevens en een footer. Er staat geen schermkader rond de pagina's, de tweede foto is wat onhandig genomen en de concrete HTML-tags (zoals nav, article, img, ul en ol) ontbreken grotendeels. Hernoem je bestanden volgens de afspraak. Verder een goed bouwplan.",
           "scores": {
             "4.1": 1.5,
             "4.2": 2.5,
@@ -475,36 +475,36 @@
         },
         "d61daca6ab": {
           "criteriaLevels": {
-            "CRS01": 2,
+            "CRS01": 1,
             "CRS02": 0,
             "CRS03": 1,
-            "CRS04": 1,
-            "CRS21": 2,
-            "CRS22": 2,
-            "GEC01": 3
+            "CRS04": 2,
+            "CRS21": 1,
+            "CRS22": 1,
+            "GEC01": 0
           },
-          "feedback": "Je leverde een nette digitale schets van de landingspagina in met een heldere navigatiebalk en een overzichtelijk kaartenraster. Het sjabloon voor de receptpagina ontbreekt echter volledig, net zoals een footer, een schermkader en alle gevraagde HTML-tags. Bewaar je schetsen ook in OneDrive en volg de afgesproken bestandsnaamgeving. Werk altijd beide pagina's met de bijhorende structuurtags uit voor je aan de code begint.",
+          "feedback": "Je leverde een nette digitale schets van de landingspagina in met een heldere navigatiebalk en een overzichtelijk kaartenraster. Het sjabloon voor de receptpagina ontbreekt echter volledig, net zoals een footer, een schermkader en alle gevraagde HTML-tags. Werk je voorbereiding beter uit.",
           "scores": {
-            "4.1": 1,
-            "4.2": 2,
-            "4.6": 2
+            "4.1": 0.8,
+            "4.2": 1,
+            "4.6": 1
           }
         },
         "dc2916b34a": {
           "criteriaLevels": {
             "CRS01": 1,
             "CRS02": 0,
-            "CRS03": 2,
-            "CRS04": 1,
-            "CRS21": 1,
-            "CRS22": 2,
-            "GEC01": 3
+            "CRS03": 0,
+            "CRS04": 0,
+            "CRS21": 0,
+            "CRS22": 1,
+            "GEC01": 2
           },
-          "feedback": "Je schetste zowel de landingspagina als de receptpagina met een duidelijke navigatiebalk, drie kaarten naast elkaar en twee kolommen voor ingrediënten en instructies. Op nav na ontbreken echter alle gevraagde HTML-tags. Ook belangrijke onderdelen zoals de footer op beide pagina's en de titel en metadata op de receptpagina mankeren nog. Bewaar meer orde in je schets door bijvoorbeeld te werken met een lat, fotografeer recht van boven, geef je bestanden de afgesproken naam in plaats van Afbeelding.jpg en sla ze op in OneDrive.",
+          "feedback": "Je schetste zowel de landingspagina als de receptpagina met een duidelijke navigatiebalk, drie kaarten naast elkaar en twee kolommen voor ingrediënten en instructies. Op de nav na ontbreken echter alle gevraagde HTML-tags. Ook belangrijke onderdelen zoals de footer op beide pagina's en de titel en gegevens op de receptpagina mankeren nog. Bewaar meer orde in je schets door bijvoorbeeld te werken met een lat, fotografeer recht van boven, geef je bestanden de afgesproken naam.",
           "scores": {
-            "4.1": 1.3,
-            "4.2": 1.5,
-            "4.6": 2
+            "4.1": 0.3,
+            "4.2": 0.5,
+            "4.6": 1
           }
         }
       }
@@ -662,9 +662,9 @@
         "CRS01": 1,
         "CRS02": 1,
         "CRS21": 1,
-        "CRS22": 2,
+        "CRS22": 1,
         "CRS06": 1,
-        "CRS18": 2,
+        "CRS18": 1,
         "CRS20": 1,
         "CRS27": 1,
         "CRS23": 1,
@@ -697,7 +697,7 @@
             },
             {
               "code": "CRS22",
-              "gewicht": 2
+              "gewicht": 1
             }
           ]
         },
@@ -711,7 +711,7 @@
             },
             {
               "code": "CRS18",
-              "gewicht": 2
+              "gewicht": 1
             }
           ]
         },
@@ -761,47 +761,47 @@
       "evaluations": {
         "0b2d4d6f3a": {
           "criteriaLevels": {
-            "CRS01": 1,
+            "CRS01": 3,
             "CRS02": 2,
-            "CRS04": 1,
-            "CRS06": 2,
-            "CRS18": 2,
-            "CRS20": 2,
-            "CRS21": 2,
-            "CRS22": 2,
-            "CRS23": 2,
-            "CRS27": 2,
-            "GEC01": 3,
-            "GEC02": 1
-          },
-          "feedback": "Je opgeleverde zipversie heeft een warme, verzorgde uitstraling met vier werkende pagina's en een fijne afwisselende indeling op de startpagina. In style.css ontbreekt echter een puntkomma na grid-template-columns bij .recept-inhoud, waardoor het tweekoloms raster op alle receptpagina's wegvalt en de foto groot onderaan terechtkomt. De HTML-structuur vraagt nog opruimwerk: op de startpagina werden een footer met generieke voorbeeldtekst (MijnWebsite) en een los style-blok onderaan na html geplakt, terwijl op de receptpagina's geen footer, geen main, geen doctype en een dubbele stylesheet-link staan. Pas ook de paginatitel en hoofdtitel per recept aan (bij pastasalade staat nog Pasta Carbonara), vul de ontbrekende alt-teksten op recept 1 en 2 aan en kies consequent Nederlands in plaats van gemengde Engelse labels. Volg de afgesproken mapstructuur zonder losse submap site of ongebruikte kookboek.css en werk je OneDrive-map bij met je nieuwste versie. Vormelijk een fijne basis, maar kijk je code grondiger na.",
-          "scores": {
-            "4.1": 7.5,
-            "4.2": 10,
-            "4.3": 10,
-            "4.4": 10,
-            "4.5": 7.5,
-            "4.6": 10
-          }
-        },
-        "539ecc3e56": {
-          "criteriaLevels": {
-            "CRS01": 2,
-            "CRS02": 3,
-            "CRS04": 3,
+            "CRS04": 2,
             "CRS06": 3,
-            "CRS18": 3,
+            "CRS18": 2,
             "CRS20": 3,
-            "CRS21": 2,
+            "CRS21": 3,
             "CRS22": 2,
             "CRS23": 3,
             "CRS27": 2,
             "GEC01": 3,
-            "GEC02": 2
+            "GEC02": 1
           },
-          "feedback": "Je bouwde een zuivere, zelfgeschreven multipage website met een passende maritieme kleursfeer en een knap eigen logo. Alle vier de pagina's werken foutloos met een nette semantische opbouw, een werkend driekoloms kaartenraster en SVG-iconen in de footer, en je OneDrive-map komt volledig overeen met je zip. Enkele details kan je nog aanscherpen: schaal kaartafbeeldingen via CSS (width 100 procent) en beperk de foto op detailpagina's met een specifieke regel in plaats van vaste HTML-breedtes, geef de doorkliklinks op de kaarten een knopopmaak en lijn de footer horizontaal uit met Flexbox. Gebruik op de receptpagina's de naam van het gerecht als hoofdtitel in plaats van Recept 1, 2 en 3, zet aanhalingstekens rond id-waarden en haal de losse ai- en pdf-bestanden uit de webmap. Let tot slot op de underscore in recept_1.html en kleine letters in afbeeldingsnamen. Verder technisch en vormelijk sterk gewerkt.",
+          "feedback": "Je website heeft een warme, verzorgde uitstraling met een leuk detail in het logo, goede pagina's en een fijne afwisselende indeling op de startpagina. In je OneDrive-versie werkte het tweekoloms raster op de receptpagina's goed, maar in de zip ontbreekt een puntkomma na grid-template-columns (.recept-inhoud), waardoor de lay-out wegvalt. Op de startpagina staan een footer met voorbeeldtekst (MijnWebsite) en een los style-blok onderaan na html, en op de receptpagina's ontbreken doctype, main en footer. Bij de pastasalade werd de titel niet aangepast. Gebruik ook consequent Nederlands en verwijder ongebruikte bestanden zoals kookboek.css. Vormelijk is dit een meer dan fijne basis met knappe inhoud. Kijk alles nog goed na bij het indienen of afwerken op OneDrive.",
           "scores": {
             "4.1": 12.5,
+            "4.2": 12.5,
+            "4.3": 12.5,
+            "4.4": 12.5,
+            "4.5": 10,
+            "4.6": 12.5
+          }
+        },
+        "539ecc3e56": {
+          "criteriaLevels": {
+            "CRS01": 3,
+            "CRS02": 3,
+            "CRS04": 3,
+            "CRS06": 3,
+            "CRS18": 3,
+            "CRS20": 2,
+            "CRS21": 2,
+            "CRS22": 2,
+            "CRS23": 3,
+            "CRS27": 3,
+            "GEC01": 3,
+            "GEC02": 2
+          },
+          "feedback": "Je bouwde een zuivere multipage-website met een passende maritieme kleursfeer en een leuk eigen logo. Alle vier de pagina's werken foutloos met een nette semantische opbouw, een werkend driekoloms kaartenraster en SVG-iconen in de footer. De mapstructuur zit goed. Enkele details kan je nog aanscherpen: schaal kaartafbeeldingen via CSS (width: 100%), beperk de foto op detailpagina's met een specifieke regel in plaats van vaste HTML-breedtes en lijn de footer best wat uit met bijvoorbeeld Flexbox. Door de brede lay-out worden tekstregels soms ook vrij lang; met een maximale breedte blijft de tekst vlotter leesbaar. Gebruik op de receptpagina's de naam van het gerecht als hoofdtitel in plaats van 'Recept 1', 'Recept 2' en 'Recept 3', zet telkens aanhalingstekens rond id-waarden en steek AI- en pdf-bestanden best ook in een eigen submap. Verder technisch en vormelijk sterk gewerkt.",
+          "scores": {
+            "4.1": 15,
             "4.2": 10,
             "4.3": 15,
             "4.4": 12.5,
@@ -812,26 +812,26 @@
         "60c8618064": {
           "criteriaLevels": {
             "CRS01": 2,
-            "CRS02": 2,
-            "CRS04": 1,
+            "CRS02": 3,
+            "CRS04": 2,
             "CRS06": 3,
-            "CRS18": 2,
+            "CRS18": 3,
             "CRS20": 3,
             "CRS21": 2,
-            "CRS22": 2,
+            "CRS22": 3,
             "CRS23": 3,
             "CRS27": 2,
             "GEC01": 3,
-            "GEC02": 2
+            "GEC02": 3
           },
-          "feedback": "Je bouwde zelfstandig een volledige en herkenbare multipage website rond sushi, met een werkend driekoloms kaartenraster, een consistente Flexbox-header en -footer met SVG-iconen en alle drie de recepten netjes uitgewerkt. Op alle drie de receptpagina's zit wel een kapotte link in de navigatie (href staat op recep in plaats van recept_1.html) en bleef de paginatitel op Home staan. Visueel hebben de gele links te weinig contrast op de lichtgele achtergrond en op de receptpagina's schaalt de foto naar de volledige schermbreedte omdat een specifieke regel voor de inleidingsfoto ontbreekt. In CSS staat letter-spacing met een komma in plaats van een punt, en in de HTML van recept 1 staan een kop en alinea rechtstreeks in de ol-lijst. Houd je webmap proper zonder onderzoeks- of schetsbestanden en zet je laatste versie ook altijd in OneDrive (daar staat nog een oudere versie zonder iconen). Verder een fijne, eigen uitwerking.",
+          "feedback": "Je bouwde zelfstandig een volledige en herkenbare multipagewebsite rond sushi, met een werkend driekolomskaartenraster, een consistente Flexbox-header en -footer met SVG-iconen en alle drie de recepten netjes uitgewerkt. Vormelijk heeft het geheel veel eigenheid en merk je meteen dat het zelfgemaakt en bewust gezocht is. De gele links hebben wat weinig contrast op de lichtgele achtergrond. Op alle drie de receptpagina's zit een kapotte link in de navigatie (de href staat op recep in plaats van recept_1.html). In CSS staat letter-spacing nog met een komma in plaats van een punt. Plaats de extra videolink op recept 1 best na de ol-lijst in plaats van erin (enkel li-elementen horen rechtstreeks in een lijst). Het is wel zeker een leuke extra. Steek je onderzoekspdf en schetsbestanden best in een aparte submap. Verder een sterke en fijne, eigen uitwerking.",
           "scores": {
-            "4.1": 10,
-            "4.2": 10,
-            "4.3": 11.7,
+            "4.1": 12.5,
+            "4.2": 12.5,
+            "4.3": 15,
             "4.4": 12.5,
-            "4.5": 12.5,
-            "4.6": 10
+            "4.5": 15,
+            "4.6": 12.5
           }
         },
         "7b34d9351e": {
@@ -839,7 +839,7 @@
             "CRS01": 2,
             "CRS02": 3,
             "CRS04": 3,
-            "CRS06": 2,
+            "CRS06": 3,
             "CRS18": 2,
             "CRS20": 2,
             "CRS21": 2,
@@ -849,11 +849,11 @@
             "GEC01": 3,
             "GEC02": 2
           },
-          "feedback": "Je realiseerde een volledige en overzichtelijke website van vier pagina's die trouw blijft aan je eigen wireframe, met een sterke tweekoloms opbouw op de receptpagina's en unieke paginatitels. Je HTML zit proper in elkaar en je zip en OneDrive stemmen volledig overeen. De footer verschilt wel sterk tussen de startpagina en de receptpagina's en mist de sociale media-iconen, en de hoofdtitel in de header oogt wat onafgewerkt als enkel Latijns-Amerikaanse. Op de empanadafoto staat een zichtbaar copyright-watermerk en het beeld rekt wat uit in het hoge kader; vermijd ook spaties in afbeeldingsnamen. In style.css staan meerdere dubbele en elkaar overschrijvende regels en media queries: ruim gekopieerde of gegenereerde code altijd grondig op. Verder een verzorgd en functioneel resultaat.",
+          "feedback": "Je realiseerde een volledige en overzichtelijke website van vier pagina's die trouw blijft aan je eigen wireframe, met een sterke tweekoloms opbouw op de receptpagina's en unieke paginatitels. Je HTML zit proper in elkaar.. De footer verschilt wel sterk tussen de startpagina en de receptpagina's en mist de sociale media-iconen, en de hoofdtitel in de header oogt wat onafgewerkt als enkel Latijns-Amerikaanse. De gebruikte foto's zijn van lage kwaliteit, ook al kreeg je daar eerder al feedback over. Op de empanadafoto staat bovendien een zichtbaar copyright-watermerk en het beeld rekt wat uit in het hoge kader. In style.css staan meerdere dubbele en elkaar overschrijvende regels en media queries: ruim gekopieerde of gegenereerde code altijd grondig op. Verder een verzorgd en functioneel resultaat.",
           "scores": {
             "4.1": 12.5,
             "4.2": 10,
-            "4.3": 10,
+            "4.3": 12.5,
             "4.4": 12.5,
             "4.5": 10,
             "4.6": 15
@@ -871,74 +871,74 @@
             "CRS22": 2,
             "CRS23": 1,
             "CRS27": 1,
-            "GEC01": 0,
+            "GEC01": 1,
             "GEC02": 0
           },
-          "feedback": "De bovenste helft van je startpagina heeft al een warme kleursfeer en een werkend driekoloms kaartenraster voor je drie Surinaamse gerechten. De drie receptpagina's in je OneDrive-map zijn echter volledig leeg, terwijl je de voorbeeldcode van recept 1 onderaan in index.html hebt geplakt met een tweede documentstructuur en oningevulde voorbeeldteksten. In de code zitten meerdere fouten: een ontbrekend doctype bovenaan, een spelfout in de img-tag van het logo (imgsrc aan elkaar en fout pad), een niet-afgesloten footer en een kapotte voorbeeldafbeelding. Zwarte tekst op donkerrode knoppen leest moeilijk en de sociale media-iconen in de footer ontbreken. De bestanden werden bovendien pas op 23/11 nog aangepast, ruim na de deadline. Werk eerst de drie aparte receptpagina's proper uit en controleer elke pagina in de browser.",
+          "feedback": "De bovenste helft van je startpagina heeft al een warme kleursfeer en een werkend kaartenraster met drie kolommen voor je drie Surinaamse gerechten. De drie receptpagina's in je OneDrive-map zijn echter volledig leeg. In de code zitten meerdere fouten: het logo laadt niet (img src aan elkaar en fout pad) en een niet-afgesloten footer. Zwarte tekst op donkerrode knoppen leest wat moeilijk en de socialemedia-iconen in de footer ontbreken. Werk de drie aparte receptpagina's proper uit en controleer elke pagina in de browser. Er ontbreekt te veel om een degelijke beoordeling te maken.",
           "scores": {
             "4.1": 5,
-            "4.2": 8.3,
-            "4.3": 1.7,
+            "4.2": 7.5,
+            "4.3": 2.5,
             "4.4": 5,
             "4.5": 2.5,
-            "4.6": 2.5
+            "4.6": 5
           }
         },
         "8ec556f315": {
           "criteriaLevels": {
-            "CRS01": 1,
-            "CRS02": 2,
-            "CRS04": 0,
-            "CRS06": 2,
+            "CRS01": 3,
+            "CRS02": 3,
+            "CRS04": 2,
+            "CRS06": 3,
             "CRS18": 2,
             "CRS20": 3,
             "CRS21": 3,
-            "CRS22": 2,
-            "CRS23": 2,
+            "CRS22": 3,
+            "CRS23": 3,
             "CRS27": 2,
             "GEC01": 3,
-            "GEC02": 1
+            "GEC02": 2
           },
-          "feedback": "Je opgeleverde zipversie oogt visueel warm en verzorgd, met een originele visuele ingrediëntenlijst op de drie receptpagina's en een fijne tweekoloms weergave van de bereidingsstappen. In index.html loopt de HTML-structuur wel stevig door elkaar: het doctype ontbreekt, body en html worden midden in het bestand al afgesloten voor het tweede main-element en de knop in de hero heeft geen href. Op recept 2 en 3 bleef de paginatitel op Fajita wrap staan, op de startpagina gebruikt het kaartenoverzicht Flexbox in plaats van Grid en bij de tips staat de inleiding niet mee gecentreerd. De geavanceerde CSS op de receptpagina's (met een niet-bestaand fontbestand en een achtergebleven commentaarregel) wijst op stevige AI-hulp: zorg dat je alle code zelf begrijpt en opschoont. Let op kleine letters zonder spaties voor je beeldenmap en bestandsnamen, en werk ook je OneDrive-map bij want daar staan recept 2 en 3 nog leeg. Vormelijk een sterke basis, maar besteed meer aandacht aan zuivere HTML en bestandsbeheer.",
+          "feedback": "Je opgeleverde zipversie oogt visueel warm en verzorgd, met een originele visuele ingrediëntenlijst op de drie receptpagina's en een fijne tweekolomsweergave van de bereidingsstappen. In index.html loopt de HTML-structuur wel door elkaar: het doctype ontbreekt, body en html worden middenin het bestand al afgesloten voor een tweede main-element en de knop in de hero heeft geen href. Op recept 2 en 3 bleef de paginatitel op Fajita wrap staan. Op de startpagina gebruikt het kaartenoverzicht Flexbox in plaats van Grid, maar zeker oké! Bij de tips staat de inleiding niet mee gecentreerd, wat qua lay-out wat onhandig oogt. De geavanceerde CSS op de pagina's (met een niet-bestaand fontbestand en een achtergebleven commentaarregel) wijst op AI-hulp: zorg wel dat je de code begrijpt en opschoont indien nodig. Alleszins knap zo te experimenteren met mogelijkheden! Werk ook je OneDrive-map bij, want daar staan recept 2 en 3 nog leeg. Vormelijk een sterke basis met ontzettend leuke extra's. Besteed nog wat aandacht aan de code.",
           "scores": {
-            "4.1": 7.5,
-            "4.2": 11.7,
-            "4.3": 10,
+            "4.1": 15,
+            "4.2": 15,
+            "4.3": 12.5,
             "4.4": 12.5,
-            "4.5": 7.5,
-            "4.6": 7.5
+            "4.5": 12.5,
+            "4.6": 12.5
           }
         },
         "9a8226cc52": {
           "criteriaLevels": {
             "CRS01": 1,
             "CRS02": 1,
-            "CRS04": 2,
+            "CRS04": 0,
             "CRS06": 1,
             "CRS18": 0,
             "CRS20": 1,
             "CRS21": 1,
-            "CRS22": 2,
-            "CRS23": 2,
-            "CRS27": 1,
-            "GEC01": 2,
+            "CRS22": 1,
+            "CRS23": 1,
+            "CRS27": 0,
+            "GEC01": 1,
             "GEC02": 0
           },
           "feedback": "Je zette een eerste basis van de startpagina op met Flexbox in de header en een driekoloms Grid voor de drie herfstrecepten. Alle drie de receptpagina's in je OneDrive-map zijn echter volledig leeg gebleven, waardoor de website niet functioneert. In index.html staan header en main verkeerd binnen het head-element en blijven er losse sluitingstags onderaan staan. Ook een footer, knopopmaak voor de links en gelijke beeldverhoudingen voor de drie foto's ontbreken nog. Let daarnaast op consequent gebruik van kleine letters in bestands- en mapnamen (Recept_1.html en Images). Werk alle gevraagde pagina's volledig uit en controleer je documentstructuur.",
           "scores": {
             "4.1": 5,
-            "4.2": 8.3,
-            "4.3": 1.7,
-            "4.4": 5,
-            "4.5": 5,
-            "4.6": 10
+            "4.2": 5,
+            "4.3": 2.5,
+            "4.4": 2.5,
+            "4.5": 2.5,
+            "4.6": 2.5
           }
         },
         "bcfe83d392": {
           "criteriaLevels": {
             "CRS01": 1,
-            "CRS02": 1,
-            "CRS04": 2,
+            "CRS02": 0,
+            "CRS04": 1,
             "CRS06": 1,
             "CRS18": 1,
             "CRS20": 2,
@@ -946,39 +946,39 @@
             "CRS22": 0,
             "CRS23": 1,
             "CRS27": 1,
-            "GEC01": 2,
+            "GEC01": 1,
             "GEC02": 1
           },
-          "feedback": "Je verwerkte je drie Aziatische recepten in een leesbare pagina met een warme kleursfeer en nette lijsten voor ingrediënten en bereiding. De kern van de opdracht werd echter niet gevolgd: er is maar één HTML-pagina met interne CSS in plaats van vier afzonderlijke pagina's gekoppeld aan een extern bestand style.css, en zowel Flexbox als CSS Grid ontbreken volledig. Bovenaan index.html ontbreken de html-, head- en title-elementen, de img-tag bij de noodlesoep is niet afgesloten en op geen enkele afbeelding staat een alt-tekst. Hernoem je beelden zonder spaties of schermafbeelding-namen en voorzie de gevraagde sociale media-iconen. Volg de technische vereisten van de opdracht nauwkeuriger op.",
+          "feedback": "Je verwerkte je drie Aziatische recepten op een leesbare pagina met een warme kleursfeer, nette lijsten voor ingrediënten en bereiding en een navigatie die vlot naar de afzonderlijke onderdelen springt. De kern van de opdracht werd echter niet gevolgd: er is maar één HTML-pagina met interne CSS in plaats van vier afzonderlijke pagina's gekoppeld aan een extern bestand style.css, en zowel Flexbox als CSS Grid ontbreken volledig. Bovenaan index.html ontbreken de html-, head- en title-elementen. Daarnaast is de img-tag bij de noedelsoep niet afgesloten en staat er op geen enkele afbeelding een alt-tekst. Hernoem je beelden zonder spaties of schermafbeeldingnamen en voorzie de gevraagde socialemedia-iconen. Jammer, want de inhoud is goed verwerkt en het ziet er verder goed uit, maar volg de opdrachtvereisten nauwkeuriger op.",
           "scores": {
-            "4.1": 5,
-            "4.2": 3.3,
+            "4.1": 2.5,
+            "4.2": 5,
             "4.3": 5,
             "4.4": 7.5,
             "4.5": 5,
-            "4.6": 10
+            "4.6": 5
           }
         },
         "c8424a486b": {
           "criteriaLevels": {
             "CRS01": 3,
-            "CRS02": 3,
+            "CRS02": 2,
             "CRS04": 3,
-            "CRS06": 2,
-            "CRS18": 1,
+            "CRS06": 3,
+            "CRS18": 3,
             "CRS20": 3,
             "CRS21": 3,
-            "CRS22": 2,
+            "CRS22": 3,
             "CRS23": 3,
             "CRS27": 2,
             "GEC01": 3,
             "GEC02": 3
           },
-          "feedback": "Je website oogt grafisch erg strak, met een sterke typografische hiërarchie, warme kleursfeer, nette bestandsnamen en een foutloze navigatie doorheen alle vier de pagina's. De uitgebreide code met JavaScript, geavanceerde CSS en ARIA-attributen die bovendien al vóór je wireframeschetsen werd aangemaakt, toont duidelijk dat er zwaar op AI-hulp werd geleund. Dat maakt het moeilijk om je eigen vooruitgang in HTML en CSS in te schatten: gebruik zulke tools hoogstens als ondersteuning en zorg dat je de gevraagde basis eerst zelfstandig opbouwt. Op detailniveau ontbreken de gevraagde sociale media-iconen in de footer (instagram.svg bleef ongebruikt in de map), staat dezelfde foto twee keer vlak onder elkaar op elke receptpagina en zaten het workspace- en zipbestand nog mee in de map. Verder vormelijk en technisch verzorgd opgeleverd.",
+          "feedback": "Je website oogt grafisch erg strak, met een sterke typografische hiërarchie, warme kleursfeer, nette bestandsnamen en een foutloze navigatie door de pagina's. De uitgebreide code met JavaScript, geavanceerde CSS en ARIA-attributen die werd aangemaakt, toont aan dat er veel op AI-hulp werd geleund. Dat maakt het moeilijk om je eigen vooruitgang in HTML en CSS in te schatten: gebruik het als ondersteuning en zorg dat je de gevraagde basis ook zelfstandig snapt en opbouwt. Op detailniveau ontbreken de gevraagde sociale media-iconen in de footer (instagram.svg bleef ongebruikt in de map) en staat dezelfde foto twee keer vlak onder elkaar op elke receptpagina. Het centreren van het harticoontje werd niet opgelost ondanks de feedback daaromtrent. Wel zeer knap dat je hier zo ver mee experimenteert! Vormelijk en technisch verzorgd opgeleverd.",
           "scores": {
-            "4.1": 15,
-            "4.2": 11.7,
-            "4.3": 6.7,
+            "4.1": 12.5,
+            "4.2": 15,
+            "4.3": 15,
             "4.4": 12.5,
             "4.5": 15,
             "4.6": 15
@@ -986,51 +986,51 @@
         },
         "d61daca6ab": {
           "criteriaLevels": {
-            "CRS01": 1,
-            "CRS02": 1,
-            "CRS04": 1,
-            "CRS06": 2,
+            "CRS01": 3,
+            "CRS02": 2,
+            "CRS04": 3,
+            "CRS06": 3,
             "CRS18": 2,
             "CRS20": 2,
-            "CRS21": 2,
-            "CRS22": 1,
-            "CRS23": 2,
-            "CRS27": 1,
-            "GEC01": 0,
-            "GEC02": 1
+            "CRS21": 3,
+            "CRS22": 2,
+            "CRS23": 3,
+            "CRS27": 2,
+            "GEC01": 2,
+            "GEC02": 2
           },
-          "feedback": "Je zette een eigenzinnig en herkenbaar receptenboek neer met zelfgekozen Google Fonts en speelse visuele accenten zoals het aardbei-icoon en het verloop op het hero-beeld. Technisch blijven er nog wat knelpunten: de zwarte scripttekst van je navigatie is op het rood-wit geruite achtergrondpatroon nauwelijks leesbaar, en voor het kaartenoverzicht gebruikte je geen CSS Grid. In de HTML-code zitten structuurfouten: een niet-afgesloten link in de header, dubbele body- en html-tags op de receptpagina's, een footer buiten body op de startpagina, ontbrekende section-, article- en main-elementen en herhaalde id-waarden. Ook de paginatitels van de drie recepten bleven op Document staan en Index.html heeft een hoofdletter. In style.css staan enkele syntaxfoutjes zoals een lege border-style en een ongeldige font-weight. Je leverde de afgewerkte versie twee dagen te laat in via Te laat en je OneDrive bevat nog een oudere versie. Fijne persoonlijke aanpak, maar houd deadlines en basisstructuur nauwkeuriger in het oog.",
+          "feedback": "Je zette een eigenzinnig en herkenbaar receptenboek neer met zelfgekozen Google Fonts en fijne visuele vondsten zoals het aardbeiicoon, het masker en verloop op de herofoto en een volledig werkende navigatie tussen de vier pagina's. Ook je mapstructuur is proper in orde. De zwarte scripttekst van de navigatie leest wel wat moeilijk op het rood-witgeruite patroon. Daarnaast moet je vrij ver scrollen voor de inhoud begint en ontbreekt een korte inleidingstekst op de startpagina. In de HTML zitten nog wat structuurfouten: een niet-afgesloten link in de header, dubbele body- en html-tags op de receptpagina's, een footer buiten de body, ontbrekende section- en article-elementen en herhaalde id-waarden. Pas ook de paginatitels van de recepten aan (die staan nog op Document), gebruik kleine letters voor index.html en kuis kleine CSS-foutjes op (lege border-style en een te hoge font-weight). Je diende twee dagen na de deadline in via Te laat. Fijne eigen aanpak – besteed nog wat extra aandacht aan je basisstructuur en deadlines.",
           "scores": {
-            "4.1": 5,
-            "4.2": 6.7,
-            "4.3": 10,
-            "4.4": 7.5,
-            "4.5": 7.5,
-            "4.6": 2.5
+            "4.1": 12.5,
+            "4.2": 12.5,
+            "4.3": 12.5,
+            "4.4": 10,
+            "4.5": 12.5,
+            "4.6": 12.5
           }
         },
         "dc2916b34a": {
           "criteriaLevels": {
-            "CRS01": 1,
-            "CRS02": 2,
+            "CRS01": 3,
+            "CRS02": 3,
             "CRS04": 2,
-            "CRS06": 2,
-            "CRS18": 1,
-            "CRS20": 2,
+            "CRS06": 3,
+            "CRS18": 2,
+            "CRS20": 3,
             "CRS21": 2,
             "CRS22": 3,
-            "CRS23": 1,
-            "CRS27": 1,
+            "CRS23": 3,
+            "CRS27": 2,
             "GEC01": 3,
-            "GEC02": 1
+            "GEC02": 2
           },
-          "feedback": "De vormgeving van je startpagina en tweede receptpagina oogt rustig en verzorgd, met een nette Flexbox-header en -footer en een evenwichtig driekoloms kaartenraster. Door enkele slordigheden werkt de website echter maar gedeeltelijk: recept_3.html is leeg omdat je het derde gerecht opsloeg als recepten pagina.html, en recept_1.html mist de koppeling naar style.css, de header en de footer en heeft de main-inhoud na de sluitende body- en html-tag staan. De foto van de shakshuka laadt op geen enkele pagina door een verkeerd pad (shakshuka-1.jpg en shaksuka in plaats van images/shakshuka.jpg). In index.html ontbreken sluitende tags onderaan en in style.css staat het blok voor de receptpagina's er dubbel in. Test elke pagina en elke link altijd zelf in de browser voor je oplevert.",
+          "feedback": "Je bouwde een rustige en verzorgde multipage-website met een nette Flexbox-header en -footer, SVG-iconen, een evenwichtig driekoloms kaartenraster en foutloos ladende afbeeldingen op alle vier de pagina's. Goed dat je het werk nog verder hebt bijgewerkt zodat alle receptpagina's nu volledig functioneren. Vormelijk is het geheel helder en overzichtelijk, al oogt het nog wat template-achtig en mag er gerust wat meer eigen karakter in. Kijk je code wel nog eens grondig na: in index.html ontbreken onderaan een sluitende a-tag bij Facebook en de sluitende footer-, body- en html-tags, in recept_1.html staat footer dubbel genest en in style.css komt het blok voor de receptpagina's twee keer voor. Kuis tot slot overbodige bestanden uit je webmap (zoals recepten pagina.html en plaats docx-bestand in een submap). Verder een verzorgd en functioneel resultaat.",
           "scores": {
-            "4.1": 7.5,
-            "4.2": 13.3,
-            "4.3": 6.7,
-            "4.4": 7.5,
-            "4.5": 5,
+            "4.1": 15,
+            "4.2": 12.5,
+            "4.3": 12.5,
+            "4.4": 12.5,
+            "4.5": 12.5,
             "4.6": 12.5
           }
         }

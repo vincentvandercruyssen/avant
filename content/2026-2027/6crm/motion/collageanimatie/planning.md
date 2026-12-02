@@ -98,3 +98,25 @@
 * **CRS16:** Een gelaagde, naadloze collageanimatie (10–20 seconden) realiseren met voelbare diepte en tactiele cut-out beweging.
 * **CRS22:** Beeldfragmenten, texturen, schaduwen en kleuraccenten esthetisch harmoniseren tot één samenhangend geheel.
 * **CRS04:** Werkbestanden en assets overzichtelijk ordenen in `VoornaamA_Collage/` op de OneDrive-vakmap.
+
+## Les 5 03/12/2026 (Motion)
+
+### Collageanimatie: Verder uitwerken animatie, diepte en naadloze loop
+
+### Lesverloop & inhoud
+1. **Verder uitwerken 2.5D-lagen en zwaartekrachtbeweging:**
+   * Uitbouwen en verfijnen van de collageanimatie in After Effects volgens het storyboard en de shotlist uit `VoornaamA_Collage-Onderzoek.pdf`.
+   * Versterken van de dieptewerking tussen de papieren fragmenten met schaduwwerking, textuuroverlays en gevarieerde zwaartekrachtbewegingen.
+2. **Naadloze loop en witruimte voor typoloops:**
+   * Afstemmen van begin- en eindframe tot een naadloze loop (10–20 seconden) met natuurlijk ritme en *easings*.
+   * Bewaken van voldoende witruimte en kleurcontrast zodat de zwevende woordloops uit *Typoloops* leesbaar over de collage-hero vallen.
+3. **Procesmateriaal en bestandsbeheer voor de winterstop:**
+   * Vastleggen van korte schermopnames of tussenstappen als procesmateriaal voor *Making-of*.
+   * Ordelijk opslaan van het After Effects-project, de assets en een eventuele test-export in `VoornaamA_Collage/` op de OneDrive-vakmap.
+
+### Leerplandoelen
+* **CRS06:** Vlot en zelfstandig werken met Photoshop-lagen en After Effects voor de opbouw van de collageanimatie.
+* **CRS16:** Een gelaagde, naadloze collageanimatie (10–20 seconden) realiseren met voelbare diepte en tactiele cut-out beweging.
+* **CRS22:** Beeldfragmenten, texturen, schaduwen en kleuraccenten esthetisch harmoniseren tot één samenhangend geheel.
+* **CRS24:** De compositie en witruimte afstemmen op de leesbaarheid van de zwevende typoloops op de mobiele expopagina.
+* **CRS04:** Werkbestanden, assets en tussentijdse exports overzichtelijk ordenen in `VoornaamA_Collage/` op de OneDrive-vakmap.

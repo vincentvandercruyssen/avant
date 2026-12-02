@@ -86,7 +86,7 @@ Voor de Jeugdboekenmaand 2027 rond het thema Water breng je statische illustrati
 
 Een geslaagde loop heeft geen begin of einde: het laatste beeldframe sluit perfect aan op het eerste frame zonder schok of hapering.
 
-{{< pinboard url="https://www.pinterest.com/vincentvandercruyssen/water-motion-loops/" >}}
+{{< pinboard url="https://www.pinterest.com/vincentvandercruyssen/water-loops/" >}}
 
 ![Voorbeeld interactieve infographic met centrale mascotte en zwevende iconen](img/infographic-voorbeeld.jpg?w=60%)
 

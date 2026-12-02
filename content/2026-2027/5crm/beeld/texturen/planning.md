@@ -46,3 +46,25 @@
 * **CRS11:** De texturen doordacht uitsnijden en afwerken tot direct inzetbare grafische achtergronden.
 * **CRS23:** De bewerkte texturen controleren op strikte 300 dpi resolutie, kleurprofiel en afwezigheid van compressiefouten.
 * **CRS04:** De projectmap, contactblad en bewerkte bestanden ordelijk bewaren en beheren op de eigen OneDrive-vakmap.
+
+## Les 3 03/12/2026 (Beeld)
+
+### Texturen: Afwerking, oplevering en opstart onderzoek Howto
+
+### Lesverloop & inhoud
+1. **Afwerken beeldbewerking & export op 300 dpi:**
+   * Finetunen van de vijf geselecteerde texturen op contrast, doortekening en kleurbalans in functie van grafische inzetbaarheid.
+   * Controleren van resolutie (exact 300 dpi, minimaal 3000 px langs de lange zijde) en exporteren als `VoornaamA_Textuur-01.jpg` t.e.m. `05.jpg` in `03_bewerkt_300dpi/`.
+2. **Controle contactblad & projectpakket:**
+   * Nakijken of `VoornaamA_Texturen-Contactblad.pdf` en alle ruwe opnames in `01_raw/` aanwezig en correct benoemd zijn.
+   * Bundelen van de volledige projectmap tot `VoornaamA_Texturen.zip` en tijdig indienen via Smartschool.
+3. **Opstart onderzoek Howto (richting januari):**
+   * Verkennen van de opdracht *Howto* en verzamelen van eerste inspiratievoorbeelden voor de procesvideo.
+   * Aanzet tot `VoornaamA_Howto-Onderzoek.pdf` in de OneDrive-vakmap.
+
+### Leerplandoelen
+* **CRS10:** Contrast, doortekening in hooglichten/schaduwen en kleurbalans vakkundig optimaliseren.
+* **CRS11:** De texturen doordacht uitsnijden en afwerken tot direct inzetbare grafische achtergronden.
+* **CRS23:** De vijf afgewerkte texturen controleren op strikte 300 dpi resolutie, kleurprofiel en afwezigheid van compressiefouten.
+* **CRS27:** Het volledige projectpakket `VoornaamA_Texturen.zip` volgens de afgesproken mappenstructuur opleveren.
+* **GEC01:** De deadline en alle inleverafspraken van de oplevering stipt naleven.
