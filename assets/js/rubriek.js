@@ -1107,7 +1107,7 @@
     feedbackBox.innerHTML = `
       <div class="feedback-header">
         <label for="student-feedback-input" class="feedback-label">
-          💬 Feedback & Opmerkingen voor <strong>${escapeHtml(student.displayLabel)}</strong>:
+          💬 Terugkoppeling & opmerkingen voor <strong>${escapeHtml(student.displayLabel)}</strong>:
         </label>
         ${!useRubrics ? `
           <div class="quick-test-input-wrap" title="Geef één toetsscore in die gelijktijdig wordt toegekend aan alle doelen van deze toets">

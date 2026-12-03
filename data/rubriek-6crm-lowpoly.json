@@ -1,0 +1,226 @@
+{
+  "source": "Avant Local Grading System",
+  "version": "2.2.0",
+  "assignmentId": "6crm-lowpoly",
+  "classGroup": "6CRM",
+  "lastUpdated": "2026-12-03T17:09:26.677+01:00",
+  "submissions": {
+    "oplevering": {
+      "id": "oplevering",
+      "title": "Lowpoly Oplevering",
+      "deadline": "10/11",
+      "weight": 15,
+      "criteriaWeights": {
+        "CRS01": 1,
+        "CRS02": 1,
+        "16.04": 1,
+        "CRS22": 1,
+        "CRS06": 1,
+        "CRS13": 1,
+        "CRS17": 2,
+        "CRS20": 1,
+        "CRS27": 1,
+        "CRS08": 1,
+        "CRS23": 1,
+        "CRS04": 1,
+        "GEC01": 1
+      },
+      "clusters": [
+        {
+          "id": "4.1",
+          "naam": "Analyse & workflow",
+          "criteria": [
+            {
+              "code": "CRS01",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS02",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.2",
+          "naam": "Design & lay-out",
+          "criteria": [
+            {
+              "code": "16.04",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS22",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.3",
+          "naam": "Multimediaproductie",
+          "criteria": [
+            {
+              "code": "CRS06",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS13",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS17",
+              "gewicht": 2
+            }
+          ]
+        },
+        {
+          "id": "4.4",
+          "naam": "Release & presentatie",
+          "criteria": [
+            {
+              "code": "CRS20",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS27",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.5",
+          "naam": "Kwaliteit & context",
+          "criteria": [
+            {
+              "code": "CRS08",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS23",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.6",
+          "naam": "Professionele competenties",
+          "criteria": [
+            {
+              "code": "CRS04",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC01",
+              "gewicht": 1
+            }
+          ]
+        }
+      ],
+      "evaluations": {
+        "0b6de5c593": {
+          "criteriaLevels": {
+            "16.04": 3,
+            "CRS01": 3,
+            "CRS02": 3,
+            "CRS04": 2,
+            "CRS06": 2,
+            "CRS08": 3,
+            "CRS13": 3,
+            "CRS17": 3,
+            "CRS20": 3,
+            "CRS22": 3,
+            "CRS23": 1,
+            "CRS27": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je lowpoly-diorama zit visueel zeer sterk in elkaar: de toren, het dak, het eiland, het water en de procedurele materialen vormen een samenhangend geheel en de Cycles-render is netjes verzorgd. Knap dat je goed op de terugkoppeling bent ingegaan. Wel blijkt uit het werkbestand dat enkele bijkomende onderdelen (bomen, plantjes en raamvulling) extern zijn geïmporteerd (via add-on en/of ouder blend-bestand), terwijl de opdracht strikt eigen modelleerwerk vroeg. Let bij het opslaan op dubbele extensies. Verder vormelijk sterk uitgewerkt.",
+          "scores": {
+            "4.1": 15,
+            "4.2": 15,
+            "4.3": 13.8,
+            "4.4": 12.5,
+            "4.5": 10,
+            "4.6": 12.5
+          }
+        },
+        "37bc16a272": {
+          "criteriaLevels": {
+            "16.04": 3,
+            "CRS01": 3,
+            "CRS02": 3,
+            "CRS04": 3,
+            "CRS06": 2,
+            "CRS08": 2,
+            "CRS13": 3,
+            "CRS17": 3,
+            "CRS20": 3,
+            "CRS22": 2,
+            "CRS23": 3,
+            "CRS27": 3,
+            "GEC01": 3
+          },
+          "feedback": "Sterke vooruitgang ten opzichte van je eerste versie: de nachtscène met koplampen, straatverlichting, bomen en bloemen maakt er een origineel diorama van, zelf gemodelleerd en stipt met de juiste bestandsnamen ingeleverd. De lichtbundels en schaduwen brengen een mooie sfeer, al oogt de scène in Cycles nog mooier en net iets dramatischer. Door materialen op standaard roughness (0.5) ogen weg en gras wat glanzend, en de harde grijze horizon breekt met de gehele esthetiek. Verder zeer creatief en zelfstandig gewerkt.",
+          "scores": {
+            "4.1": 15,
+            "4.2": 12.5,
+            "4.3": 13.8,
+            "4.4": 15,
+            "4.5": 12.5,
+            "4.6": 15
+          }
+        },
+        "bfa5afc5c6": {
+          "criteriaLevels": {
+            "16.04": 3,
+            "CRS01": 3,
+            "CRS02": 3,
+            "CRS04": 2,
+            "CRS06": 3,
+            "CRS08": 2,
+            "CRS13": 3,
+            "CRS17": 3,
+            "CRS20": 2,
+            "CRS22": 3,
+            "CRS23": 3,
+            "CRS27": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je waterput is knap gemodelleerd in lowpoly-stijl: de stenen ringen, dakpannen, het houten kader en de keitjes rond de voet zitten zeer goed in elkaar. Sterk hoe je diepgaand hebt geëxperimenteerd met allerhande functionaliteiten en modifiers. De jpg-render ziet er goed uit, al mocht het net iets lichter en had de bovenste balk beter op Shade Flat ingesteld gestaan. Het Blender-bestand stemt niet overeen met je render (nog op EEVEE, zonder gerichte belichting en met afgesneden achtergrond door de clipafstand). Let op de naamgeving. Verder een meer dan degelijke 3D-modellering!",
+          "scores": {
+            "4.1": 15,
+            "4.2": 15,
+            "4.3": 15,
+            "4.4": 10,
+            "4.5": 12.5,
+            "4.6": 12.5
+          }
+        },
+        "d1effb49ee": {
+          "criteriaLevels": {
+            "16.04": 0,
+            "CRS01": 0,
+            "CRS02": 0,
+            "CRS04": 0,
+            "CRS06": 0,
+            "CRS08": 0,
+            "CRS13": 0,
+            "CRS17": 0,
+            "CRS20": 0,
+            "CRS22": 0,
+            "CRS23": 0,
+            "CRS27": 0,
+            "GEC01": 0
+          },
+          "feedback": "Je diende laattijdig enkel een Blender-bestand in onder een foute bestandsnaam, zonder gerenderde jpg. Uit het bestand blijkt dat de scène via een (AI-)script werd gegenereerd (Scripting-werkruimte, identieke modifiers, exacte waarden en standaardvormen). De camera staat bovendien willekeurig gericht. Goed dat je met scripting en AI experimenteert, de bedoeling was echter om vanuit een basisvorm het modelleergereedschap te onderzoeken. Zoals in de opdracht staat, levert een niet-eigen modelleercreatie 0 op. Laat het weten als je vastloopt in Blender. Je kan dit remediëren door een zelf gemodelleerd project in te dienen.",
+          "scores": {
+            "4.1": 0,
+            "4.2": 0,
+            "4.3": 0,
+            "4.4": 0,
+            "4.5": 0,
+            "4.6": 0
+          }
+        }
+      }
+    }
+  }
+}
