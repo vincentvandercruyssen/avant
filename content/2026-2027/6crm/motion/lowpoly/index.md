@@ -10,23 +10,52 @@ periode: "Oktober"
 thema: "Herhaling"
 software:
   - "Blender 3D"
-leerplandoelen:
-  - code: "CRS01"
-    criterium: "Productievereisten analyseren (vrije keuze van beeldverhouding en resolutie, renderkwaliteit en oplevering van .blend en .jpg)."
-  - code: "CRS02"
-    criterium: "Doelgericht basismesh- en modelleertechnieken selecteren om een geometrisch lowpoly-object te construeren."
-  - code: "CRS06"
-    criterium: "Zelfstandig werken in Blender 3D (viewport navigatie, transformaties, edit mode, materialen, belichting en camera)."
-  - code: "CRS13"
-    criterium: "Zelfstandig een online tutorial analyseren en de technieken vertalen naar een eigen 3D-creatie."
-  - code: "CRS17"
-    criterium: "Illustratieve 3D-geometrie opbouwen en verfijnen (Loop Cut, Extrude, Inset en Shade Flat) tot een stijlvol lowpoly-beeld."
-  - code: "16.04"
-    criterium: "Vanuit verbeelding een eigen 3D-concept, kleurenpalet, cameracompositie en sfeerverlichting vormgeven."
-  - code: "CRS23"
-    criterium: "Het eindresultaat controleren op ruisvrije renderkwaliteit en strikt eigen modelleerwerk zonder externe assets."
-  - code: "CRS27"
-    criterium: "Het Blender-bestand en de render-afbeelding tijdig en conform de instructies inleveren via één Smartschool-indiening."
+indieningen:
+  - id: "oplevering"
+    titel: "Lowpoly Oplevering"
+    deadline: 2026-11-10
+    lesuren: 10
+    gewicht: 15
+    leerplandoelen:
+      - code: "CRS01"
+        gewicht: 1
+        criterium: "De productievereisten analyseren (zelfgekozen beeldverhouding en resolutie, renderkwaliteit en oplevering van .blend en .jpg)."
+      - code: "CRS02"
+        gewicht: 1
+        criterium: "Doelgericht basismesh- en modelleertechnieken selecteren om een geometrisch lowpoly-object te construeren."
+      - code: "16.04"
+        gewicht: 1
+        criterium: "Vanuit verbeelding een eigen 3D-concept, kleurenpalet, cameracompositie en sfeerverlichting vormgeven."
+      - code: "CRS22"
+        gewicht: 1
+        criterium: "Geometrie, materialen, kleurenpalet en lichtval esthetisch en harmonieus op elkaar afstemmen in een herkenbare lowpoly-stijl."
+      - code: "CRS06"
+        gewicht: 1
+        criterium: "Zelfstandig werken in Blender 3D (viewport navigatie, transformaties, Edit Mode, materialen, belichting en camera)."
+      - code: "CRS13"
+        gewicht: 1
+        criterium: "Zelfstandig een online tutorial analyseren en de technieken vertalen naar een eigen 3D-creatie."
+      - code: "CRS17"
+        gewicht: 2
+        criterium: "Illustratieve 3D-geometrie opbouwen en verfijnen (Loop Cut, Extrude, Inset en Shade Flat) tot een stijlvol lowpoly-beeld."
+      - code: "CRS20"
+        gewicht: 1
+        criterium: "Het Blender-werkbestand en de gerenderde afbeelding volledig samen bundelen in één indiening."
+      - code: "CRS27"
+        gewicht: 1
+        criterium: "Beide bestanden conform de naamconventie (VoornaamA_Lowpoly.blend en .jpg) opleveren in de juiste uploadmap."
+      - code: "CRS08"
+        gewicht: 1
+        criterium: "De gerenderde afbeelding kritisch beoordelen op ruisvrije weergave, scherpte en schaduwwerking."
+      - code: "CRS23"
+        gewicht: 1
+        criterium: "Het eindresultaat controleren op renderkwaliteit, bestandsformaat (.jpg) en strikt eigen modelleerwerk zonder externe assets."
+      - code: "CRS04"
+        gewicht: 1
+        criterium: "Het Blender-projectbestand en de export ordelijk beheren in de eigen OneDrive-vakmap."
+      - code: "GEC01"
+        gewicht: 1
+        criterium: "De deadline en inleverafspraken van de opdracht stipt naleven."
 draft: false
 ---
 

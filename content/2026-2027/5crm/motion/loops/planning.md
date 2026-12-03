@@ -79,19 +79,18 @@
 
 ## Les 4 03/12/2026 (Motion)
 
-### Loops: Storyboard afronden, lagen voorbereiden en start eerste loop
+### Loops: Storyboard mascotte, digitale uitwerking en start animatie
 
 ### Lesverloop & inhoud
-1. **Afronden storyboard en voorbereiden vectorlagen:**
-   * Vervolledigen van het storyboard voor de mascotte (en eventueel deeltjes of iconen) en bewaren in `VoornaamA_Loops/01_onderzoek/`.
-   * Opsplitsen en logisch benoemen van de beweegbare onderdelen in `VoornaamA_Mascotte.ai` en bewaren in `02_assets/`.
-2. **Opzet After Effects-project en compositie:**
+1. **Storyboard mascotte:**
+   * Uitwerken van minimaal één storyboard (de mascotte) met bewegingspijlen, posities en timing, en bewaren in `VoornaamA_Loops/01_onderzoek/`.
+2. **Digitaal uitwerken mascotte:**
+   * Digitaal uitwerken van de mascotte in `VoornaamA_Mascotte.ai` met opgesplitste, logisch benoemde beweegbare onderdelen en bewaren in `02_assets/`.
+3. **Opzet After Effects-project en compositie:**
    * Aanmaken van `VoornaamA_Loops.aep` in de hoofdmap en importeren van het mascottebestand met behoud van laaggroottes.
    * Opzetten van de basiscompositie (4 seconden, 30 fps) en ordenen van lagen en ankerpunten volgens de gekozen animatietechniek.
-3. **Start animatie eerste loop (mascotte in rust):**
-   * Uitwerken van de eerste rustbewegingen (ademhaling, knipperen of subtiel deinen) op basis van het storyboard.
-   * Uittesten van een naadloze lusovergang en vloeiende beweging met *easings*.
-4. **Bestandsbeheer voor de winterstop:**
+4. **Aan de slag met de animatie:**
+   * Uitwerken van de eerste rustbewegingen van de mascotte op basis van het storyboard, met aandacht voor een naadloze lusovergang en *easings*.
    * Ordelijk opslaan van het After Effects-project, de assets en een eventuele test-export in `VoornaamA_Loops/` op de OneDrive-vakmap.
 
 ### Leerplandoelen

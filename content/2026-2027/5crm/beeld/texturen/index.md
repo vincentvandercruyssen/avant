@@ -97,7 +97,7 @@ Doorloop de opname en digitale verwerking in drie gerichte fasen.
 
 ### Fotograferen of scannen
 
-1. Maak minimaal **10 testopnames** met een camera of scanner.
+1. Maak **minimaal 10 testopnames** met een camera of scanner.
 2. Zorg voor een zuivere compositie:
    * Kader het vlak beeldvullend in.
    * Stel scherp op het scherpste textuurdetail.
@@ -119,7 +119,7 @@ Doorloop de opname en digitale verwerking in drie gerichte fasen.
 2. Open in **Photoshop** en controleer de afmetingen (*Image > Image Size...*):
    * Resolutie: zet exact op **300 dpi** (300 pixels/inch) met uitgeschakelde *Resample* (of voldoende pixels: minimaal 3000 px langs de lange zijde).
    * Optioneel: experimenteer met zwart-wit omzettingen (*Black & White adjustment layer*), inversies, gradient map of hoogdoorlaatfilters (*Filter > Other > High Pass*) voor grafische reliëfeffecten.
-3. Exporteer elk beeld als een hoogwaardige JPEG (kwaliteit 10-12) naar `03_bewerkt_300dpi/`.
+3. Exporteer elk beeld als een hoogwaardige JPEG (kwaliteit 10-12) naar de map `VoornaamA_Texturen/` als `VoornaamA_Textuur-01.jpg` (02, 03, 04, 05).
 
 ## Oplevering
 
@@ -133,7 +133,7 @@ VoornaamA_Texturen.zip
    ├ VoornaamA_Textuur-03.jpg
    ├ VoornaamA_Textuur-04.jpg
    └ VoornaamA_Textuur-05.jpg
-   └ VoornaamA_Texturen-Contactblad.pdf (met 10 testopnames)
+   └ VoornaamA_Texturen-Contactblad.pdf (met min. 10 testopnames)
 ```
 
 ### Checklist
@@ -141,7 +141,7 @@ VoornaamA_Texturen.zip
 #### Bestandsbeheer & voorbereiding
 * Het ZIP-archief draagt de naam `VoornaamA_Texturen.zip`.
 * De contactblad `VoornaamA_Texturen-Contactblad.pdf` toont minimaal 10 gevarieerde testopnames.
-* De vijf finale beelden staan geordend in `03_bewerkt_300dpi/` met uniforme naamgeving.
+* De vijf finale beelden staan rechtstreeks in `VoornaamA_Texturen/` met uniforme naamgeving (`VoornaamA_Textuur-01.jpg` t.e.m. `05.jpg`).
 
 #### Fotografische kwaliteit
 * De opnames zijn haarscherp op de textuur en vrij van bewegingsonscherpte of storende ruis.

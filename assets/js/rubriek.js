@@ -28,6 +28,24 @@
     { level: 3, label: '9-10', desc: 'Verdiepend' }
   ];
 
+  // Losse lengterichtlijn voor leesbare leerlingfeedback (waarschuwing vanaf 85%)
+  const FEEDBACK_LIMITS = { maxWords: 100, maxChars: 650 };
+
+  function getFeedbackLimitInfo(text) {
+    const val = String(text ?? '');
+    const clean = val.trim();
+    const words = clean ? clean.split(/\s+/).filter(Boolean).length : 0;
+    const chars = val.length;
+    const { maxWords, maxChars } = FEEDBACK_LIMITS;
+    let level = 'ok';
+    if (words > maxWords || chars > maxChars) {
+      level = 'over';
+    } else if (words >= Math.floor(maxWords * 0.85) || chars >= Math.floor(maxChars * 0.85)) {
+      level = 'warn';
+    }
+    return { words, chars, level };
+  }
+
   const SAVE_SERVER_URL = `${window.location.protocol}//${window.location.hostname || 'localhost'}:1315`;
 
   const state = {
@@ -1078,6 +1096,14 @@
     }
 
     // Feedbacksectie voor de actieve leerling (boven clusters-container)
+    const initialFeedback = studentEval.feedback || '';
+    const fbInfo = getFeedbackLimitInfo(initialFeedback);
+    if (fbInfo.level !== 'ok') {
+      feedbackBox.dataset.limitState = fbInfo.level;
+    } else {
+      delete feedbackBox.dataset.limitState;
+    }
+
     feedbackBox.innerHTML = `
       <div class="feedback-header">
         <label for="student-feedback-input" class="feedback-label">
@@ -1101,7 +1127,8 @@
       <textarea id="student-feedback-input" 
                 class="student-feedback-textarea" 
                 rows="4" 
-                placeholder="Typ gerichte individuele feedback voor deze leerling...">${escapeHtml(studentEval.feedback || '')}</textarea>
+                placeholder="Typ gerichte individuele feedback voor deze leerling...">${escapeHtml(initialFeedback)}</textarea>
+      <small data-cel-teller="" title="Richtlijn: max. ±${FEEDBACK_LIMITS.maxWords} woorden / ${FEEDBACK_LIMITS.maxChars} tekens">${fbInfo.words}w · ${fbInfo.chars}t</small>
     `;
 
     const quickInput = feedbackBox.querySelector('#input-quick-score');
@@ -1138,6 +1165,7 @@
     }
 
     const textarea = feedbackBox.querySelector('textarea');
+    const counter = feedbackBox.querySelector('[data-cel-teller]');
     const autoResize = () => {
       textarea.style.height = 'auto';
       const borderOffset = textarea.offsetHeight - textarea.clientHeight;
@@ -1152,6 +1180,13 @@
         subEvals[student.hash] = { scores: {}, criteriaLevels: {} };
       }
       subEvals[student.hash].feedback = textarea.value;
+      const info = getFeedbackLimitInfo(textarea.value);
+      if (counter) counter.textContent = `${info.words}w · ${info.chars}t`;
+      if (info.level !== 'ok') {
+        feedbackBox.dataset.limitState = info.level;
+      } else {
+        delete feedbackBox.dataset.limitState;
+      }
       triggerAutoSave();
     });
 

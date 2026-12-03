@@ -771,6 +771,7 @@
 }
 
 .student-feedback-textarea {
+  display: block;
   width: 100%;
   min-height: 6.5rem;
   padding: 0.65rem 0.85rem;
@@ -789,6 +790,36 @@
 .student-feedback-textarea:focus {
   outline: none;
   border-color: #0284c7;
+}
+
+.rubric-feedback-card[data-limit-state="over"] .student-feedback-textarea {
+  border-color: #dc2626;
+  background: color-mix(in srgb, #ef4444 5%, var(--fgcolor));
+}
+
+.rubric-feedback-card [data-cel-teller] {
+  display: block;
+  margin-top: 0.2rem;
+  padding: 0 0.15rem;
+  font-size: 0.72rem;
+  line-height: 1.2;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: color-mix(in srgb, var(--text) 50%, transparent);
+  transition: color 120ms ease;
+}
+
+.rubric-feedback-card:focus-within [data-cel-teller] {
+  color: color-mix(in srgb, var(--text) 72%, transparent);
+}
+
+.rubric-feedback-card[data-limit-state="warn"] [data-cel-teller] {
+  color: #d97706;
+}
+
+.rubric-feedback-card[data-limit-state="over"] [data-cel-teller] {
+  color: #dc2626;
+  font-weight: 700;
 }
 
 /* --- Summary Section (Compact, Geen Scroll-X) --- */

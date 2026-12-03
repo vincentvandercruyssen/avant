@@ -22,7 +22,7 @@
 * **CRS01:** Productievereisten en instructies analyseren (resolutie 1920×1080 px, 16:9 verhouding, EEVEE Next still render, optioneel video-animatie).
 * **CRS02:** Doelgericht 3D-technieken selecteren (vectorvoorbereiding in Illustrator of online bronnen, SVG-import, curve-extrusie en beveling in Blender).
 * **CRS06:** Vlot en doelgericht navigeren in de 3D-viewport van Blender en basisbewerkingen uitvoeren.
-* **CRS15:** Geschikt 2D vector- en beeldmateriaal doelgericht voorbereiden voor ruimtelijke verwerking.
+* **CRS07:** Geschikt 2D vector- en beeldmateriaal doelgericht selecteren of voorbereiden voor ruimtelijke verwerking.
 * **SV06.72:** Het verband tussen een tweedimensionale vectorvoorstelling en een ruimtelijke 3D-vorm analyseren.
 
 ## Les 2 29/09/2026 (Motion, 13:30 - 15:20)
@@ -55,7 +55,7 @@
 * **CRS01:** Productievereisten en instructies analyseren (resolutie 1920×1080 px, 16:9 verhouding, still render).
 * **CRS02:** Doelgericht 3D-technieken selecteren (SVG-import, curve-extrusie en beveling in Blender).
 * **CRS06:** Vlot en doelgericht navigeren in de 3D-viewport van Blender en basisbewerkingen uitvoeren.
-* **CRS15:** Geschikt 2D vector- en beeldmateriaal doelgericht voorbereiden voor ruimtelijke verwerking.
+* **CRS07:** Geschikt 2D vector- en beeldmateriaal doelgericht selecteren of voorbereiden voor ruimtelijke verwerking.
 
 ## Les 4 13/10/2026 (Motion, 08:20 - 10:00)
 

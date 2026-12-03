@@ -12,13 +12,12 @@ software:
   - "Blender 3D"
   - "Illustrator"
   - "Photoshop"
-gewicht: 20
 indieningen:
   - id: "oplevering"
     titel: "Extrude 4 Oplevering"
     deadline: 2026-10-18
-    lesuren: 4
-    gewicht: 20
+    lesuren: 12
+    gewicht: 12
     leerplandoelen:
       - code: "CRS01"
         gewicht: 1
@@ -35,12 +34,12 @@ indieningen:
       - code: "CRS06"
         gewicht: 1
         criterium: "Vlot en zelfstandig werken met Blender 3D (curve-instellingen, viewport navigatie, camera en render engine) en Illustrator."
-      - code: "CRS15"
+      - code: "CRS07"
         gewicht: 1
-        criterium: "Geschikt 2D vector- en beeldmateriaal doelgericht voorbereiden en integreren in de 3D-scène."
-      - code: "CRS16"
-        gewicht: 1
-        criterium: "Een hoogwaardige 3D still render realiseren met verfijnde schaduwval en afgeronde randreflecties."
+        criterium: "Een geschikt 2D-vectorbestand (SVG) selecteren of voorbereiden en correct integreren in de 3D-scène."
+      - code: "CRS17"
+        gewicht: 2
+        criterium: "De 2D-vector bewerken tot een hoogwaardige 3D still render met extrusie, afgeronde randreflecties en schaduwval."
       - code: "CRS20"
         gewicht: 1
         criterium: "Projectbestanden, vector-assets en renders ordelijk bundelen in het projectpakket."
