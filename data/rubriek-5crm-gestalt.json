@@ -3,7 +3,7 @@
   "version": "2.2.0",
   "assignmentId": "5crm-gestalt",
   "classGroup": "5CRM",
-  "lastUpdated": "2026-11-22T15:33:01.536+01:00",
+  "lastUpdated": "2026-12-03T20:50:43.142+01:00",
   "submissions": {
     "voorbereiding": {
       "id": "voorbereiding",
@@ -370,28 +370,28 @@
       "evaluations": {
         "0b2d4d6f3a": {
           "criteriaLevels": {
-            "CRS01": 0,
-            "CRS02": 0,
-            "CRS04": 0,
-            "CRS06": 0,
-            "CRS16": 0,
-            "CRS20": 0,
-            "CRS21": 0,
-            "CRS22": 0,
-            "CRS23": 0,
-            "CRS24": 0,
-            "CRS27": 0,
+            "CRS01": 3,
+            "CRS02": 3,
+            "CRS04": 1,
+            "CRS06": 2,
+            "CRS16": 3,
+            "CRS20": 1,
+            "CRS21": 1,
+            "CRS22": 3,
+            "CRS23": 3,
+            "CRS24": 2,
+            "CRS27": 1,
             "GEC01": 0,
-            "GEC02": 0
+            "GEC02": 1
           },
-          "feedback": "Je hebt in deze uploadzone Quicktype ingeleverd. Hierdoor kon je eindresultaat niet beoordeeld worden. Upload je Gestalt-map via de map \"Te laat\".",
+          "feedback": "Je hebt de vormlagen slim hergebruikt om de principes via afronding en kleur te tonen. Het rustige tempo en de animaties werken ritmisch en aangenaam, al zouden de overgangen met Easy Ease mogelijk vloeiender ogen. De marges van je raster zijn ongelijk. De versie met de effen achtergrond werkt beter, al mogen het rood en groen meer afgestemd worden qua felheid. De titel ontbreekt en \"repetition\" verspringt naar beneden. Je zipte de tijdelijke AME-map zonder submappen. Verder is dit een degelijk, technisch en doelgericht resultaat. Goed dat je per bericht iets liet weten over je laattijdige indiening.",
           "scores": {
-            "4.1": 0,
-            "4.2": 0,
-            "4.3": 0,
-            "4.4": 0,
-            "4.5": 0,
-            "4.6": 0
+            "4.1": 15,
+            "4.2": 10,
+            "4.3": 12.5,
+            "4.4": 5,
+            "4.5": 10,
+            "4.6": 2.5
           }
         },
         "539ecc3e56": {
@@ -578,28 +578,28 @@
         },
         "c8424a486b": {
           "criteriaLevels": {
-            "CRS01": 0,
-            "CRS02": 0,
-            "CRS04": 0,
-            "CRS06": 0,
-            "CRS16": 0,
-            "CRS20": 0,
-            "CRS21": 0,
-            "CRS22": 0,
-            "CRS23": 0,
-            "CRS24": 0,
-            "CRS27": 0,
+            "CRS01": 3,
+            "CRS02": 2,
+            "CRS04": 1,
+            "CRS06": 2,
+            "CRS16": 2,
+            "CRS20": 2,
+            "CRS21": 1,
+            "CRS22": 3,
+            "CRS23": 3,
+            "CRS24": 2,
+            "CRS27": 1,
             "GEC01": 0,
-            "GEC02": 0
+            "GEC02": 2
           },
-          "feedback": "Je hebt niets ingediend. Om dit onderdeel te remediëren, dien je het in via de map \"Te laat\".",
+          "feedback": "De principes komen met het kleurcontrast en de tekstanimaties knap over. Je hebt goed met Easy Ease gewerkt. Het raster staat wat ver naar links, dit had je kunnen oplossen met een precomp. Bij Scale valt de animatie vier seconden stil en er blijft nog een kleine vorm staan. De titel van het werk ontbreekt en let op de spelfout (\"Repitition\"). Eén hergebruikt raster had alle losse lagen uitgespaard. In je zip staat het tijdelijke AME-bestand in exports in plaats van je .aep-bestand in de hoofdmap, en het externe (mooie) lettertype ontbreekt in de assetsmap. Verder visueel en qua animatie een origineel en degelijk resultaat. Goed dat je via een bericht iets liet weten over je laattijdige indiening.",
           "scores": {
-            "4.1": 0,
-            "4.2": 0,
-            "4.3": 0,
-            "4.4": 0,
-            "4.5": 0,
-            "4.6": 0
+            "4.1": 12.5,
+            "4.2": 10,
+            "4.3": 10,
+            "4.4": 7.5,
+            "4.5": 12.5,
+            "4.6": 2.5
           }
         },
         "d61daca6ab": {

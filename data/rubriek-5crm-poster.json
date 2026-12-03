@@ -3,7 +3,7 @@
   "version": "2.2.0",
   "assignmentId": "5crm-poster",
   "classGroup": "5CRM",
-  "lastUpdated": "2026-11-25T16:10:51.266+01:00",
+  "lastUpdated": "2026-12-03T21:36:25.723+01:00",
   "submissions": {
     "oplevering": {
       "id": "oplevering",
@@ -207,25 +207,25 @@
             "CRS01": 1,
             "CRS02": 0,
             "CRS04": 0,
-            "CRS06": 1,
-            "CRS15": 1,
-            "CRS16": 0,
-            "CRS20": 0,
-            "CRS21": 0,
-            "CRS22": 0,
-            "CRS23": 0,
-            "CRS24": 0,
-            "CRS27": 0,
+            "CRS06": 2,
+            "CRS15": 3,
+            "CRS16": 1,
+            "CRS20": 2,
+            "CRS21": 2,
+            "CRS22": 2,
+            "CRS23": 1,
+            "CRS24": 3,
+            "CRS27": 1,
             "GEC01": 1,
-            "GEC02": 0
+            "GEC02": 1
           },
-          "feedback": "Je ziparchief bevat enkel een .aep-bestand. Zowel de geëxporteerde video, het Illustrator-bronbestand als de gevraagde submappen ontbreken, waardoor je eindresultaat niet beoordeeld kan worden. In het After Effects-project zelf staat de compositie met de juiste grootte volledig leeg. In de animatie-compositie werd enkel aan de basiskeyframes gewerkt, zonder Motion Tile, Toggle Hold en de gevraagde Adjustment Layer. Werk de animatie volledig af, exporteer een .mp4 en dien het volledige project opnieuw in via de map \"Te laat\".",
+          "feedback": "De animaties vormen een mooie eerste stap en het draaiende 5CRM is origineel. De gevraagde technieken ontbreken echter volledig: geen Motion Tile-effect, Toggle Hold, Adjustment Layer of geanimeerde achtergrondkleur. De compositie met de correcte grootte is leeg gebleven, de animatie loopt ook niet naadloos in een lus. In je zip ontbreken de submappen en het gelinkte .ai-bestand (er zit een .svg). Het is al een goed begin, op technisch vlak is er ruimte om verder te bouwen. Fijn dat je een nieuwe indiening deed en dat ook liet weten per bericht.",
           "scores": {
             "4.1": 2.5,
-            "4.2": 0,
-            "4.3": 2.5,
-            "4.4": 0,
-            "4.5": 0,
+            "4.2": 11.3,
+            "4.3": 8.8,
+            "4.4": 7.5,
+            "4.5": 5,
             "4.6": 2.5
           }
         },
@@ -408,7 +408,7 @@
             "GEC01": 0,
             "GEC02": 0
           },
-          "feedback": "Je hebt niets ingediend. Om dit onderdeel te remediëren, dien je het in via de map \"Te laat\".",
+          "feedback": "Je werk kan niet volledig verbeterd worden zonder .aep-bestand inbegrepen in het zip-project. Om dit onderdeel te remediëren, dien je het volledige project opnieuw in via de map \"Te laat\".",
           "scores": {
             "4.1": 0,
             "4.2": 0,
