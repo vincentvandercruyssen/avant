@@ -61,7 +61,7 @@ indieningen:
         criterium: "Vlot en doelgericht werken met de ontwikkelaarstools van de webbrowser (Inspecteren / Elements-paneel) om broncode en geneste elementstructuren te ontleden."
       - code: "CRS04"
         gewicht: 1
-        criterium: "De onderzoeksnotities, screenshot en voorbereidende bestanden ordelijk bijhouden in de eigen OneDrive-vakmap voor Web."
+        criterium: "De onderzoeksnotities, screenshot en voorbereidende bestanden ordelijk en tijdig bijhouden in de eigen OneDrive-vakmap voor Web."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor het onderzoeksdocument stipt naleven."
@@ -89,7 +89,7 @@ indieningen:
         criterium: "Alle zes verplichte profielonderdelen uit het duo-interview (naam, foto, introductie, hobby's, persoonlijke top en inspiratielink) doelgericht opnemen in de lay-outschets."
       - code: "CRS04"
         gewicht: 1
-        criterium: "De wireframe-schets en het digitale fotobestand ordelijk bewaren en beheren binnen de projectstructuur op OneDrive."
+        criterium: "De wireframe-schets en het digitale fotobestand ordelijk en tijdig bewaren binnen de projectstructuur op OneDrive."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor het wireframe stipt naleven."
@@ -158,7 +158,7 @@ indieningen:
         criterium: "Kwaliteitsbewust en nauwkeurig werken met een foutloze HTML5-basisstructuur (DOCTYPE, head, body), zuivere tag-nesting, nette code-inspringing en geldige CSS-syntax."
       - code: "CRS04"
         gewicht: 1
-        criterium: "De projectmap VoornaamA_Profiel ordelijk beheren in de eigen OneDrive-vakmap voor Web en de gedeelde OneDrive-koppeling toevoegen bij de indiening."
+        criterium: "De projectmap VoornaamA_Profiel ordelijk en tijdig beheren in de eigen OneDrive-vakmap voor Web en de gedeelde OneDrive-koppeling toevoegen bij de indiening."
       - code: "GEC01"
         gewicht: 1
         criterium: "De finale deadline en inleverafspraken van het project stipt naleven."

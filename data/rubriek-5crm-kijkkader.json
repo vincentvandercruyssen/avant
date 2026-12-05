@@ -3,7 +3,7 @@
   "version": "2.2.0",
   "assignmentId": "5crm-kijkkader",
   "classGroup": "5CRM",
-  "lastUpdated": "2026-10-30T15:23:14.534+01:00",
+  "lastUpdated": "2026-12-04T11:28:53.873+01:00",
   "submissions": {
     "bewerkingen": {
       "id": "bewerkingen",
@@ -463,16 +463,16 @@
         "9a8226cc52": {
           "criteriaLevels": {
             "CRS04": 0,
-            "CRS20": 0,
-            "CRS22": 0,
-            "CRS24": 0,
-            "CRS27": 0,
+            "CRS20": 2,
+            "CRS22": 1,
+            "CRS24": 1,
+            "CRS27": 2,
             "GEC01": 0
           },
-          "feedback": "Je hebt voor dit onderdeel niets ingediend. Om dit te remediëren en alsnog punten te behalen, lever je zowel het Photoshop-werkbestand (.psd) als de geëxporteerde JPEG van je drieluik volgens de inleverafspraken in.",
+          "feedback": "Je diende het werkbestand en JPEG in met de juiste bestandsnamen en werkte met slimme lagen en hulplijnen. Op vlak van opmaak kan de uitlijning strakker: het middelste beeld is groter, alles staat hoog op het blad en de bijschriften staan op verschillende hoogtes. De buitenfoto met uitgebeten lucht sluit thematisch minder aan, terwijl de twee andere beelden wel sterk en goed gezien zijn. Let op de deadline.",
           "scores": {
-            "4.2": 0,
-            "4.4": 0,
+            "4.2": 1,
+            "4.4": 2,
             "4.6": 0
           }
         },
@@ -511,16 +511,16 @@
         "d61daca6ab": {
           "criteriaLevels": {
             "CRS04": 0,
-            "CRS20": 0,
-            "CRS22": 0,
-            "CRS24": 0,
-            "CRS27": 0,
+            "CRS20": 2,
+            "CRS22": 2,
+            "CRS24": 1,
+            "CRS27": 2,
             "GEC01": 0
           },
-          "feedback": "Je hebt het drieluik niet ingediend. Om dit onderdeel te remediëren en alsnog punten te behalen, lever je zowel het Photoshop-werkbestand (.psd) als de geëxporteerde JPEG volgens de inleverafspraken in.",
+          "feedback": "Je bracht drie architectuurbeelden samen die thematisch goed bij elkaar passen. Je bewerkte de foto's wel in Camera Raw, maar de opnames blijven vrij donker: voor een helder beeld met veel middentonen ligt het histogram doorgaans wat meer in het midden. In Photoshop werkte je proper met slimme lagen, zonder hulplijnen, en de lagen werden niet correct uitgelijnd. Dien tijdig in. Verder inhoudelijk een sterk vertrekpunt.",
           "scores": {
-            "4.2": 0,
-            "4.4": 0,
+            "4.2": 1.5,
+            "4.4": 2,
             "4.6": 0
           }
         },

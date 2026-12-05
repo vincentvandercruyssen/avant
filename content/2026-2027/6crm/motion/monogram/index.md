@@ -45,7 +45,7 @@ leerplandoelen:
   - code: "CRS23"
     criterium: "Het Illustrator-bestand en de geëxporteerde H.264 MP4-video controleren op RGB-kleurmodus, resolutie, framerate (30 fps) en maximale bestandsgrootte (10 MB)."
   - code: "CRS04"
-    criterium: "De projectmap, bestandsnamen en lagenstructuur in Illustrator en After Effects ordelijk beheren op OneDrive."
+    criterium: "De projectmap, bestandsnamen en lagenstructuur in Illustrator en After Effects ordelijk en tijdig beheren op OneDrive."
   - code: "GEC01"
     criterium: "De tussentijdse en finale deadlines en inleverafspraken van de opdracht stipt naleven."
 draft: false

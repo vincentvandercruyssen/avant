@@ -33,7 +33,7 @@ indieningen:
         criterium: "De visuele complementariteit en bruikbaarheid van de verzamelde beeldbronnen en de verzorgde opbouw van het onderzoeksdocument evalueren."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Notities en Pinterest-link ordelijk bijhouden en beheren."
+        criterium: "Notities en Pinterest-link ordelijk en tijdig bijhouden."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken van het vooronderzoek stipt naleven."
@@ -76,7 +76,7 @@ indieningen:
         criterium: "Kwaliteitscontrole uitvoeren op resolutie (4:5-verhouding), scherpte en sRGB-kleurbeheer."
       - code: "CRS04"
         gewicht: 1
-        criterium: "De bestanden ordelijk beheren in de eigen OneDrive-projectstructuur."
+        criterium: "De bestanden ordelijk en tijdig beheren in de eigen OneDrive-projectstructuur."
       - code: "GEC01"
         gewicht: 1
         criterium: "De deadline en inleverafspraken van het Photoshop-ontwerp stipt naleven."
@@ -119,7 +119,7 @@ indieningen:
         criterium: "De video-export controleren op H.264 MP4, 30 fps en maximale bestandsgrootte van 10 MB."
       - code: "CRS04"
         gewicht: 1
-        criterium: "De volledige After Effects-projectmap en gerelateerde assets ordelijk beheren op OneDrive."
+        criterium: "De volledige After Effects-projectmap en gerelateerde assets ordelijk en tijdig beheren op OneDrive."
       - code: "GEC01"
         gewicht: 1
         criterium: "De finale deadline en inleverafspraken voor de videorelease stipt naleven."

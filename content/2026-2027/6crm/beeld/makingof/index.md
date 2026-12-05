@@ -36,7 +36,7 @@ indieningen:
         criterium: "De videoboodschap, montageflow en toon afstemmen op de bezoekers van Bib Couwelaar en het socialmediapubliek."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het onderzoeksdocument, referenties, shotlist en storyboard ordelijk bijhouden op de OneDrive-vakmap."
+        criterium: "Het onderzoeksdocument, referenties, shotlist en storyboard ordelijk en tijdig bijhouden op de OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor onderzoek en shotlist stipt naleven."
@@ -82,7 +82,7 @@ indieningen:
         criterium: "Kwaliteitsbewust handelen door dode pauzes, onscherpe shots en storende cameratrillingen weg te laten uit de finale montage."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Footage, audiotracks en projectbestanden overzichtelijk ordenen op de OneDrive-vakmap."
+        criterium: "Footage, audiotracks en projectbestanden overzichtelijk ordenen en tijdig beheren op de OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De finale deadline en alle inleverafspraken van de videoproductie stipt naleven."

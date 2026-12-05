@@ -3,7 +3,7 @@
   "version": "2.2.0",
   "assignmentId": "5crm-receptenboek",
   "classGroup": "5CRM",
-  "lastUpdated": "2026-12-02T21:07:06.315+01:00",
+  "lastUpdated": "2026-12-04T11:24:00.000+01:00",
   "submissions": {
     "onderzoek": {
       "id": "onderzoek",
@@ -322,19 +322,19 @@
       "evaluations": {
         "0b2d4d6f3a": {
           "criteriaLevels": {
-            "CRS01": 0,
-            "CRS02": 0,
-            "CRS03": 0,
+            "CRS01": 1,
+            "CRS02": 2,
+            "CRS03": 3,
             "CRS04": 0,
-            "CRS21": 0,
-            "CRS22": 0,
-            "GEC01": 0
+            "CRS21": 2,
+            "CRS22": 3,
+            "GEC01": 1
           },
-          "feedback": "De wireframes en schetsen werden niet ingediend. Je kan dit nog in orde brengen via de Te laat-map.",
+          "feedback": "Je tekende beide pagina's overzichtelijk binnen duidelijke schermkaders, met een eigen afwisselende indeling op de startpagina en een heldere receptpagina. Goed dat je ul, ol en li benoemt, al ontbreken structuurtags zoals header, main, section, article en footer (en de footer op de receptpagina). Zet de foto voortaan recht, hernoem het bestand volgens de afspraak en let op de deadline. Verder een degelijk bouwplan. Fijn dat je iets liet weten en je schetsen alsnog indiende. ",
           "scores": {
-            "4.1": 0,
-            "4.2": 0,
-            "4.6": 0
+            "4.1": 2.3,
+            "4.2": 2.5,
+            "4.6": 0.5
           }
         },
         "539ecc3e56": {

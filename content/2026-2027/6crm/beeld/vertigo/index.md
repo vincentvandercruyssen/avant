@@ -34,7 +34,7 @@ indieningen:
         criterium: "De visuele kwaliteit van de beelden en de verzorgde opmaak van het onderzoeksdocument evalueren."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Onderzoeksnotities, links en beeldmateriaal ordelijk bundelen in een overzichtelijk analysedossier."
+        criterium: "Onderzoeksnotities, links en beeldmateriaal ordelijk en tijdig bundelen in een overzichtelijk analysedossier."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken van het vooronderzoek stipt naleven."
@@ -65,7 +65,7 @@ indieningen:
         criterium: "Hoge resolutie JPEG-exports in 3:2-verhouding controleren op maximale beeldkwaliteit zonder ruis of compressiefouten."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Alle 10 JPEG-exports exact benoemen als VoornaamA_Vertigo-Onderwerp_X-Wijd.jpg en -Tele.jpg."
+        criterium: "Alle 10 JPEG-exports exact benoemen als VoornaamA_Vertigo-Onderwerp_X-Wijd.jpg en -Tele.jpg en tijdig opleveren."
       - code: "GEC01"
         gewicht: 1
         criterium: "De deadline en inleverafspraken stipt naleven door exact 10 losse JPEG-bestanden in de uploadmap in te dienen."
@@ -102,7 +102,7 @@ indieningen:
         criterium: "De exportkwaliteit van de JPEG en de scherpte van beide opnames controleren op maximale beeldkwaliteit."
       - code: "CRS04"
         gewicht: 1
-        criterium: "De bestanden ordelijk beheren en de naamconventie VoornaamA_Vertigo-Diptiek strikt toepassen."
+        criterium: "De bestanden ordelijk en tijdig beheren en de naamconventie VoornaamA_Vertigo-Diptiek strikt toepassen."
       - code: "GEC01"
         gewicht: 1
         criterium: "De deadline en inleverafspraken van de diptiek stipt naleven."

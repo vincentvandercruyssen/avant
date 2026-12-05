@@ -42,7 +42,7 @@ indieningen:
         criterium: "Kwalitatieve en inhoudelijk kloppende referentiebeelden selecteren die de benoemde techniek effectief aantonen."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het onderzoeksdocument en het verzamelde beeldmateriaal ordelijk beheren en correct benoemd indienen."
+        criterium: "Het onderzoeksdocument en het verzamelde beeldmateriaal ordelijk beheren en tijdig, correct benoemd indienen."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en alle inleverafspraken voor het onderzoek stipt naleven."
@@ -94,7 +94,7 @@ indieningen:
         criterium: "Kwaliteitsbewust handelen met oog voor detailafwerking: gecontroleerde hooglichten/schaduwen, zuivere selecties en een verzorgde eindpresentatie."
       - code: "CRS04"
         gewicht: 1
-        criterium: "De ingeleverde bestanden en (indien van toepassing) het Photoshop-werkbestand (.psd met behouden lagenopbouw) ordelijk benoemen en beheren."
+        criterium: "De ingeleverde bestanden en (indien van toepassing) het Photoshop-werkbestand (.psd met behouden lagenopbouw) ordelijk benoemen en tijdig beheren."
       - code: "GEC01"
         gewicht: 1
         criterium: "De finale deadline en alle inleverafspraken van de opdracht stipt naleven."

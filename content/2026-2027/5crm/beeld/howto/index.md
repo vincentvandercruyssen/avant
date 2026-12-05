@@ -33,7 +33,7 @@ indieningen:
         criterium: "Een creatief draaiboek uittekenen met 5 tot 8 opeenvolgende stappen die het ontwerpproces helder documenteren."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het onderzoeksdocument, referenties en draaiboek ordelijk beheren op de OneDrive-vakmap."
+        criterium: "Het onderzoeksdocument, referenties en draaiboek ordelijk en tijdig beheren op de OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor het onderzoek stipt naleven."
@@ -67,7 +67,7 @@ indieningen:
         criterium: "De afgewerkte procesvideo opleveren als publieksklare video voor social media en de bibliotheektentoonstelling."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Ruw beeldmateriaal, projectbestanden en exports ordelijk bewaren en structureren op de OneDrive-vakmap."
+        criterium: "Ruw beeldmateriaal, projectbestanden en exports ordelijk structureren en tijdig bewaren op de OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De finale deadline en alle inleverafspraken van de videoproductie stipt naleven."

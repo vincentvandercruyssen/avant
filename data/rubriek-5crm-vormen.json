@@ -3,7 +3,7 @@
   "version": "2.2.0",
   "assignmentId": "5crm-vormen",
   "classGroup": "5CRM",
-  "lastUpdated": "2026-10-28T13:56:35.253+01:00",
+  "lastUpdated": "2026-12-04T11:20:13.727+01:00",
   "submissions": {
     "pinboard-storyboard": {
       "id": "pinboard-storyboard",
@@ -165,15 +165,15 @@
         },
         "bcfe83d392": {
           "criteriaLevels": {
-            "CRS01": 0,
+            "CRS01": 1,
             "CRS02": 0,
             "CRS03": 0,
             "CRS07": 1,
             "GEC01": 0
           },
-          "feedback": "Er werden geen storyboard-schetsen ingediend, waardoor een belangrijk vertrekpunt voor je animaties ontbreekt. Daarnaast is ook je verzameling op Pinterest te beperkt.",
+          "feedback": "Je voegde laattijdig storyboardschetsen toe voor de vier composities, met enkele bewegingspijlen om het verloop aan te duiden. De schetsen ogen wel vluchtig en lijken pas achteraf gemaakt. De gevraagde transformatie-eigenschappen en timing ontbreken volledig. Gebruik bij het schetsen bijvoorbeeld een lat voor meer orde. Je Pinterest-verzameling bleef te beperkt. Het werk werd ruim na de deadline ingediend.",
           "scores": {
-            "4.1": 0,
+            "4.1": 0.5,
             "4.3": 2,
             "4.6": 0
           }
@@ -484,23 +484,23 @@
         "bcfe83d392": {
           "criteriaLevels": {
             "CRS04": 0,
-            "CRS06": 0,
-            "CRS15": 0,
-            "CRS16": 0,
-            "CRS20": 0,
-            "CRS21": 0,
-            "CRS23": 0,
-            "CRS24": 0,
+            "CRS06": 2,
+            "CRS15": 2,
+            "CRS16": 2,
+            "CRS20": 2,
+            "CRS21": 2,
+            "CRS23": 2,
+            "CRS24": 1,
             "CRS27": 0,
             "GEC01": 0,
-            "GEC02": 0
+            "GEC02": 1
           },
-          "feedback": "Je hebt het project niet tijdig en niet volgens de afspraken ingediend, waarbij er slechts één compositie werd opgeladen. Om dit onderdeel te remediëren, lever je het volledige projectpakket met alle gevraagde onderdelen alsnog correct in.",
+          "feedback": "Je maakte originele, doelgerichte animaties met goed technisch inzicht, zoals de binnenkomende letters met impacttrilling, het spel en de geluidseffecten. Je zit creatief en technisch op een goed spoor. Jammer dat de afwerking en oplevering achterbleven: in de tweede compositie verdwijnen de sterren na een seconde in het niets, de vierde mist de achtergrondfoto en de eerste drie staan op de verkeerde framerate. Alles zat samen in de exportmap met vier aparte projectbestanden en zonder assetmap voor audio, beeld en externe lettertypes. Het werk werd ruim na de deadline ingeleverd, maar goed dat je op de remediëring bent ingegaan.",
           "scores": {
-            "4.2": 0,
-            "4.3": 0,
-            "4.4": 0,
-            "4.5": 0,
+            "4.2": 7.5,
+            "4.3": 10,
+            "4.4": 5,
+            "4.5": 7.5,
             "4.6": 0
           }
         },

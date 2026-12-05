@@ -99,3 +99,28 @@
 * **CRS17:** Het illustratiebestand (`VoornaamA_Mascotte.ai`) correct voorbereiden en importeren in functie van de animatie.
 * **CRS22:** Vloeiende, natuurlijke bewegingen realiseren door gericht gebruik van *easings* en timing.
 * **CRS04:** Het After Effects-project (`VoornaamA_Loops.aep`) en alle assets ordelijk bewaren en structureren in `VoornaamA_Loops/` op de OneDrive-vakmap.
+
+## Les 5 10/12/2026 (Motion)
+
+### Loops: Rapportuitdeling en verder werken aan mascotte-animatie
+
+### Lesverloop & inhoud
+1. **Rapportuitdeling en bespreking:**
+   * Uitdelen van de rapporten en individuele of klassikale bespreking van de resultaten en werkpunten.
+2. **Storyboard mascotte:**
+   * Afwerken van het storyboard van de mascotte met bewegingspijlen, posities en timing, en bewaren in `VoornaamA_Loops/01_onderzoek/`.
+3. **Digitaal uitwerken mascotte:**
+   * Verder digitaal uitwerken van de mascotte in `VoornaamA_Mascotte.ai` met opgesplitste, logisch benoemde beweegbare onderdelen en bewaren in `02_assets/`.
+4. **Opzet After Effects-project en compositie:**
+   * Aanmaken of verder opbouwen van `VoornaamA_Loops.aep` in de hoofdmap en importeren van het mascottebestand met behoud van laaggroottes.
+   * Opzetten van de basiscompositie (4 seconden, 30 fps) en ordenen van lagen en ankerpunten volgens de gekozen animatietechniek.
+5. **Verder werken aan de animatie:**
+   * Uitwerken van de rustbewegingen van de mascotte op basis van het storyboard, met aandacht voor een naadloze lusovergang en *easings*.
+   * Ordelijk opslaan van het After Effects-project, de assets en een eventuele test-export in `VoornaamA_Loops/` op de OneDrive-vakmap.
+
+### Leerplandoelen
+* **CRS06:** Vlot en zelfstandig werken met After Effects (lagenstructuur, tijdlijn, keyframing en loop-expressies).
+* **CRS16:** Een kwalitatieve en naadloze rustanimatie voor de mascotte opbouwen op basis van het storyboard.
+* **CRS17:** Het illustratiebestand (`VoornaamA_Mascotte.ai`) correct voorbereiden en importeren in functie van de animatie.
+* **CRS22:** Vloeiende, natuurlijke bewegingen realiseren door gericht gebruik van *easings* en timing.
+* **CRS04:** Het After Effects-project (`VoornaamA_Loops.aep`) en alle assets ordelijk bewaren en structureren in `VoornaamA_Loops/` op de OneDrive-vakmap.

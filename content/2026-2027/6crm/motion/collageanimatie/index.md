@@ -38,7 +38,7 @@ indieningen:
         criterium: "Voortbouwend op de compositieschets uit Beeld een overzichtelijk storyboard en shotlist uittekenen met voldoende witruimte voor de zwevende typoloops."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het onderzoeksdocument en referentieclips ordelijk bijhouden in VoornaamA_Collage/01_onderzoek/ op de OneDrive-vakmap."
+        criterium: "Het onderzoeksdocument en referentieclips ordelijk en tijdig bijhouden in VoornaamA_Collage/01_onderzoek/ op de OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor het onderzoek stipt naleven."
@@ -84,7 +84,7 @@ indieningen:
         criterium: "Kwaliteitsbewust handelen door verfijnde timing, geloofwaardige slagschaduwen en aandacht voor voor- en achtergrondcontrast."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Werkbestanden en assets overzichtelijk ordenen in de OneDrive-vakmap."
+        criterium: "Werkbestanden en assets overzichtelijk ordenen en tijdig beheren in de OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De finale deadline en alle inleverafspraken stipt naleven."

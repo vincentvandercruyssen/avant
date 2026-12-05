@@ -36,7 +36,7 @@ indieningen:
         criterium: "Een doordachte vlakverdeling plannen voor minimaal drie aparte woordloops én voor de verticale hoofdanimatie waarin die samenkomen."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Onderzoeksnotities en inspiratievoorbeelden ordelijk bijhouden in de OneDrive-vakmap voor Motion."
+        criterium: "Onderzoeksnotities en inspiratievoorbeelden ordelijk en tijdig bijhouden in de OneDrive-vakmap voor Motion."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor het onderzoek stipt naleven."
@@ -82,7 +82,7 @@ indieningen:
         criterium: "Kwaliteitsbewust handelen door vlekkeloze leesbaarheid, subtiele *easings* en het vermijden van houterige lineaire bewegingen."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het After Effects-project (.aep) en alle assets geordend bewaren in de OneDrive-vakmap."
+        criterium: "Het After Effects-project (.aep) en alle assets geordend en tijdig bewaren in de OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De finale deadline en alle inleverafspraken stipt naleven."

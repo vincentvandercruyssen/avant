@@ -34,7 +34,7 @@ indieningen:
         criterium: "Visuele rust en geometrische verhoudingen uittekenen om het boek als centraal product helder te presenteren."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het voorbereidingsdocument, schetsen en de Pinterest-link ordelijk bijhouden op de OneDrive-vakmap."
+        criterium: "Het voorbereidingsdocument, schetsen en de Pinterest-link ordelijk en tijdig bijhouden op de OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor de voorbereiding stipt naleven."
@@ -68,7 +68,7 @@ indieningen:
         criterium: "De afgewerkte productfoto aanleveren als representatief portfoliobeeld voor de tentoonstelling in bibliotheek Couwelaar."
       - code: "CRS04"
         gewicht: 1
-        criterium: "RAW-opnames, masterbestanden en exports geordend beheren in de projectmap op de OneDrive-vakmap."
+        criterium: "RAW-opnames, masterbestanden en exports geordend en tijdig beheren in de projectmap op de OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De finale deadline en alle inleverafspraken van de productfoto stipt naleven."

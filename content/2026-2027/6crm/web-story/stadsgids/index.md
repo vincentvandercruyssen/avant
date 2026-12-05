@@ -36,7 +36,7 @@ indieningen:
         criterium: "De onderzoeksbevindingen en thematische keuzes voor de drie steden helder en gestructureerd verwoorden."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het onderzoeksdocument en beeldassets ordelijk bijhouden en beheren in de OneDrive-vakmap voor Web."
+        criterium: "Het onderzoeksdocument en beeldassets ordelijk en tijdig bijhouden in de OneDrive-vakmap voor Web."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor het onderzoek stipt naleven."
@@ -64,7 +64,7 @@ indieningen:
         criterium: "Lay-outsystemen (Flexbox voor navigatie en Grid voor de stedenkaarten en side-by-side blokken) visueel plannen in Figma."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het Figma-bestand ordelijk beheren en exports bewaren in de OneDrive-projectmap."
+        criterium: "Het Figma-bestand ordelijk en tijdig beheren en exports bewaren in de OneDrive-projectmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor de wireframes stipt naleven."
@@ -123,7 +123,7 @@ indieningen:
         criterium: "Kwaliteitsbewust en nauwkeurig werken met oog voor correcte code-inspringing, nesting en syntaxregels."
       - code: "CRS04"
         gewicht: 1
-        criterium: "De volledige projectmap ordelijk bewaren en beheren in OneDrive."
+        criterium: "De volledige projectmap ordelijk en tijdig beheren in OneDrive."
       - code: "GEC01"
         gewicht: 1
         criterium: "De finale deadline en alle inleverafspraken van de opdracht stipt naleven."

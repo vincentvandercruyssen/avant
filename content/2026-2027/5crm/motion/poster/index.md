@@ -57,7 +57,7 @@ indieningen:
         criterium: "Kwaliteitsbewust handelen met oog voor detailafwerking: ritmische timing, consistente vormgeving en een verzorgde eindpresentatie."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het After Effects-projectbestand (.aep), de geïmporteerde Illustrator-lagen en de projectmappen ordelijk en overzichtelijk beheren."
+        criterium: "Het After Effects-projectbestand (.aep), de geïmporteerde Illustrator-lagen en de projectmappen ordelijk, overzichtelijk en tijdig beheren."
       - code: "GEC01"
         gewicht: 1
         criterium: "De finale deadline en alle inleverafspraken van de opdracht stipt naleven."

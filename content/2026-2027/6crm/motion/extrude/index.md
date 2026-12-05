@@ -54,7 +54,7 @@ indieningen:
         criterium: "Bestanden controleren op correcte resolutie (1920×1080 px), ruisvrije renderkwaliteit en kleurbeheer."
       - code: "CRS04"
         gewicht: 1
-        criterium: "De projectmap en bronbestanden ordelijk beheren op de eigen OneDrive-vakmap."
+        criterium: "De projectmap en bronbestanden ordelijk en tijdig beheren op de eigen OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De deadline en inleverafspraken van de oplevering stipt naleven."

@@ -39,7 +39,7 @@ indieningen:
         criterium: "Het eigen kleurenpalet en typografische keuzes (achtergrond, tekst, accent en lettertypes) afstemmen op leesbaarheid en de visuele lijn van het expo-project."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het onderzoeksdocument en verzamelde bronnen ordelijk beheren in de OneDrive-vakmap."
+        criterium: "Het onderzoeksdocument en verzamelde bronnen ordelijk en tijdig beheren in de OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor het onderzoek stipt naleven."
@@ -64,7 +64,7 @@ indieningen:
         criterium: "Een heldere verticale leesflow en voldoende ademruimte tussen de overlay-typoloops en de collage-hero uitwerken."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het ontwerpbestand en de PDF-export overzichtelijk beheren in de map 01_onderzoek op OneDrive."
+        criterium: "Het ontwerpbestand en de PDF-export overzichtelijk en tijdig beheren in de map 01_onderzoek op OneDrive."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor het wireframe stipt naleven."
@@ -107,7 +107,7 @@ indieningen:
         criterium: "Kwaliteitsbewust handelen door nette code-indentatie, vlotte leesbaarheid, geen horizontale scrollbars op mobiel en vlekkeloze blend-effecten."
       - code: "CRS04"
         gewicht: 1
-        criterium: "De projectmap en geoptimaliseerde webassets overzichtelijk beheren in de OneDrive-vakmap."
+        criterium: "De projectmap en geoptimaliseerde webassets overzichtelijk en tijdig beheren in de OneDrive-vakmap."
       - code: "CRS05"
         gewicht: 1
         criterium: "Correcte credits en eventuele bronvermeldingen opnemen voor de samenwerking binnen 5BK en 6CRM."

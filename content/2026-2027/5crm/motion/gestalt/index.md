@@ -37,7 +37,7 @@ indieningen:
         criterium: "Evenwichtige 4×8 rasterverhoudingen (4 kolommen × 8 rijen) en een duidelijk kleurcontrast tussen basisvorm en achtergrond uittekenen."
       - code: "CRS04"
         gewicht: 1
-        criterium: "De schetsboekpagina duidelijk, volledig en leesbaar fotograferen en ordelijk bewaren in de eigen OneDrive-vakmap."
+        criterium: "De schetsboekpagina duidelijk, volledig en leesbaar fotograferen en tijdig, ordelijk bewaren in de eigen OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor de voorbereiding stipt naleven."
@@ -83,7 +83,7 @@ indieningen:
         criterium: "Kwaliteitsbewust handelen met oog voor detailafwerking: vloeiende overgangen tussen fases, consistente vormgeving en Easy Ease (F9)."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het After Effects-project (.aep), interne composities en projectmap ordelijk beheren zonder overbodige bestanden."
+        criterium: "Het After Effects-project (.aep), interne composities en projectmap ordelijk en tijdig beheren zonder overbodige bestanden."
       - code: "GEC01"
         gewicht: 1
         criterium: "De finale deadline en alle inleverafspraken van de opdracht stipt naleven."

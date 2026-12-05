@@ -52,7 +52,7 @@ indieningen:
         criterium: "Het eindresultaat controleren op renderkwaliteit, bestandsformaat (.jpg) en strikt eigen modelleerwerk zonder externe assets."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het Blender-projectbestand en de export ordelijk beheren in de eigen OneDrive-vakmap."
+        criterium: "Het Blender-projectbestand en de export ordelijk en tijdig beheren in de eigen OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De deadline en inleverafspraken van de opdracht stipt naleven."

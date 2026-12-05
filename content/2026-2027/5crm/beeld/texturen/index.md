@@ -33,7 +33,7 @@ indieningen:
         criterium: "De opnames in Adobe Bridge kritisch beoordelen op scherptediepte, ruis en bruikbaarheid als textuurlaag."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Ruwe opnames gestructureerd beheren in de map 01_raw/ op de eigen OneDrive-vakmap."
+        criterium: "Ruwe opnames gestructureerd en tijdig beheren in de map 01_raw/ op de eigen OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor de contactblad stipt naleven."
@@ -67,7 +67,7 @@ indieningen:
         criterium: "De texturen digitaal beschikbaar stellen voor de boekcover van Grafische vormgeving en de Web+Story campagne."
       - code: "CRS04"
         gewicht: 1
-        criterium: "De projectmap en bewerkte masterbestanden ordelijk bewaren en beheren op de OneDrive-vakmap."
+        criterium: "De projectmap en bewerkte masterbestanden ordelijk bewaren en tijdig beheren op de OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De finale deadline en alle inleverafspraken van de oplevering stipt naleven."

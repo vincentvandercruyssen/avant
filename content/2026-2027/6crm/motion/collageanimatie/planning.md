@@ -77,6 +77,8 @@
 
 ### Collageanimatie: Uitwerking, context Typoloops & Making-of
 
+> Enkel Norah aanwezig (zelfstandige uitwerking).
+
 ### Lesverloop & inhoud
 1. **Opzet After Effects-project:**
    * Aanmaken van het projectbestand in `VoornaamA_Collage/` en opzetten van de hoofdcompositie.
@@ -101,22 +103,28 @@
 
 ## Les 5 03/12/2026 (Motion)
 
-### Collageanimatie: Verder uitwerken animatie, diepte en naadloze loop
+### Collageanimatie: Uitwerking, context Typoloops & Making-of
+
+> Alle leerlingen afwezig.
 
 ### Lesverloop & inhoud
-1. **Verder uitwerken 2.5D-lagen en zwaartekrachtbeweging:**
-   * Uitbouwen en verfijnen van de collageanimatie in After Effects volgens het storyboard en de shotlist uit `VoornaamA_Collage-Onderzoek.pdf`.
-   * Versterken van de dieptewerking tussen de papieren fragmenten met schaduwwerking, textuuroverlays en gevarieerde zwaartekrachtbewegingen.
-2. **Naadloze loop en witruimte voor typoloops:**
-   * Afstemmen van begin- en eindframe tot een naadloze loop (10–20 seconden) met natuurlijk ritme en *easings*.
-   * Bewaken van voldoende witruimte en kleurcontrast zodat de zwevende woordloops uit *Typoloops* leesbaar over de collage-hero vallen.
-3. **Procesmateriaal en bestandsbeheer voor de winterstop:**
-   * Vastleggen van korte schermopnames of tussenstappen als procesmateriaal voor *Making-of*.
-   * Ordelijk opslaan van het After Effects-project, de assets en een eventuele test-export in `VoornaamA_Collage/` op de OneDrive-vakmap.
+1. **Opzet After Effects-project:**
+   * Aanmaken van het projectbestand in `VoornaamA_Collage/` en opzetten van de hoofdcompositie.
+   * Importeren en ordenen van de beschikbare vrijstaande PNG-fragmenten en 300 dpi-texturen uit `02_assets/`.
+2. **Start uitwerking collageanimatie:**
+   * Opbouwen van de basiscompositie en lagenstructuur volgens het animatieplan en storyboard uit `VoornaamA_Collage-Onderzoek.pdf`.
+   * Uittesten van de eerste zwaartekrachtbewegingen, dieptewerking tussen lagen en aanzet tot een naadloze loop.
+   * Tussentijds opslaan van het project en de assets in `VoornaamA_Collage/` op de OneDrive-vakmap.
+3. **Context Typoloops:**
+   * Vijf losse geanimeerde woordloops en één samengebrachte hoofdanimatie voor de mobiele expopagina en projectie tijdens de expo.
+   * Koppeling met *Collageanimatie*: rekening houden met voldoende witruimte en contrast zodat zwevende woordloops over de collage-hero kunnen vallen.
+4. **Context Making-of:**
+   * *Making-of* (Beeld) en hoe een opdracht (6CRM of 5BK) in beeld wordt gebracht.
+   * Korte procesvideo (20–60 seconden) voor de digitale expopagina en schoolsocials: tijdens het werken alvast nuttig procesmateriaal (schermopnames of tussenstappen) bijhouden.
 
 ### Leerplandoelen
 * **CRS06:** Vlot en zelfstandig werken met Photoshop-lagen en After Effects voor de opbouw van de collageanimatie.
+* **CRS15:** De zelfgemaakte vrijstaande PNG-fragmenten en 300 dpi texturen uit Beeld (in `02_assets/`) gestructureerd importeren en ordenen in lagen.
 * **CRS16:** Een gelaagde, naadloze collageanimatie (10–20 seconden) realiseren met voelbare diepte en tactiele cut-out beweging.
 * **CRS22:** Beeldfragmenten, texturen, schaduwen en kleuraccenten esthetisch harmoniseren tot één samenhangend geheel.
-* **CRS24:** De compositie en witruimte afstemmen op de leesbaarheid van de zwevende typoloops op de mobiele expopagina.
-* **CRS04:** Werkbestanden, assets en tussentijdse exports overzichtelijk ordenen in `VoornaamA_Collage/` op de OneDrive-vakmap.
+* **CRS04:** Werkbestanden en assets overzichtelijk ordenen in `VoornaamA_Collage/` op de OneDrive-vakmap.

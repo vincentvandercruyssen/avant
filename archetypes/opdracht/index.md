@@ -24,7 +24,7 @@ indieningen:
         criterium: "De productievereisten en bestandsnaamgeving correct toepassen in VoornaamA_Opdrachtnaam-Onderzoek.pdf."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het onderzoeksdocument en verzamelde bronnen ordelijk beheren in de OneDrive-vakmap."
+        criterium: "Het onderzoeksdocument en verzamelde bronnen ordelijk en tijdig beheren in de OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor het onderzoek stipt naleven."
@@ -43,7 +43,7 @@ indieningen:
         criterium: "Het volledige projectarchief VoornaamA_Opdrachtnaam.zip conform de mappenstructuur en naamconventie opleveren."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Werkbestanden en assets overzichtelijk ordenen in de OneDrive-vakmap."
+        criterium: "Werkbestanden en assets overzichtelijk ordenen en tijdig beheren in de OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De finale deadline en alle inleverafspraken stipt naleven."

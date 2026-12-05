@@ -35,7 +35,7 @@ indieningen:
         criterium: "Een doordacht stemscript uitschrijven met duidelijke markeringen voor ademhaling, klemtonen, pauzes en klankaccenten."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het stemscript en verzamelde audio-referenties ordelijk bewaren in de OneDrive-vakmap."
+        criterium: "Het stemscript en verzamelde audio-referenties ordelijk en tijdig bewaren in de OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor het onderzoek stipt naleven."
@@ -75,7 +75,7 @@ indieningen:
         criterium: "Kwaliteitsbewust handelen door storende ademtikken, ruis, galm en plots afgekapte fades weg te werken."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Alle opnames en montagebestanden ordelijk beheren in de OneDrive-vakmap."
+        criterium: "Alle opnames en montagebestanden ordelijk en tijdig beheren in de OneDrive-vakmap."
       - code: "CRS05"
         gewicht: 1
         criterium: "Uitsluitend rechtenvrije soundscapes of zelf opgenomen geluiden gebruiken en correct vermelden."

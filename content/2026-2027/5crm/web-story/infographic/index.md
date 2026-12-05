@@ -33,7 +33,7 @@ indieningen:
         criterium: "Een overzichtelijk UI/UX-wireframe uittekenen met de centrale mascotte, interactieve knoppen en pop-up lay-out."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Inhoudsdocument, schetsen en bronvermelding ordelijk bijhouden op de OneDrive-vakmap."
+        criterium: "Inhoudsdocument, schetsen en bronvermelding ordelijk en tijdig bijhouden op de OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor inhoud en wireframe stipt naleven."
@@ -67,7 +67,7 @@ indieningen:
         criterium: "De interactieve infographic presenteren op scherm als interactief luik van de Jeugdboekenmaand in bibliotheek Couwelaar."
       - code: "CRS04"
         gewicht: 1
-        criterium: "HTML-, CSS- en assetbestanden gestructureerd beheren in de projectmap zonder overbodige testbestanden."
+        criterium: "HTML-, CSS- en assetbestanden gestructureerd en tijdig beheren in de projectmap zonder overbodige testbestanden."
       - code: "GEC01"
         gewicht: 1
         criterium: "De finale deadline en alle inleverafspraken van de interactieve productie stipt naleven."

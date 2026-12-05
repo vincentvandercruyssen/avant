@@ -39,7 +39,7 @@ indieningen:
         criterium: "De bevindingen rond de onderzochte websites (navigatie, lay-out, kaarten en receptdetails) overzichtelijk verwoorden in het document."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het onderzoeksdocument en beeldassets ordelijk bijhouden en beheren in de OneDrive-vakmap."
+        criterium: "Het onderzoeksdocument en beeldassets ordelijk en tijdig bijhouden in de OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor het onderzoek stipt naleven."
@@ -67,7 +67,7 @@ indieningen:
         criterium: "Lay-outsystemen (Flexbox voor navigatie en Grid voor de receptkaarten) visueel plannen op papier."
       - code: "CRS04"
         gewicht: 1
-        criterium: "De wireframeschetsen en afbeeldingsbestanden ordelijk bewaren en beheren in de eigen OneDrive-map."
+        criterium: "De wireframeschetsen en afbeeldingsbestanden ordelijk en tijdig bewaren in de eigen OneDrive-map."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor de schetsen stipt naleven."
@@ -126,7 +126,7 @@ indieningen:
         criterium: "Kwaliteitsbewust en nauwkeurig werken met oog voor correcte code-inspringing, nesting en syntaxregels."
       - code: "CRS04"
         gewicht: 1
-        criterium: "De volledige projectmap ordelijk bewaren en beheren in OneDrive."
+        criterium: "De volledige projectmap ordelijk en tijdig beheren in OneDrive."
       - code: "GEC01"
         gewicht: 1
         criterium: "De finale deadline en alle inleverafspraken van de opdracht stipt naleven."

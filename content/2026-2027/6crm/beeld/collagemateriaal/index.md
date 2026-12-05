@@ -37,7 +37,7 @@ indieningen:
         criterium: "Beeldelementen, texturen en de felle accentkleur uit Grafische vormgeving doelgericht op elkaar afstemmen in functie van het gedicht."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het beeldplan ordelijk bewaren in de projectmap VoornaamA_Collage/01_onderzoek/ onder Motion op OneDrive."
+        criterium: "Het beeldplan ordelijk en tijdig bewaren in de projectmap VoornaamA_Collage/01_onderzoek/ onder Motion op OneDrive."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor het beeldplan stipt naleven."
@@ -83,7 +83,7 @@ indieningen:
         criterium: "Kwaliteitsbewust handelen door propere maskeranden en productierijpe bestanden zonder storende compressiefouten af te leveren."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Ruwe opnames, PSD-werkbestanden en afgewerkte assets ordelijk beheren in VoornaamA_Collage/ onder Motion op OneDrive."
+        criterium: "Ruwe opnames, PSD-werkbestanden en afgewerkte assets ordelijk en tijdig beheren in VoornaamA_Collage/ onder Motion op OneDrive."
       - code: "CRS05"
         gewicht: 1
         criterium: "Uitsluitend werken met eigen fotografisch materiaal en fysieke scans (zonder online stockfoto's te gebruiken)."

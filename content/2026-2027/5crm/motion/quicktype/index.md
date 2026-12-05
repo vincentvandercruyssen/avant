@@ -32,7 +32,7 @@ indieningen:
         criterium: "Zelfstandig een inspiratiebron of referentietechniek selecteren en analyseren voor het vierde, zelfgekozen effect."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het voorbereidingsdocument, notities en de Pinterest-link ordelijk bijhouden en beheren in de eigen OneDrive-vakmap."
+        criterium: "Het voorbereidingsdocument, notities en de Pinterest-link ordelijk en tijdig bijhouden in de eigen OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken van de voorbereiding stipt naleven."
@@ -75,7 +75,7 @@ indieningen:
         criterium: "Handelen met oog voor afwerkingskwaliteit door doordachte snelheidsgrafieken (Speed Graph), afwezige dode momenten en actieve Motion Blur."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het After Effects-project (.aep), composities en de projectmap ordelijk beheren op de OneDrive-vakmap zonder overbodige bestanden."
+        criterium: "Het After Effects-project (.aep), composities en de projectmap ordelijk en tijdig beheren op de OneDrive-vakmap zonder overbodige bestanden."
       - code: "GEC01"
         gewicht: 1
         criterium: "De finale deadline en alle inleverafspraken van de opdracht stipt naleven."

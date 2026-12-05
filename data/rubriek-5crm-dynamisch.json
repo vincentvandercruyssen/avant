@@ -3,7 +3,7 @@
   "version": "2.2.0",
   "assignmentId": "5crm-dynamisch",
   "classGroup": "5CRM",
-  "lastUpdated": "2026-11-24T11:33:23.379+01:00",
+  "lastUpdated": "2026-12-04T08:36:12.057+01:00",
   "submissions": {
     "onderzoek": {
       "id": "onderzoek",
@@ -654,28 +654,28 @@
         "c8424a486b": {
           "criteriaLevels": {
             "15.04": 2,
-            "CRS01": 1,
+            "CRS01": 2,
             "CRS02": 2,
             "CRS04": 1,
-            "CRS06": 1,
-            "CRS08": 1,
-            "CRS09": 1,
-            "CRS10": 0,
-            "CRS20": 1,
-            "CRS22": 0,
-            "CRS23": 1,
+            "CRS06": 2,
+            "CRS08": 2,
+            "CRS09": 2,
+            "CRS10": 3,
+            "CRS20": 3,
+            "CRS22": 2,
+            "CRS23": 3,
             "CRS24": 1,
             "CRS27": 1,
             "GEC01": 1,
-            "GEC02": 0
+            "GEC02": 1
           },
-          "feedback": "Je hebt enkel je testshots-PDF en geen uitgewerkt eindbeeld ingediend. De vijf testshots in Adobe Bridge tonen wel een duidelijke zoektocht met tragere sluitertijden en verschillende standpunten. Het blijft jammer dat er daarna geen selectie en geen verdere uitwerking in Camera Raw.",
+          "feedback": "Je testshots tonen een mooie zoektocht met tragere sluitertijden, al had je een statisch standpunt met bewegend onderwerp nog breder kunnen onderzoeken. Het eindbeeld van de maquette zit goed qua beweging, kleur en helderheid, maar een ander standpunt of strakkere uitsnede op een detail was sterker geweest: de zichtbare tafel breekt nu met vorm en kleur. Lever voortaan volledig en tijdig in. Fijn dat je iets liet weten en het ontbrekende eindbeeld alsnog indiende.",
           "scores": {
-            "4.1": 7.5,
-            "4.2": 2.5,
-            "4.3": 5,
-            "4.4": 5,
-            "4.5": 3.8,
+            "4.1": 10,
+            "4.2": 7.5,
+            "4.3": 11.3,
+            "4.4": 10,
+            "4.5": 11.3,
             "4.6": 5
           }
         },
@@ -725,7 +725,7 @@
             "GEC01": 0,
             "GEC02": 0
           },
-          "feedback": "Je hebt niet ingediend. Om dit onderdeel te remediëren, lever je zowel je testshots-PDF als het afgewerkte eindbeeld in via de map \"Te laat\".",
+          "feedback": "Deze indiening kan ik niet verbeteren omdat zowel het eindbeeld als meerdere testshots identiek zijn aan het werk van een medeleerling. Om dit te remediëren maak je eigen opnames en dien je opnieuw in.",
           "scores": {
             "4.1": 0,
             "4.2": 0,

@@ -35,7 +35,7 @@ indieningen:
         criterium: "Een heldere visuele compositie en timing voor de loops plannen in verhouding tot het dragende schermformaat."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het onderzoeksdocument, video-voorbeelden en notities gestructureerd beheren op de OneDrive-vakmap."
+        criterium: "Het onderzoeksdocument, video-voorbeelden en notities gestructureerd en tijdig beheren op de OneDrive-vakmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken van het onderzoek stipt naleven."
@@ -69,7 +69,7 @@ indieningen:
         criterium: "De animatieloops opleveren als functionele bouwstenen voor de website en de projectietentoonstelling in bibliotheek Couwelaar."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het After Effects-project (.aep) en alle grafische assets ordelijk bewaren en structureren in de projectmap."
+        criterium: "Het After Effects-project (.aep) en alle grafische assets ordelijk structureren en tijdig bewaren in de projectmap."
       - code: "GEC01"
         gewicht: 1
         criterium: "De finale deadline en alle inleverafspraken van het project stipt naleven."

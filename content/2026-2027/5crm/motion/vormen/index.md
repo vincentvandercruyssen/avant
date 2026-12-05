@@ -72,7 +72,7 @@ indieningen:
         criterium: "De finale deadline en inleverafspraken van het project stipt naleven."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het After Effects-projectbestand (.aep), de interne composities en de projectmap ordelijk en overzichtelijk bijhouden zonder overbodige bestanden."
+        criterium: "Het After Effects-projectbestand (.aep), de interne composities en de projectmap ordelijk, overzichtelijk en tijdig bijhouden zonder overbodige bestanden."
 draft: false
 ---
 

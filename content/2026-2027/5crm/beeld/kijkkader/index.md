@@ -42,7 +42,7 @@ indieningen:
         criterium: "De 12 bestanden controleren op hoge resolutie en maximale JPEG-exportkwaliteit zonder storende ruis of compressie-artefacten."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Alle 12 JPEG-exports ordelijk beheren en exact benoemen per compositieregel (VoornaamA_Kijkkader-Regelvandrie-1.jpg t.e.m. -3.jpg, Diepte, Standpunt en Lijnen)."
+        criterium: "Alle 12 JPEG-exports ordelijk beheren, exact benoemen per compositieregel (VoornaamA_Kijkkader-Regelvandrie-1.jpg t.e.m. -3.jpg, Diepte, Standpunt en Lijnen) en tijdig indienen."
       - code: "GEC01"
         gewicht: 1
         criterium: "De deadline en inleverafspraken stipt naleven door de 12 losse JPEG-bestanden in de juiste uploadmap in te dienen."
@@ -67,7 +67,7 @@ indieningen:
         criterium: "Zowel het Photoshop-werkbestand (VoornaamA_Kijkkader-Drieluik.psd) als de JPEG-export (VoornaamA_Kijkkader-Drieluik.jpg) conform de naamconventie opleveren in de voorziene uploadmap."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het Photoshop-werkbestand (.psd) ordelijk en overzichtelijk opbouwen met behouden hulplijnen en afzonderlijke beeldlagen."
+        criterium: "Het Photoshop-werkbestand (.psd) ordelijk en overzichtelijk opbouwen met behouden hulplijnen en afzonderlijke beeldlagen, en tijdig aanleveren."
       - code: "GEC01"
         gewicht: 1
         criterium: "De deadline en inleverafspraken voor het drieluik stipt naleven."
