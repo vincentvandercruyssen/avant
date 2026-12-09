@@ -14,33 +14,83 @@ software:
   - "Adobe Camera Raw"
   - "Adobe Photoshop"
   - "Flatbed scanner (optioneel)"
-leerplandoelen:
-  - code: "13.01"
-    criterium: "Doelgericht inspiratiebronnen en visuele referenties rond fragmentatie, deconstructie en beeldbewerking opzoeken en selecteren."
-  - code: "CRS01"
-    criterium: "Productievereisten (onderzoek naar 3 technieken, minimaal 5 testshots en 1 uitgewerkt eindbeeld) analyseren en toepassen."
-  - code: "CRS02"
-    criterium: "Doelgericht cameratechnieken, scanografie, typografische integratie of beeldbewerkingen selecteren in functie van het gefragmenteerde beeldconcept."
-  - code: "CRS06"
-    criterium: "Vlot en zelfstandig werken met camera, scanner en professionele software (Bridge, Camera Raw en Photoshop)."
-  - code: "CRS07"
-    criterium: "Geschikt beeldmateriaal en visuele voorbeelden van fragmentatietechnieken zelfstandig capteren of online verzamelen."
-  - code: "CRS08"
-    criterium: "Scherpte, compositieritme, uitsnijding en beeldkwaliteit van de testshots kritisch evalueren."
-  - code: "CRS09"
-    criterium: "Het stappenplan voor opname, deconstructie en digitale beeldbewerking (lagen, maskers, overvloeimodi) correct bepalen."
-  - code: "CRS10"
-    criterium: "Beeldmateriaal doelgericht corrigeren, manipuleren, versnijden of samenvoegen in functie van het gekozen fragmentatieconcept."
-  - code: "CRS20"
-    criterium: "Het visuele onderzoek gestructureerd bundelen in een overzichtelijke PDF van 3 à 4 pagina's."
-  - code: "CRS22"
-    criterium: "Beeldelementen en typografische fragmenten esthetisch en creatief bewerken tot een evenwichtig en expressief geheel."
-  - code: "CRS23"
-    criterium: "De geëxporteerde bestanden controleren op resolutie, kleurmodus, lagenstructuur en bestandsformaat."
-  - code: "CRS27"
-    criterium: "De onderzoeks-PDF, testshots en het finale Photoshop-eindbeeld tijdig opleveren volgens de afgesproken mappenstructuur."
-  - code: "16.03"
-    criterium: "Toelichten hoe gekozen fotografische deconstructies en digitale bewerkingen betekenis, ritme en gelaagdheid geven aan een samengesteld beeld."
+indieningen:
+  - id: "onderzoek"
+    titel: "Fragmentatie 2.1 Onderzoek"
+    deadline: 2026-11-13
+    lesuren: 2
+    gewicht: 6
+    leerplandoelen:
+      - code: "13.01"
+        gewicht: 2
+        criterium: "Voor drie verschillende fragmentatietechnieken telkens minimaal vier relevante, kwalitatieve referentiebeelden opzoeken en selecteren."
+      - code: "CRS01"
+        gewicht: 1
+        criterium: "De productievereisten (3 à 4 pagina's, titel met naam en klas, bestandsnaamgeving) toepassen in VoornaamA_Fragmentatie-Onderzoek.pdf."
+      - code: "CRS02"
+        gewicht: 1
+        criterium: "Drie uiteenlopende benaderingen van fragmentatie, deconstructie of beeldbewerking doelgericht onderscheiden en selecteren."
+      - code: "16.03"
+        gewicht: 1
+        criterium: "In eigen woorden helder toelichten hoe elke techniek tot stand komt en welk visueel effect (vervreemding, diepte, ritme of spanning) ze oproept."
+      - code: "CRS23"
+        gewicht: 1
+        criterium: "De beeldkwaliteit van de voorbeelden en de overzichtelijke opmaak en export als PDF controleren."
+      - code: "CRS04"
+        gewicht: 1
+        criterium: "Het onderzoeksdocument ordelijk en tijdig beheren en opleveren als PDF met de gevraagde naamconventie."
+      - code: "GEC01"
+        gewicht: 1
+        criterium: "De tussentijdse deadline en inleverafspraken van het onderzoek stipt naleven."
+
+  - id: "oplevering"
+    titel: "Fragmentatie 3 Oplevering"
+    deadline: 2026-11-13
+    lesuren: 4
+    gewicht: 12
+    leerplandoelen:
+      - code: "CRS01"
+        gewicht: 1
+        criterium: "De productievereisten toepassen: minimaal vijf testshots op één A4-PDF en een finaal eindbeeld op A4-formaat (300 ppi)."
+      - code: "CRS02"
+        gewicht: 1
+        criterium: "Eén onderzochte fragmentatietechniek doelgericht kiezen en vertalen naar een eigen opname- en bewerkingsaanpak."
+      - code: "16.04"
+        gewicht: 1
+        criterium: "Vanuit het gekozen fragmentatieconcept een eigen, samenhangende beeldcompositie met ritme en spanning opbouwen."
+      - code: "CRS22"
+        gewicht: 1
+        criterium: "Beeldfragmenten, belichting en kleursfeer esthetisch en creatief afstemmen tot een expressief eindbeeld."
+      - code: "CRS06"
+        gewicht: 1
+        criterium: "Vlot en zelfstandig werken met camera, Adobe Bridge, Camera Raw en Photoshop."
+      - code: "CRS07"
+        gewicht: 1
+        criterium: "Geschikt eigen fotografisch bronmateriaal capteren en minimaal vijf gevarieerde testshots uitvoeren."
+      - code: "CRS09"
+        gewicht: 1
+        criterium: "Niet-destructief en gestructureerd werken in Photoshop met benoemde lagen, slimme objecten en laagmaskers."
+      - code: "CRS10"
+        gewicht: 1
+        criterium: "Beeldmateriaal doelgericht ontwikkelen in Camera Raw en verfijnd versnijden, maskeren of samenvoegen tot één geheel."
+      - code: "CRS20"
+        gewicht: 1
+        criterium: "De testshots-PDF, het gelaagde Photoshop-werkbestand (.psd) en de finale JPEG volledig bundelen."
+      - code: "CRS27"
+        gewicht: 1
+        criterium: "Alle drie de bestanden volgens de gevraagde naamconventie (VoornaamA_Fragmentatie-Testshots.pdf, -Eindbeeld.psd en -Eindbeeld.jpg) opleveren in de juiste uploadmap."
+      - code: "CRS08"
+        gewicht: 1
+        criterium: "Scherpte, kadrering, belichting en variatie van de testshots en het eindbeeld kritisch beoordelen."
+      - code: "CRS23"
+        gewicht: 1
+        criterium: "De geëxporteerde bestanden controleren op formaat (A4), resolutie (300 ppi), kleurprofiel (sRGB) en verzorgde randafwerking."
+      - code: "CRS04"
+        gewicht: 1
+        criterium: "Testshots, werkbestand en export ordelijk en tijdig beheren en aanleveren volgens de bestandsafspraken."
+      - code: "GEC01"
+        gewicht: 1
+        criterium: "De finale deadline en alle inleverafspraken van de opdracht stipt naleven."
 draft: false
 ---
 
@@ -135,7 +185,7 @@ Lever jouw werk in twee fases in via de voorziene Smartschool-uploadmappen:
 Uploadmap: Fragmentatie 2.1 Onderzoek
 └─ VoornaamA_Fragmentatie-Onderzoek.pdf
 
-Uploadmap: Fragmentatie 2.2 Uitwerking
+Uploadmap: Fragmentatie 3 Oplevering
 └─ VoornaamA_Fragmentatie-Testshots.pdf (5 testshots op 1 A4)
 └─ VoornaamA_Fragmentatie-Eindbeeld.psd
 └─ VoornaamA_Fragmentatie-Eindbeeld.jpg

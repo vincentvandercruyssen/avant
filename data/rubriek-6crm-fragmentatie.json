@@ -1,0 +1,368 @@
+{
+  "source": "Avant Local Grading System",
+  "version": "2.2.0",
+  "assignmentId": "6crm-fragmentatie",
+  "classGroup": "6CRM",
+  "lastUpdated": "2026-12-09T17:07:07.089+01:00",
+  "submissions": {
+    "onderzoek": {
+      "id": "onderzoek",
+      "title": "Fragmentatie 2.1 Onderzoek",
+      "deadline": "13/11",
+      "weight": 6,
+      "criteriaWeights": {
+        "13.01": 2,
+        "CRS01": 1,
+        "CRS02": 1,
+        "16.03": 1,
+        "CRS23": 1,
+        "CRS04": 1,
+        "GEC01": 1
+      },
+      "clusters": [
+        {
+          "id": "4.1",
+          "naam": "Analyse & workflow",
+          "criteria": [
+            {
+              "code": "13.01",
+              "gewicht": 2
+            },
+            {
+              "code": "CRS01",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS02",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.5",
+          "naam": "Kwaliteit & context",
+          "criteria": [
+            {
+              "code": "16.03",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS23",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.6",
+          "naam": "Professionele competenties",
+          "criteria": [
+            {
+              "code": "CRS04",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC01",
+              "gewicht": 1
+            }
+          ]
+        }
+      ],
+      "evaluations": {
+        "0b6de5c593": {
+          "criteriaLevels": {
+            "13.01": 3,
+            "16.03": 3,
+            "CRS01": 3,
+            "CRS02": 2,
+            "CRS04": 3,
+            "CRS23": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je diende ruim op tijd een overzichtelijke, verzorgde PDF in die als voorbeeld in de les kon dienen, met eigen toelichting per techniek en per beeld. Enkele voorbeelden passen wel nog beter in een andere categorie: de portretcollages eerder als fotocollage, de verschoven gezichtsstroken bij split image, en het keukenbeeld als meervoudige belichting of klonen. Let nog op kleine tikfouten zoals \"dot\". Knap en volledig onderzoek.",
+          "scores": {
+            "4.1": 5.5,
+            "4.5": 6,
+            "4.6": 6
+          }
+        },
+        "37bc16a272": {
+          "criteriaLevels": {
+            "13.01": 3,
+            "16.03": 3,
+            "CRS01": 2,
+            "CRS02": 3,
+            "CRS04": 2,
+            "CRS23": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je koos drie duidelijk uiteenlopende technieken met telkens vier trefzekere voorbeelden en een heldere uitleg over aanpak en visueel effect. De speelse opmaak met verspreide beelden past op zich goed bij het thema fragmentatie. Enkel een duidelijke hoofding met je naam en klas ontbreekt nog in het document. Op tijd en onder de juiste naam als PDF ingediend. Inhoudelijk een sterke basis.",
+          "scores": {
+            "4.1": 5.5,
+            "4.5": 6,
+            "4.6": 5
+          }
+        },
+        "bfa5afc5c6": {
+          "criteriaLevels": {
+            "13.01": 3,
+            "16.03": 3,
+            "CRS01": 1,
+            "CRS02": 3,
+            "CRS04": 1,
+            "CRS23": 2,
+            "GEC01": 1
+          },
+          "feedback": "Je zocht sterk naar beelden die aansluiten bij jouw eigen stijl en licht elke techniek helder toe op aanpak en effect. Bij photocopier glitch art leunen je voorbeelden wel meer aan bij digitale glitches dan bij kopieerwerk. De wat versnipperde opmaak past op zich bij het thema, al ontbreken een titel en je naam. Dien voortaan op tijd een PDF in met de gevraagde bestandsnaam. Inhoudelijk een fijn en persoonlijk onderzoek.",
+          "scores": {
+            "4.1": 5,
+            "4.5": 5,
+            "4.6": 2
+          }
+        },
+        "d1effb49ee": {
+          "criteriaLevels": {
+            "13.01": 1,
+            "16.03": 2,
+            "CRS01": 0,
+            "CRS02": 2,
+            "CRS04": 1,
+            "CRS23": 1,
+            "GEC01": 0
+          },
+          "feedback": "Je teksten bij de vier foto's zijn duidelijk en benoemen techniek en effect goed. Inhoudelijk heb je de opdracht wel niet gevat: het was de bedoeling om drie aparte technieken met telkens vier voorbeelden te onderzoeken, in plaats van gewoon vier losse beelden te bespreken zonder techniekbenaming, titel of naam. Bovendien diende je te laat in als docx onder een foute bestandsnaam. Lees de briefing vooraf aandachtig na en bundel alles in een verzorgde PDF.",
+          "scores": {
+            "4.1": 2,
+            "4.5": 3,
+            "4.6": 1
+          }
+        }
+      }
+    },
+    "oplevering": {
+      "id": "oplevering",
+      "title": "Fragmentatie 3 Oplevering",
+      "deadline": "13/11",
+      "weight": 12,
+      "criteriaWeights": {
+        "CRS01": 1,
+        "CRS02": 1,
+        "16.04": 1,
+        "CRS22": 1,
+        "CRS06": 1,
+        "CRS07": 1,
+        "CRS09": 1,
+        "CRS10": 1,
+        "CRS20": 1,
+        "CRS27": 1,
+        "CRS08": 1,
+        "CRS23": 1,
+        "CRS04": 1,
+        "GEC01": 1
+      },
+      "clusters": [
+        {
+          "id": "4.1",
+          "naam": "Analyse & workflow",
+          "criteria": [
+            {
+              "code": "CRS01",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS02",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.2",
+          "naam": "Design & lay-out",
+          "criteria": [
+            {
+              "code": "16.04",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS22",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.3",
+          "naam": "Multimediaproductie",
+          "criteria": [
+            {
+              "code": "CRS06",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS07",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS09",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS10",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.4",
+          "naam": "Release & presentatie",
+          "criteria": [
+            {
+              "code": "CRS20",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS27",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.5",
+          "naam": "Kwaliteit & context",
+          "criteria": [
+            {
+              "code": "CRS08",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS23",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.6",
+          "naam": "Professionele competenties",
+          "criteria": [
+            {
+              "code": "CRS04",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC01",
+              "gewicht": 1
+            }
+          ]
+        }
+      ],
+      "evaluations": {
+        "0b6de5c593": {
+          "criteriaLevels": {
+            "16.04": 2,
+            "CRS01": 3,
+            "CRS02": 3,
+            "CRS04": 3,
+            "CRS06": 3,
+            "CRS07": 3,
+            "CRS08": 3,
+            "CRS09": 2,
+            "CRS10": 2,
+            "CRS20": 3,
+            "CRS22": 3,
+            "CRS23": 2,
+            "CRS27": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je diende een week voor de deadline een verzorgd en volledig dossier in. Je meervoudige montage sluit goed aan bij je onderzoek en is knap uitgewerkt, met een overtuigende kleur- en lichtbalans. Soms worden je eigen zachte schaduwen nog afgesneden door lagen erbovenop, en enkele maskers ogen nog wat scherp of vlak. Gebruik voor de fotolagen idealiter slimme objecten. Verder goed gewerkt.",
+          "scores": {
+            "4.1": 12,
+            "4.2": 10,
+            "4.3": 10,
+            "4.4": 12,
+            "4.5": 10,
+            "4.6": 12
+          }
+        },
+        "37bc16a272": {
+          "criteriaLevels": {
+            "16.04": 2,
+            "CRS01": 3,
+            "CRS02": 2,
+            "CRS04": 3,
+            "CRS06": 3,
+            "CRS07": 2,
+            "CRS08": 1,
+            "CRS09": 3,
+            "CRS10": 2,
+            "CRS20": 3,
+            "CRS22": 2,
+            "CRS23": 3,
+            "CRS27": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je leverde alles tijdig en volledig op, met een propere, niet-destructieve PSD-opbouw vol benoemde slimme objecten. Joiner photography was een tof idee en je werkte het technisch goed uit, met een leuke verschuiving rond de kop van de eend. Zoals in de les besproken blijft het geheel wel wat braaf: je vijf testshots lijken sterk op elkaar, en met meer variatie in standpunt, detailopnames en kleinere vlakken oogt een joiner dynamischer. Goed uitgevoerd met ruimte om beeldend nog verder te durven gaan.",
+          "scores": {
+            "4.1": 10,
+            "4.2": 8,
+            "4.3": 10,
+            "4.4": 12,
+            "4.5": 8,
+            "4.6": 12
+          }
+        },
+        "bfa5afc5c6": {
+          "criteriaLevels": {
+            "16.04": 3,
+            "CRS01": 2,
+            "CRS02": 3,
+            "CRS04": 1,
+            "CRS06": 3,
+            "CRS07": 3,
+            "CRS08": 3,
+            "CRS09": 1,
+            "CRS10": 3,
+            "CRS20": 3,
+            "CRS22": 3,
+            "CRS23": 2,
+            "CRS27": 1,
+            "GEC01": 2
+          },
+          "feedback": "Vormelijk een knap eindbeeld met een brede fotoshoot en een mooie verzameling close-ups die sterk aansluiten bij je onderzoek. De transparante lagen breken wel wat met de rest van het beeld, en de lokale aanpassingen brengen geen verbetering: het zachtere licht uit de oorspronkelijke opnames oogt mooier. Vermijd eveneens grijze hooglichten bij het terugschroeven. Benoem je lagen en gebruik idealiter slimme objecten met maskers, en let op de bestandsnamen en de hoeveelheid gevraagde testshots. Creatief en artistiek een sterk resultaat.",
+          "scores": {
+            "4.1": 10,
+            "4.2": 12,
+            "4.3": 10,
+            "4.4": 8,
+            "4.5": 10,
+            "4.6": 6
+          }
+        },
+        "d1effb49ee": {
+          "criteriaLevels": {
+            "16.04": 0,
+            "CRS01": 0,
+            "CRS02": 0,
+            "CRS04": 0,
+            "CRS06": 0,
+            "CRS07": 0,
+            "CRS08": 0,
+            "CRS09": 0,
+            "CRS10": 0,
+            "CRS20": 0,
+            "CRS22": 0,
+            "CRS23": 0,
+            "CRS27": 0,
+            "GEC01": 0
+          },
+          "feedback": "Er werd niets ingediend voor deze opdracht, noch in de uploadmap noch in Te laat. Zonder testshots en eindbeeld kan dit onderdeel niet beoordeeld worden.",
+          "scores": {
+            "4.1": 0,
+            "4.2": 0,
+            "4.3": 0,
+            "4.4": 0,
+            "4.5": 0,
+            "4.6": 0
+          }
+        }
+      }
+    }
+  }
+}
