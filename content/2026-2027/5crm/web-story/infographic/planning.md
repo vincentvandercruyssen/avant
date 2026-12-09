@@ -70,3 +70,23 @@
 * **CRS24:** Een overzichtelijk en klikbaar UI/UX-wireframe uitwerken met de centrale mascotte, interactieve knoppen en pop-up lay-out.
 * **CRS04:** Voorbereidingsdocument en Adobe XD-wireframe ordelijk bewaren in `VoornaamA_Infographic/01_voorbereiding/` op de OneDrive-vakmap.
 * **GEC01:** De tussentijdse deadlines en inleverafspraken voor voorbereiding en wireframe stipt naleven.
+
+## Les 4 07/12/2026 (Web)
+
+### Infographic: Demo position absolute, kleurpalet, typografie en assets
+
+### Lesverloop & inhoud
+1. **Demo: positioneren met `position: absolute`:**
+   * Tonen van een kort codevoorbeeld voor het plaatsen van zwevende knoppen rond een centrale mascotte.
+   * Duiden van de relatie tussen de positioneringscontainer en absolute coördinaten.
+2. **Bepalen van kleurpalet en typografie:**
+   * Vastleggen van een samenhangend kleurenpalet afgestemd op het waterprobleem en de doelgroep.
+   * Kiezen van passende lettertype voor titels, slogans en korte weetjes.
+3. **Digitale uitwerking van mascotte en icoontjes:**
+   * Ontwerpen of verfijnen van de centrale mascotte in vectorformaat.
+   * Uitwerken van de zes herkenbare icoontjes voor de interactieve knoppen en bewaren in `VoornaamA_Infographic/02_assets/`.
+
+### Leerplandoelen
+* **CRS08:** Kleurpalet en typografie doelgericht afstemmen op het thema en de doelgroep.
+* **CRS24:** Visuele assets (mascotte en zes icoontjes) helder en herkenbaar uitwerken voor de interface.
+* **CRS04:** Digitale ontwerpbestanden en assets ordelijk bewaren in `VoornaamA_Infographic/02_assets/` op de OneDrive-vakmap.

@@ -72,3 +72,22 @@
 * **CRS24:** Een heldere verticale leesflow en voldoende ademruimte tussen collage-hero en zwevende typoloops uitwerken.
 * **CRS21:** Typografische hiërarchie, contrast en leesbaarheid van titel, gedicht en toelichting helder aftoetsen op smartphoneformaat.
 * **GEC01:** De tussentijdse deadlines en inleverafspraken voor onderzoek en wireframe stipt naleven.
+
+## Les 4 07/12/2026 (Web)
+
+### Expopagina: Collageanimatie vervolgen & context Typoloops en Making-of
+
+### Lesverloop & inhoud
+1. **Stand van zaken collageanimatie:**
+   * Wegens afwezigheden van leerlingen kort peilen naar de huidige status van de collageanimatie uit Motion.
+   * Inventariseren welke onderdelen al klaar zijn en wat nog ontbreekt richting de expopagina.
+2. **Verder werken aan de collageanimatie:**
+   * Zelfstandig afwerken of bijschaven van de collageanimatie zodat het visuele basisbeeld voor de hero-sectie tijdig klaarstaat.
+3. **Context Typoloops en Making-of:**
+   * Kaders en rol van de *Typoloops* (zwevende typografische accenten boven de hero) en de *Making-of* (processectie met schetsen, stills en korte duiding) binnen de expopagina scherpstellen.
+   * Aandacht voor hoe het bewegend materiaal uit Motion en het voorbereidend werk uit Grafische vormgeving straks logisch aansluiten op de mobiele structuur.
+
+### Leerplandoelen
+* **CRS03:** De samenhang tussen collageanimatie, typoloops en making-of helder inpassen binnen de structuur van de expopagina.
+* **CRS04:** Projectbestanden en exports uit de verschillende vakken ordelijk en tijdig beheren op OneDrive.
+* **GEC01:** De afgesproken planning en tussentijdse oplevering bijsturen en opvolgen ondanks afwezigheden.

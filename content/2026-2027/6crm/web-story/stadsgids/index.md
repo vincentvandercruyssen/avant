@@ -26,8 +26,11 @@ indieningen:
         gewicht: 1
         criterium: "De opdrachtvoorschriften en naamconventie toepassen voor het onderzoeksdocument (VoornaamA_Stadsgids-Onderzoek.docx of .pdf)."
       - code: "CRS02"
-        gewicht: 1
+        gewicht: 2
         criterium: "Drie steden en inspiratiewebsites analyseren en de benodigde semantische structuren en navigatie doelgericht bepalen."
+      - code: "04.01"
+        gewicht: 1
+        criterium: "Het voorbereidingsdocument overzichtelijk opmaken met duidelijke titels, lijsten en verzorgde tekst (zonder kopieerrestanten) en correct exporteren als PDF, DOCX of ODT."
       - code: "CRS20"
         gewicht: 1
         criterium: "Teksten, achtergrondinformatie, bezienswaardigheden en rechtenvrije beeldassets ordelijk bundelen in een voorbereidingsdocument."
@@ -101,7 +104,7 @@ indieningen:
         gewicht: 1
         criterium: "Vlot en efficiënt werken met Visual Studio Code en DevTools."
       - code: "CRS18"
-        gewicht: 2
+        gewicht: 1
         criterium: "Een semantisch correcte, functionele en gestijlde multipage website (Stadsgids) met coherente navigatie realiseren."
       - code: "CRS20"
         gewicht: 1
@@ -110,7 +113,7 @@ indieningen:
         gewicht: 1
         criterium: "Typografische hiërarchie, card-componenten en leesbaarheid doordacht vormgeven via CSS-stijlregels."
       - code: "CRS22"
-        gewicht: 2
+        gewicht: 1
         criterium: "Lay-outsystemen (Flexbox voor navigatie/footer en Grid voor cards en side-by-side presentaties) doelgericht opzetten."
       - code: "CRS23"
         gewicht: 1

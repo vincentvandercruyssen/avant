@@ -128,3 +128,24 @@
 * **CRS16:** Een gelaagde, naadloze collageanimatie (10–20 seconden) realiseren met voelbare diepte en tactiele cut-out beweging.
 * **CRS22:** Beeldfragmenten, texturen, schaduwen en kleuraccenten esthetisch harmoniseren tot één samenhangend geheel.
 * **CRS04:** Werkbestanden en assets overzichtelijk ordenen in `VoornaamA_Collage/` op de OneDrive-vakmap.
+
+## Les 6 07/12/2026 (Motion)
+
+### Collageanimatie: Uitwerking
+
+### Lesverloop & inhoud
+1. **Stand van zaken:**
+   * Huidige stand van de compositie en eventuele resterende knelpunten uit het animatieplan.
+2. **Verder werken aan de collageanimatie:**
+   * Zelfstandig uitwerken van de collageanimatie zodat het basisbeeld voor de hero-sectie Expopagina klaarstaat.
+   * Zwaartekrachtbewegingen, dieptewerking tussen lagen, naadloze loop en kleurafstemming.
+3. **Procesmateriaal & bestandsbeheer:**
+   * Bewaren van nuttig procesmateriaal (schermopnames of tussenstappen) voor de *Making-of* in Beeld.
+   * Tussentijds opslaan van het projectbestand en alle assets in `VoornaamA_Collage/` op de OneDrive-vakmap.
+
+### Leerplandoelen
+* **CRS06:** Vlot en zelfstandig werken met Photoshop-lagen en After Effects voor de opbouw van de collageanimatie.
+* **CRS15:** De zelfgemaakte vrijstaande PNG-fragmenten en 300 dpi texturen uit Beeld (in `02_assets/`) gestructureerd importeren en ordenen in lagen.
+* **CRS16:** Een gelaagde, naadloze collageanimatie (10–20 seconden) realiseren met voelbare diepte en tactiele cut-out beweging.
+* **CRS22:** Beeldfragmenten, texturen, schaduwen en kleuraccenten esthetisch harmoniseren tot één samenhangend geheel.
+* **CRS04:** Werkbestanden en assets overzichtelijk ordenen in `VoornaamA_Collage/` op de OneDrive-vakmap.
