@@ -1,0 +1,583 @@
+{
+  "source": "Avant Local Grading System",
+  "version": "2.2.0",
+  "assignmentId": "5crm-infographic",
+  "classGroup": "5CRM",
+  "lastUpdated": "2026-12-10T17:25:00.000+01:00",
+  "submissions": {
+    "voorbereiding": {
+      "id": "voorbereiding",
+      "title": "Infographic Voorbereiding",
+      "deadline": "30/11",
+      "weight": 6,
+      "criteriaWeights": {
+        "13.01": 2,
+        "CRS01": 1,
+        "CRS02": 1,
+        "CRS21": 1,
+        "CRS25": 1,
+        "CRS04": 1,
+        "GEC01": 1
+      },
+      "clusters": [
+        {
+          "id": "4.1",
+          "naam": "Analyse & workflow",
+          "criteria": [
+            {
+              "code": "13.01",
+              "gewicht": 2
+            },
+            {
+              "code": "CRS01",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS02",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.2",
+          "naam": "Design & lay-out",
+          "criteria": [
+            {
+              "code": "CRS21",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS25",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.6",
+          "naam": "Professionele competenties",
+          "criteria": [
+            {
+              "code": "CRS04",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC01",
+              "gewicht": 1
+            }
+          ]
+        }
+      ],
+      "evaluations": {
+        "0b2d4d6f3a": {
+          "criteriaLevels": {
+            "13.01": 3,
+            "CRS01": 3,
+            "CRS02": 3,
+            "CRS04": 2,
+            "CRS21": 2,
+            "CRS25": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je stelde een volledige en verzorgde voorbereiding samen rond plastic in de oceanen voor je doelgroep, met een sterke slogan, een duidelijke opsplitsing tussen gevolgen voor mens en dier, concrete actietips en een goede video. De letterlijke opdrachtvragen bleven wel staan in de koppen, de kernvraag is niet als vraag geformuleerd en je eigen naam ontbreekt in het document. Verder een sterke basis voor je infographic.",
+          "scores": {
+            "4.1": 6,
+            "4.2": 5,
+            "4.6": 5
+          }
+        },
+        "539ecc3e56": {
+          "criteriaLevels": {
+            "13.01": 1,
+            "CRS01": 1,
+            "CRS02": 2,
+            "CRS04": 1,
+            "CRS21": 1,
+            "CRS25": 1,
+            "GEC01": 3
+          },
+          "feedback": "Je hebt een vlotte slogan en een bruikbare video rond zeevervuiling, maar verder blijft het document veel te summier. Je gebruikt slechts één bron, er staan geen inspiratiecampagnes of doelgroep bij, en bij oorzaken, gevolgen en actietips staan enkel losse steekwoorden in plaats van uitgewerkte volzinnen met feiten. Ook je eigen naam ontbreekt en de bestandsnaam wijkt af (Infographic-Voorbereiding). Inhoudelijk is dit nog te mager als basis.",
+          "scores": {
+            "4.1": 2.5,
+            "4.2": 2,
+            "4.6": 4
+          }
+        },
+        "60c8618064": {
+          "criteriaLevels": {
+            "13.01": 2,
+            "CRS01": 2,
+            "CRS02": 3,
+            "CRS04": 2,
+            "CRS21": 2,
+            "CRS25": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je werkte de inhoud uit rond droogte in Vlaanderen met passend beeldmateriaal en een geschikte video. Voor je doelgroep is het taalgebruik bij oorzaken en gevolgen wel nog wat moeilijk. Je eigen naam en een echte bronnenlijst ontbreken in het document, en de opdrachtvragen bleven letterlijk staan in de tekst. Inhoudelijk verder een bruikbare basis.",
+          "scores": {
+            "4.1": 4.5,
+            "4.2": 4,
+            "4.6": 5
+          }
+        },
+        "7b34d9351e": {
+          "criteriaLevels": {
+            "13.01": 2,
+            "CRS01": 3,
+            "CRS02": 3,
+            "CRS04": 2,
+            "CRS21": 3,
+            "CRS25": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je werkte een overzichtelijke voorbereiding uit rond drinkwaterverspilling, met een sterke slogan, duidelijke oorzaken en gevolgen en een rijke lijst actietips. Je koos wel een Engelstalige video; een Nederlandstalige video sluit beter aan bij je doelgroep. Bij je bronnen (VMM, Vlaanderen.be, UN-Water) ontbreken directe weblinks, je eigen naam staat niet in het document en er staan kleine taalfoutjes in. Verder een sterke basis.",
+          "scores": {
+            "4.1": 5,
+            "4.2": 5,
+            "4.6": 5
+          }
+        },
+        "8ab009875a": {
+          "criteriaLevels": {
+            "13.01": 3,
+            "CRS01": 3,
+            "CRS02": 2,
+            "CRS04": 2,
+            "CRS21": 2,
+            "CRS25": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je werkte een volledige voorbereiding uit rond waterverspilling, met drie relevante inspiratiecampagnes, een pakkende slogan, heldere actietips en een leuk kinderliedje als video (al gaat dat eerder over hygiëne dan over waterbesparing). Kernvraag en probleemstelling lopen inhoudelijk nog wat door elkaar en de doelgroep staat niet expliciet vermeld. Ook ontbreekt je eigen naam op het document en staan er enkele kleine typfouten in. Verder een verzorgde basis.",
+          "scores": {
+            "4.1": 5.5,
+            "4.2": 5,
+            "4.6": 5
+          }
+        },
+        "8ec556f315": {
+          "criteriaLevels": {
+            "13.01": 2,
+            "CRS01": 3,
+            "CRS02": 3,
+            "CRS04": 2,
+            "CRS21": 2,
+            "CRS25": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je koos een duidelijke inspiratiecampagne, werkte het thema voor je doelgroep netjes uit en voegde een bruikbare video via je bronlink toe. Het waterprobleem blijft inhoudelijk nog vrij breed, en bij de actietips staan vooral algemene stellingen in plaats van concrete tips voor kinderen. Qua opmaak staat het hele document gecentreerd uitgelijnd en ontbreekt je eigen naam. Tip: enkel de PDF uploaden volstaat. Verder een degelijk vertrekpunt.",
+          "scores": {
+            "4.1": 5,
+            "4.2": 4,
+            "4.6": 5
+          }
+        },
+        "9a8226cc52": {
+          "criteriaLevels": {
+            "13.01": 2,
+            "CRS01": 1,
+            "CRS02": 3,
+            "CRS04": 2,
+            "CRS21": 2,
+            "CRS25": 2,
+            "GEC01": 2
+          },
+          "feedback": "Je koos een origineel en scherp afgebakend thema rond smeltende ijskappen, met een leuke woordspeling in de slogan en een goede, passende video. Actietips zoals je woning isoleren zijn wel eerder gericht op volwassenen dan op je doelgroep. Een titel en je eigen naam ontbreken in het document, er staan enkele spelfoutjes in en het bestand werd als Word in plaats van PDF ingediend. Verder een goed vertrekpunt.",
+          "scores": {
+            "4.1": 4,
+            "4.2": 4,
+            "4.6": 4
+          }
+        },
+        "bcfe83d392": {
+          "criteriaLevels": {
+            "13.01": 3,
+            "CRS01": 3,
+            "CRS02": 3,
+            "CRS04": 2,
+            "CRS21": 2,
+            "CRS25": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je bracht de inhoud compact en feitelijk samen rond plasticvervuiling voor je doelgroep, met een sterke slogan, duidelijke kerncijfers en concrete actietips. Je koos wel exact dezelfde video als een klasgenoot en de kernvraag is niet als vraag geformuleerd. Een titel en je eigen naam ontbreken, en duidelijke tussenkoppen in plaats van losse bullets zouden het vlotter leesbaar maken. Verder een sterk en volledig vertrekpunt.",
+          "scores": {
+            "4.1": 6,
+            "4.2": 5,
+            "4.6": 5
+          }
+        },
+        "c8424a486b": {
+          "criteriaLevels": {
+            "13.01": 2,
+            "CRS01": 2,
+            "CRS02": 2,
+            "CRS04": 1,
+            "CRS21": 2,
+            "CRS25": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je bundelde de zes kernpunten overzichtelijk op één pagina. Je doelgroep werd niet vermeld, waardoor onduidelijk blijft of de Engelstalige video daar echt bij aansluit, en de uitleg bij oorzaken en gevolgen blijft kort. Een titel, je eigen naam en directe bronlinks ontbreken, en er staan taal- en vertaalfoutjes in (zoals \"waardevolle boodschappentassen\"). Tip: enkel de PDF uploaden volstaat. Verder een bruikbaar vertrekpunt.",
+          "scores": {
+            "4.1": 4,
+            "4.2": 4,
+            "4.6": 4
+          }
+        },
+        "d61daca6ab": {
+          "criteriaLevels": {
+            "13.01": 3,
+            "CRS01": 3,
+            "CRS02": 3,
+            "CRS04": 2,
+            "CRS21": 3,
+            "CRS25": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je stelde een sterk onderbouwde voorbereiding op rond oceaanvervuiling voor je doelgroep, met concrete cijfers, een krachtige slogan, scherpe kernvraag en duidelijke actietips. Je koos wel exact dezelfde video als een klasgenoot en een verwijzing naar inspirerende campagnes ontbreekt. In de opmaak ontbreekt je eigen naam en bij de actietips werken opsommingstekens netter. Verder grondig en helder gewerkt.",
+          "scores": {
+            "4.1": 6,
+            "4.2": 6,
+            "4.6": 5
+          }
+        },
+        "dc2916b34a": {
+          "criteriaLevels": {
+            "13.01": 3,
+            "CRS01": 3,
+            "CRS02": 3,
+            "CRS04": 2,
+            "CRS21": 3,
+            "CRS25": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je leverde een strakke en inhoudelijk sterke voorbereiding op één pagina rond plastic in rivieren en zeeën. De beeldende feiten, vlotte slogan, concrete actietips en goede video sluiten mooi aan bij je doelgroep. Bij de bronnen ontbreken nog directe links en je eigen naam staat niet in het document. Tip: enkel de PDF uploaden volstaat, het Word-bestand hoeft er niet apart bij. Verder sterk en grondig voorbereid.",
+          "scores": {
+            "4.1": 6,
+            "4.2": 6,
+            "4.6": 5
+          }
+        }
+      }
+    },
+    "wireframe": {
+      "id": "wireframe",
+      "title": "Infographic Wireframe",
+      "deadline": "30/11",
+      "weight": 3,
+      "criteriaWeights": {
+        "CRS01": 1,
+        "CRS03": 1,
+        "CRS21": 1,
+        "CRS24": 1,
+        "CRS04": 1,
+        "GEC01": 1
+      },
+      "clusters": [
+        {
+          "id": "4.1",
+          "naam": "Analyse & workflow",
+          "criteria": [
+            {
+              "code": "CRS01",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS03",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.2",
+          "naam": "Design & lay-out",
+          "criteria": [
+            {
+              "code": "CRS21",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS24",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.6",
+          "naam": "Professionele competenties",
+          "criteria": [
+            {
+              "code": "CRS04",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC01",
+              "gewicht": 1
+            }
+          ]
+        }
+      ],
+      "evaluations": {
+        "0b2d4d6f3a": {
+          "criteriaLevels": {
+            "CRS01": 3,
+            "CRS03": 3,
+            "CRS04": 2,
+            "CRS21": 2,
+            "CRS24": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je maakte een volledig en klikbaar wireframe met een duidelijke tweekolomsindeling in de pop-up. De sloganzone linksonder staat wat los van de titel en het kruisje bij de sluitknop zweeft net buiten het knopvak. Kijk ook de typfout in de bestandsnaam na. Verder een degelijke uitwerking.",
+          "scores": {
+            "4.1": 3,
+            "4.2": 2,
+            "4.6": 2.5
+          }
+        },
+        "539ecc3e56": {
+          "criteriaLevels": {
+            "CRS01": 3,
+            "CRS03": 3,
+            "CRS04": 2,
+            "CRS21": 3,
+            "CRS24": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je werkte een verzorgd en volledig klikbaar wireframe uit met twee heldere schermen. Groepeer elk icoonblok voor je de prototype-link legt zodat het hele vlak klikbaar is. Bij de titel zit een lichte overlap met de sloganlijn en in de bestandsnaam staat een kleine typfout. Verder sterk gewerkt.",
+          "scores": {
+            "4.1": 3,
+            "4.2": 3,
+            "4.6": 2.5
+          }
+        },
+        "60c8618064": {
+          "criteriaLevels": {
+            "CRS01": 3,
+            "CRS03": 3,
+            "CRS04": 3,
+            "CRS21": 3,
+            "CRS24": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je leverde een overzichtelijk en klikbaar wireframe met twee duidelijke schermen. De terugkeer naar het beginscherm werkt nu via een klik op het volledige scherm in plaats van rechtstreeks op de sluitknop, en het label voor de mascotte staat in de linkerbovenhoek in plaats van bij de centrale cirkel. Verder een prima basis voor de uitwerking.",
+          "scores": {
+            "4.1": 3,
+            "4.2": 2.5,
+            "4.6": 3
+          }
+        },
+        "7b34d9351e": {
+          "criteriaLevels": {
+            "CRS01": 3,
+            "CRS03": 3,
+            "CRS04": 3,
+            "CRS21": 3,
+            "CRS24": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je leverde een proper en volledig klikbaar wireframe met duidelijk benoemde schermen. Op het beginscherm staan wel zeven icoonknoppen in plaats van zes, en de tekst in het titel- en mascottevak mag nog netjes gecentreerd worden. Verder een sterke en goed bruikbare uitwerking.",
+          "scores": {
+            "4.1": 3,
+            "4.2": 2.5,
+            "4.6": 3
+          }
+        },
+        "8ab009875a": {
+          "criteriaLevels": {
+            "CRS01": 1,
+            "CRS03": 1,
+            "CRS04": 2,
+            "CRS21": 1,
+            "CRS24": 1,
+            "GEC01": 3
+          },
+          "feedback": "In Figma koppelde je de vier knoppen op het beginscherm door naar het tweede scherm, maar een sluitknop met teruglink ontbreekt nog. Werk het wireframe ook uit op 1440 px breed in grijstinten zonder kleur, voorzie zes icoonknoppen rond de mascotte, bouw scherm 2 op als echte pop-up met verduisterde achtergrond, titel, tekstblok en mediakader, en geef je bestand een herkenbare naam. Op structuur en afwerking valt dus nog bij te sturen.",
+          "scores": {
+            "4.1": 1,
+            "4.2": 1,
+            "4.6": 2.5
+          }
+        },
+        "8ec556f315": {
+          "criteriaLevels": {
+            "CRS01": 2,
+            "CRS03": 1,
+            "CRS04": 1,
+            "CRS21": 2,
+            "CRS24": 2,
+            "GEC01": 2
+          },
+          "feedback": "Je zette in Figma een overzichtelijk beginscherm en een pop-up op verduisterde achtergrond op. In het prototype werken echter enkel icoon 1 en het kruisje; koppel ook de overige vijf knoppen. Voorzie nog een sloganzone en een apart kader voor beeld of video in de pop-up, verwijder het dubbele lege tussenframe en geef het bestand een herkenbare naam. Een degelijke aanzet om verder af te werken.",
+          "scores": {
+            "4.1": 1.5,
+            "4.2": 2,
+            "4.6": 1.5
+          }
+        },
+        "9a8226cc52": {
+          "criteriaLevels": {
+            "CRS01": 2,
+            "CRS03": 3,
+            "CRS04": 2,
+            "CRS21": 3,
+            "CRS24": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je bouwde een strak en volledig klikbaar wireframe. Op het beginscherm ontbreekt nog een aparte sloganzone, en de titel in de pop-up staat wat dicht op de tekstbalken. Technisch staat het artboard op 1920 × 1080 px in plaats van 1440 px breed en wijkt de bestandsnaam af van de conventie. Verder sterk gewerkt.",
+          "scores": {
+            "4.1": 2.5,
+            "4.2": 2.5,
+            "4.6": 2.5
+          }
+        },
+        "bcfe83d392": {
+          "criteriaLevels": {
+            "CRS01": 3,
+            "CRS03": 3,
+            "CRS04": 2,
+            "CRS21": 2,
+            "CRS24": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je leverde een strak, evenwichtig en volledig klikbaar wireframe. Voorzie in het pop-upvenster naast de titel en het mediakader ook nog een duidelijk tekstblok voor de uitleg, en ruim de dubbele tekstlagen en de losse 2 in de bestandsnaam op. Verder een sterk wireframe.",
+          "scores": {
+            "4.1": 3,
+            "4.2": 2.5,
+            "4.6": 2.5
+          }
+        },
+        "c8424a486b": {
+          "criteriaLevels": {
+            "CRS01": 3,
+            "CRS03": 3,
+            "CRS04": 2,
+            "CRS21": 3,
+            "CRS24": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je werkte in Figma een overzichtelijk en volledig klikbaar wireframe uit met een sterke pop-upindeling. Houd een wireframe volledig in grijstinten zonder lichtblauwe achtergrondtint, en let op de kleine verschuiving van de knoppen tussen beide schermen. De PDF werd ook dubbel geüpload. Verder sterk gewerkt.",
+          "scores": {
+            "4.1": 3,
+            "4.2": 3,
+            "4.6": 2.5
+          }
+        },
+        "d61daca6ab": {
+          "criteriaLevels": {
+            "CRS01": 3,
+            "CRS03": 2,
+            "CRS04": 3,
+            "CRS21": 2,
+            "CRS24": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je werkte in Figma een strak en overzichtelijk low-fidelity wireframe uit waarin alle zes de knoppen het pop-upscherm openen en je via een klik terugkeert. Een zichtbare sluitknop (×) in de pop-up ontbreekt nog. Verder technisch en vormelijk sterk uitgewerkt.",
+          "scores": {
+            "4.1": 2.5,
+            "4.2": 2.5,
+            "4.6": 3
+          }
+        },
+        "dc2916b34a": {
+          "criteriaLevels": {
+            "CRS01": 2,
+            "CRS03": 3,
+            "CRS04": 0,
+            "CRS21": 3,
+            "CRS24": 2,
+            "GEC01": 0
+          },
+          "feedback": "Je maakte in Figma twee heldere schermen met een volledig werkend prototype voor de knoppen en de sluitknop. Op het beginscherm ontbreekt nog een sloganzone, en de labels van icoon 3 en 6 staan buiten Frame 1 waardoor ze bij export wegvielen. Werk ook de bestandsnaam af; de indiening was te laat. Vormelijk wel een goede basis.",
+          "scores": {
+            "4.1": 2.5,
+            "4.2": 2.5,
+            "4.6": 0
+          }
+        }
+      }
+    },
+    "oplevering": {
+      "id": "oplevering",
+      "title": "Infographic Oplevering",
+      "deadline": "26/02",
+      "weight": 12,
+      "criteriaWeights": {
+        "CRS26": 2,
+        "CRS29": 1,
+        "CRS06": 1,
+        "CRS20": 1,
+        "CRS27": 1,
+        "CRS23": 1,
+        "GEC02": 1,
+        "CRS04": 1,
+        "GEC01": 1
+      },
+      "clusters": [
+        {
+          "id": "4.2",
+          "naam": "Design & lay-out",
+          "criteria": [
+            {
+              "code": "CRS26",
+              "gewicht": 2
+            },
+            {
+              "code": "CRS29",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.3",
+          "naam": "Multimediaproductie",
+          "criteria": [
+            {
+              "code": "CRS06",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.4",
+          "naam": "Release & presentatie",
+          "criteria": [
+            {
+              "code": "CRS20",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS27",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.5",
+          "naam": "Kwaliteit & context",
+          "criteria": [
+            {
+              "code": "CRS23",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC02",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.6",
+          "naam": "Professionele competenties",
+          "criteria": [
+            {
+              "code": "CRS04",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC01",
+              "gewicht": 1
+            }
+          ]
+        }
+      ],
+      "evaluations": {}
+    }
+  }
+}

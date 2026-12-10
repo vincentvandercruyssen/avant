@@ -1,0 +1,604 @@
+{
+  "source": "Avant Local Grading System",
+  "version": "2.2.0",
+  "assignmentId": "5crm-loops",
+  "classGroup": "5CRM",
+  "lastUpdated": "2026-12-10T17:43:51.993+01:00",
+  "submissions": {
+    "onderzoek": {
+      "id": "onderzoek",
+      "title": "Loops Onderzoek",
+      "deadline": "26/11",
+      "weight": 6,
+      "criteriaWeights": {
+        "13.01": 2,
+        "CRS01": 1,
+        "CRS02": 1,
+        "CRS24": 1,
+        "CRS25": 1,
+        "CRS04": 1,
+        "GEC01": 1
+      },
+      "clusters": [
+        {
+          "id": "4.1",
+          "naam": "Analyse & workflow",
+          "criteria": [
+            {
+              "code": "13.01",
+              "gewicht": 2
+            },
+            {
+              "code": "CRS01",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS02",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.2",
+          "naam": "Design & lay-out",
+          "criteria": [
+            {
+              "code": "CRS24",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS25",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.6",
+          "naam": "Professionele competenties",
+          "criteria": [
+            {
+              "code": "CRS04",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC01",
+              "gewicht": 1
+            }
+          ]
+        }
+      ],
+      "evaluations": {
+        "0b2d4d6f3a": {
+          "criteriaLevels": {
+            "13.01": 2,
+            "CRS01": 2,
+            "CRS02": 0,
+            "CRS04": 2,
+            "CRS24": 2,
+            "CRS25": 1,
+            "GEC01": 3
+          },
+          "feedback": "Je verzamelde vijf leuke voorbeelden die duidelijk binnen één samenhangende stijlrichting passen. Het tweede deel van de opdracht ontbreekt echter nog: je paste onder andere de keuzevragen toe op de voorbeelden zelf in plaats van een eigen plan op te stellen voor je mascotte, deeltjes en iconen, inclusief concrete animatietechnieken en doelgroep. Een titel en je naam ontbreken ook in het document. Qua richting zit je goed, maar je eigen animatieplan is niet beschreven.",
+          "scores": {
+            "4.1": 3,
+            "4.2": 3,
+            "4.6": 5
+          }
+        },
+        "539ecc3e56": {
+          "criteriaLevels": {
+            "13.01": 3,
+            "CRS01": 2,
+            "CRS02": 3,
+            "CRS04": 2,
+            "CRS24": 2,
+            "CRS25": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je bundelde sterke voorbeelden met heldere observaties over tempo en bewegingsstijl. Alle vier de keuzes voor je eigen animatie zijn doordacht uitgewerkt voor je doelgroep, inclusief een concrete techniekkeuze voor mascotte en iconen, enkel de aanpak voor de deeltjesloops mag nog iets concreter. Je eigen naam ontbreekt in het document, en beelden bij de links maken het document duidelijker. Verder een sterk vertrekpunt.",
+          "scores": {
+            "4.1": 5.5,
+            "4.2": 5,
+            "4.6": 5
+          }
+        },
+        "60c8618064": {
+          "criteriaLevels": {
+            "13.01": 3,
+            "CRS01": 2,
+            "CRS02": 2,
+            "CRS04": 2,
+            "CRS24": 2,
+            "CRS25": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je zocht duidelijk naar een eigen, speelse stijl met organische vormen en werkte alle vijf de voorbeelden consequent en uitgebreid uit in eigen woorden. Ook je eigen keuzes zijn ingevuld, al mag je nog concretere animatietechnieken benoemen. Je naam ontbreekt op het document en het bestand is als Word (.pdf.docx) in plaats van PDF ingediend. Verder een sterk vertrekpunt.",
+          "scores": {
+            "4.1": 5,
+            "4.2": 5,
+            "4.6": 5
+          }
+        },
+        "7b34d9351e": {
+          "criteriaLevels": {
+            "13.01": 2,
+            "CRS01": 1,
+            "CRS02": 0,
+            "CRS04": 2,
+            "CRS24": 1,
+            "CRS25": 0,
+            "GEC01": 3
+          },
+          "feedback": "Je analyseerde vier voorbeelden overzichtelijk aan de hand van de richtvragen. Een vijfde voorbeeld ontbreekt nog, en de ingevoegde video oogt in de PDF als een los bestandicoon (een beeld met link werkt daar netter). Het volledige tweede deel waarin je uitlegt hoe je deze inspiratie zelf gaat inzetten ontbreekt nog. Alsook een titel en je naam. Er is nog ruimte om dit plan verder af te werken.",
+          "scores": {
+            "4.1": 2.5,
+            "4.2": 1,
+            "4.6": 5
+          }
+        },
+        "8ab009875a": {
+          "criteriaLevels": {
+            "13.01": 2,
+            "CRS01": 1,
+            "CRS02": 0,
+            "CRS04": 1,
+            "CRS24": 1,
+            "CRS25": 0,
+            "GEC01": 2
+          },
+          "feedback": "Je verzamelde vijf inspirerende voorbeelden met telkens een korte notitie over beweging, basisproperties en tempo. Hoe dit aansluit bij jouw doelgroep wordt in woorden nog niet duidelijk. Je tweede upload is identiek aan je eerste versie, een uitleg over de naadloze loop en het volledige tweede deel met eigen keuzes nog ontbreken. Ook ontbreekt je naam in het document. Een eerste aanzet om nog verder aan te vullen.",
+          "scores": {
+            "4.1": 2.5,
+            "4.2": 1,
+            "4.6": 3
+          }
+        },
+        "8ec556f315": {
+          "criteriaLevels": {
+            "13.01": 3,
+            "CRS01": 2,
+            "CRS02": 2,
+            "CRS04": 2,
+            "CRS24": 2,
+            "CRS25": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je zocht gericht naar vijf voorbeelden binnen één samenhangende stijl, met uitgebreide besprekingen en eigen bevindingen per voorbeeld. Het tweede onderdeel over jouw eigen animaties ontbreekt nog, waardoor het waarom achter je keuzes richting je eigen doelgroep niet duidelijk wordt. De rode markeringen zijn geen toevoeging, er is nog een lege laatste pagina aanwezig. Verder een goed vertrekpunt.",
+          "scores": {
+            "4.1": 5,
+            "4.2": 4,
+            "4.6": 5
+          }
+        },
+        "9a8226cc52": {
+          "criteriaLevels": {
+            "13.01": 1,
+            "CRS01": 1,
+            "CRS02": 0,
+            "CRS04": 2,
+            "CRS24": 1,
+            "CRS25": 0,
+            "GEC01": 2
+          },
+          "feedback": "Je verzamelde leuke voorbeelden die binnen één duidelijke richting passen en je gebruikt al juiste termen zoals frame-by-frame en squash en stretch. De tekst blijft echter veel te beperkt: per voorbeeld staan er slechts enkele losse zinnetjes zonder echte analyse van beweging, timing of loopwerking. Het tweede deel met keuzes voor je eigen animatie ontbreekt volledig. Alsook je naam, een titel en PDF-export. Dit vraagt nog een grondigere uitwerking.",
+          "scores": {
+            "4.1": 1.5,
+            "4.2": 1,
+            "4.6": 4
+          }
+        },
+        "bcfe83d392": {
+          "criteriaLevels": {
+            "13.01": 0,
+            "CRS01": 0,
+            "CRS02": 0,
+            "CRS04": 0,
+            "CRS24": 0,
+            "CRS25": 0,
+            "GEC01": 0
+          },
+          "feedback": "Je hebt geen onderzoeksdocument ingediend voor deze deadline. Werk dit alsnog af en dien in via de map Te laat.",
+          "scores": {
+            "4.1": 0,
+            "4.2": 0,
+            "4.6": 0
+          }
+        },
+        "c8424a486b": {
+          "criteriaLevels": {
+            "13.01": 2,
+            "CRS01": 1,
+            "CRS02": 1,
+            "CRS04": 2,
+            "CRS24": 0,
+            "CRS25": 2,
+            "GEC01": 2
+          },
+          "feedback": "In je vijf voorbeelden zocht je duidelijk gericht naar één stijl rond texturen, organische vormen en subtiele beweging. Jammer dat die richting nog weinig verwoord wordt: zowel je observaties als je eigen keuzes blijven te kort en algemeen, zonder concrete animatietechnieken of doelgroep. Het document mist ook een duidelijke opmaak, een titel en je naam, en de vijfde link bevat bovendien een spatie. Qua smaak zit je goed, maar de uitwerking kan sterker.",
+          "scores": {
+            "4.1": 3,
+            "4.2": 2,
+            "4.6": 4
+          }
+        },
+        "d61daca6ab": {
+          "criteriaLevels": {
+            "13.01": 0,
+            "CRS01": 0,
+            "CRS02": 0,
+            "CRS04": 0,
+            "CRS24": 0,
+            "CRS25": 0,
+            "GEC01": 0
+          },
+          "feedback": "Je hebt geen onderzoeksdocument ingediend voor deze deadline. Werk dit alsnog af en dien in via de map Te laat.",
+          "scores": {
+            "4.1": 0,
+            "4.2": 0,
+            "4.6": 0
+          }
+        },
+        "dc2916b34a": {
+          "criteriaLevels": {
+            "13.01": 3,
+            "CRS01": 3,
+            "CRS02": 3,
+            "CRS04": 3,
+            "CRS24": 3,
+            "CRS25": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je leverde een duidelijk en knap opgemaakt onderzoek af waarin je eerst helder de context schetst en gericht binnen één stijlrichting zocht, met een kritische analyse per loop. Ook je eigen keuzes zijn concreet onderbouwd met passende After Effects-technieken per onderdeel, realistische timing en samenhang op maat van je doelgroep. Een sterk en verzorgd vertrekpunt.",
+          "scores": {
+            "4.1": 6,
+            "4.2": 6,
+            "4.6": 6
+          }
+        }
+      }
+    },
+    "storyboards": {
+      "id": "storyboards",
+      "title": "Loops Storyboard mascotte",
+      "deadline": "06/12",
+      "weight": 3,
+      "criteriaWeights": {
+        "CRS01": 1,
+        "CRS02": 1,
+        "CRS03": 2,
+        "15.02": 1,
+        "CRS24": 1,
+        "CRS04": 1,
+        "GEC01": 1
+      },
+      "clusters": [
+        {
+          "id": "4.1",
+          "naam": "Analyse & workflow",
+          "criteria": [
+            {
+              "code": "CRS01",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS02",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS03",
+              "gewicht": 2
+            }
+          ]
+        },
+        {
+          "id": "4.2",
+          "naam": "Design & lay-out",
+          "criteria": [
+            {
+              "code": "15.02",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS24",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.6",
+          "naam": "Professionele competenties",
+          "criteria": [
+            {
+              "code": "CRS04",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC01",
+              "gewicht": 1
+            }
+          ]
+        }
+      ],
+      "evaluations": {
+        "0b2d4d6f3a": {
+          "criteriaLevels": {
+            "15.02": 3,
+            "CRS01": 1,
+            "CRS02": 3,
+            "CRS03": 3,
+            "CRS04": 2,
+            "CRS24": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je hebt het storyboard mooi en nauwkeurig getekend over twee pagina's, met duidelijke bewegingspijlen, aparte lagen en heldere notities. Draai de foto voor het indienen wel rechtop en gebruik de gevraagde bestandsnaam in plaats van een Snapchat-naam. Zorg bij het animeren dat het eindbeeld naadloos aansluit op het begin. Verder sterk gewerkt.",
+          "scores": {
+            "4.1": 2.5,
+            "4.2": 3,
+            "4.6": 2.5
+          }
+        },
+        "539ecc3e56": {
+          "criteriaLevels": {
+            "15.02": 3,
+            "CRS01": 3,
+            "CRS02": 3,
+            "CRS03": 3,
+            "CRS04": 3,
+            "CRS24": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je hebt het storyboard voor de mascotte leuk geschetst en verzorgd uitgewerkt met duidelijke kaders, pijlen en een concrete techniekkeuze. Bovenop de mascotte schetste je ook al een volledige brainstorm voor de zes info-icoontjes. Zorg bij het animeren dat het laatste kader terugkeert naar de startpositie voor een naadloze lus. Een sterke en volledige voorbereiding.",
+          "scores": {
+            "4.1": 3,
+            "4.2": 3,
+            "4.6": 3
+          }
+        },
+        "60c8618064": {
+          "criteriaLevels": {
+            "15.02": 3,
+            "CRS01": 3,
+            "CRS02": 0,
+            "CRS03": 2,
+            "CRS04": 3,
+            "CRS24": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je tekende een verzorgd en speels storyboard in zeven kaders met duidelijke pijlen en een handige legende van bewegingssymbolen. Voor een naadloze rustloop is het wel belangrijk dat de laatste stap terugkeert naar de begintoestand, en de gekozen animatietechniek ontbreekt nog. Verder een heldere en creatieve voorbereiding.",
+          "scores": {
+            "4.1": 1.8,
+            "4.2": 3,
+            "4.6": 3
+          }
+        },
+        "7b34d9351e": {
+          "criteriaLevels": {
+            "15.02": 3,
+            "CRS01": 2,
+            "CRS02": 3,
+            "CRS03": 3,
+            "CRS04": 2,
+            "CRS24": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je tekende een helder en verzorgd storyboard met duidelijke bewegingspijlen, aparte lagen en een expliciete terugkeer naar het beginbeeld voor een naadloze loop. Het bestand werd zonder extensie (.jpg) en met een typfout in de naam ingediend. Waarom wachtte je met uploaden terwijl er tijdens de laatste les voldoende tijd was? Inhoudelijk en vormelijk een sterke basis.",
+          "scores": {
+            "4.1": 2.8,
+            "4.2": 3,
+            "4.6": 2.5
+          }
+        },
+        "8ab009875a": {
+          "criteriaLevels": {
+            "15.02": 3,
+            "CRS01": 2,
+            "CRS02": 0,
+            "CRS03": 2,
+            "CRS04": 1,
+            "CRS24": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je hebt het storyboard leuk geschetst in zes kaders met duidelijke bewegingspijlen. Noteer bovenaan de specificaties zoals meermaals besproken in de les en maak onder je kaders plaats voor tekst zoals bewegingen en animatietechniek. Omdat kader 6 inzoomt op het bordje sluit het einde niet naadloos aan op het begin. Hernoem een JPG niet gewoon naar PDF, want dat werkt niet. Verder een verzorgde basis.",
+          "scores": {
+            "4.1": 1.5,
+            "4.2": 2.5,
+            "4.6": 2
+          }
+        },
+        "8ec556f315": {
+          "criteriaLevels": {
+            "15.02": 3,
+            "CRS01": 2,
+            "CRS02": 0,
+            "CRS03": 2,
+            "CRS04": 1,
+            "CRS24": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je hebt vier herkenbare kaders leuk geschetst met fijne bewegingsideeën voor de mascotte, het boek en de sterretjes. Noteer bovenaan de specificaties zoals meermaals besproken in de les, maak onder elk kadertje plaats voor tekst (nu staat alles onderaan en viel rechts een stuk weg op de foto) en toon hoe het einde terugkeert naar het beginframe. Je uploadde ook tweemaal hetzelfde beeld, eenmaal zonder extensie en eenmaal met foutieve naam. Een fijne aanzet om technisch aan te vullen.",
+          "scores": {
+            "4.1": 1.5,
+            "4.2": 2.5,
+            "4.6": 2
+          }
+        },
+        "9a8226cc52": {
+          "criteriaLevels": {
+            "15.02": 3,
+            "CRS01": 3,
+            "CRS02": 2,
+            "CRS03": 3,
+            "CRS04": 3,
+            "CRS24": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je bent goed ingegaan op de terugkoppeling om het storyboard duidelijk te maken, met rode bewegingspijlen, heldere bijschriften en een terugkeer naar de startpositie. Gebruik een lat voor je kaders en let op de juiste beeldverhouding. Verder sterk gewerkt.",
+          "scores": {
+            "4.1": 2.8,
+            "4.2": 2.5,
+            "4.6": 3
+          }
+        },
+        "bcfe83d392": {
+          "criteriaLevels": {
+            "15.02": 0,
+            "CRS01": 0,
+            "CRS02": 0,
+            "CRS03": 0,
+            "CRS04": 0,
+            "CRS24": 0,
+            "GEC01": 0
+          },
+          "feedback": "Je hebt geen storyboard ingediend voor deze deadline. Werk dit alsnog af en dien in via de map Te laat.",
+          "scores": {
+            "4.1": 0,
+            "4.2": 0,
+            "4.6": 0
+          }
+        },
+        "c8424a486b": {
+          "criteriaLevels": {
+            "15.02": 3,
+            "CRS01": 1,
+            "CRS02": 0,
+            "CRS03": 3,
+            "CRS04": 1,
+            "CRS24": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je leverde naast het storyboard voor de mascotte ook al een volledige schets voor de zes info-icoontjes in. Bij de mascotte is de terugkeer duidelijk, al staan knipperen en bewegende boeken in twee losse kolommen. Noteer bovenaan de specificaties zoals besproken in de les, zet je bewegingen en tekst onder de kaders, bewaar een gelijke beeldverhouding per kader en gebruik herkenbare bestandsnamen in plaats van camerabestanden. Verder een goede basis.",
+          "scores": {
+            "4.1": 1.8,
+            "4.2": 2.5,
+            "4.6": 2
+          }
+        },
+        "d61daca6ab": {
+          "criteriaLevels": {
+            "15.02": 3,
+            "CRS01": 2,
+            "CRS02": 0,
+            "CRS03": 3,
+            "CRS04": 3,
+            "CRS24": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je hebt een leuk geschetst, proper ingescand en doordacht storyboard over drie pagina's gemaakt, met heldere bewegingspijlen, herhalingen en aandacht voor anticipatie. Noteer bovenaan het blad wel nog de specificaties zoals meermaals besproken in de les, en let op de kleine typfout in de bestandsnaam. Verder een sterk uitgewerkt storyboard.",
+          "scores": {
+            "4.1": 2,
+            "4.2": 3,
+            "4.6": 3
+          }
+        },
+        "dc2916b34a": {
+          "criteriaLevels": {
+            "15.02": 2,
+            "CRS01": 0,
+            "CRS02": 0,
+            "CRS03": 2,
+            "CRS04": 1,
+            "CRS24": 0,
+            "GEC01": 2
+          },
+          "feedback": "Je bedacht een origineel en onverwacht loopidee waarin de mascotte in en uit beeld zwemt. Noteer bovenaan nog de specificaties, timing en gekozen animatietechniek zoals meermaals besproken in de les. Je schets en tekst ogen nu slordig en onduidelijk, en een derde van de foto wordt ingenomen door je laptop. Werk netter (bijvoorbeeld met een lat), fotografeer je blad recht van bovenaf en geef het bestand een herkenbare naam.",
+          "scores": {
+            "4.1": 1,
+            "4.2": 1,
+            "4.6": 1.5
+          }
+        }
+      }
+    },
+    "oplevering": {
+      "id": "oplevering",
+      "title": "Loops Oplevering",
+      "deadline": "19/02",
+      "weight": 12,
+      "criteriaWeights": {
+        "CRS22": 1,
+        "CRS29": 1,
+        "CRS06": 1,
+        "CRS16": 2,
+        "CRS20": 1,
+        "CRS27": 1,
+        "CRS23": 1,
+        "GEC02": 1,
+        "CRS04": 1,
+        "GEC01": 1
+      },
+      "clusters": [
+        {
+          "id": "4.2",
+          "naam": "Design & lay-out",
+          "criteria": [
+            {
+              "code": "CRS22",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS29",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.3",
+          "naam": "Multimediaproductie",
+          "criteria": [
+            {
+              "code": "CRS06",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS16",
+              "gewicht": 2
+            }
+          ]
+        },
+        {
+          "id": "4.4",
+          "naam": "Release & presentatie",
+          "criteria": [
+            {
+              "code": "CRS20",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS27",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.5",
+          "naam": "Kwaliteit & context",
+          "criteria": [
+            {
+              "code": "CRS23",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC02",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.6",
+          "naam": "Professionele competenties",
+          "criteria": [
+            {
+              "code": "CRS04",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC01",
+              "gewicht": 1
+            }
+          ]
+        }
+      ],
+      "evaluations": {}
+    }
+  }
+}

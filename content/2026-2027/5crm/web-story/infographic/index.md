@@ -6,40 +6,69 @@ klas: "5CRM"
 vak: "web-story"
 auteurs:
   - "Vincent Vander Cruyssen"
-periode: "Januari - Februari"
+periode: "November - Februari"
 thema: "Water"
 software:
+  - "Adobe XD"
   - "Visual Studio Code"
   - "HTML5"
   - "CSS3"
 indieningen:
-  - id: "voorbereiding-wireframe"
-    titel: "Infographic 1.1 Inhoud en wireframe"
-    deadline: 2027-01-29
-    lesuren: 2
-    gewicht: 4
+  - id: "voorbereiding"
+    titel: "Infographic Voorbereiding"
+    deadline: 2026-11-30
+    lesuren: 4
+    gewicht: 6
     leerplandoelen:
       - code: "13.01"
-        gewicht: 1
-        criterium: "Betrouwbare bronnen en feiten over het gekozen waterprobleem doelgericht opzoeken en selecteren."
+        gewicht: 2
+        criterium: "Betrouwbare bronnen, inspiratiecampagnes en feiten over het gekozen waterprobleem doelgericht opzoeken, selecteren en vermelden."
       - code: "CRS01"
         gewicht: 1
-        criterium: "Productievereisten en bestandsnaamgeving toepassen voor het voorbereidingsdocument (VoornaamA_Infographic-Voorbereiding.pdf)."
+        criterium: "Productievereisten (zes kernpunten, videobron en bronvermelding) en bestandsnaamgeving toepassen in VoornaamA_Infographic-Voorbereiding.pdf."
+      - code: "CRS02"
+        gewicht: 1
+        criterium: "Een concreet waterprobleem, passende sensibiliseringsinvalshoek en kindvriendelijke videobron doelgericht selecteren."
       - code: "CRS25"
         gewicht: 1
-        criterium: "De verzamelde inhoud en oplossingen helder en doelgroepgericht formuleren voor kinderen/jongeren."
-      - code: "CRS24"
+        criterium: "De verzamelde inhoud, slogan en oplossingen helder, beknopt en doelgroepgericht formuleren voor de gekozen leeftijdsgroep."
+      - code: "CRS21"
         gewicht: 1
-        criterium: "Een overzichtelijk UI/UX-wireframe uittekenen met de centrale mascotte, interactieve knoppen en pop-up lay-out."
+        criterium: "Het voorbereidingsdocument overzichtelijk en verzorgd opmaken met duidelijke structuur en leesbare tekst."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Inhoudsdocument, schetsen en bronvermelding ordelijk en tijdig bijhouden op de OneDrive-vakmap."
+        criterium: "Het voorbereidingsdocument en bronvermelding ordelijk en tijdig beheren volgens de bestandsafspraken."
       - code: "GEC01"
         gewicht: 1
-        criterium: "De tussentijdse deadline en inleverafspraken voor inhoud en wireframe stipt naleven."
+        criterium: "De tussentijdse deadline en inleverafspraken voor de voorbereiding stipt naleven."
+
+  - id: "wireframe"
+    titel: "Infographic Wireframe"
+    deadline: 2026-11-30
+    lesuren: 3
+    gewicht: 3
+    leerplandoelen:
+      - code: "CRS01"
+        gewicht: 1
+        criterium: "De productievereisten (desktop-artboard 1440 px breed, grijstinten zonder finale content, twee schermen, Adobe XD- of Figma-bestand en naamgeving VoornaamA_Infographic-Wireframe) toepassen."
+      - code: "CRS03"
+        gewicht: 1
+        criterium: "De interactieve klikflow tussen de icoonknoppen op het beginscherm, het pop-upvenster en de sluitknop logisch uitwerken in Prototype."
+      - code: "CRS24"
+        gewicht: 1
+        criterium: "Een overzichtelijk beginscherm uittekenen met titel- en sloganzone, centraal mascottekader en zes evenwichtig geplaatste icoonknoppen."
+      - code: "CRS21"
+        gewicht: 1
+        criterium: "Het pop-upscherm helder en consistent structureren met verduisterde achtergrond, titelzone, sluitknop, tekstblok en media-placeholder."
+      - code: "CRS04"
+        gewicht: 1
+        criterium: "Het wireframe (Adobe XD of Figma) ordelijk en tijdig beheren en aanleveren volgens de bestandsafspraken."
+      - code: "GEC01"
+        gewicht: 1
+        criterium: "De tussentijdse deadline en inleverafspraken voor het wireframe stipt naleven."
 
   - id: "oplevering"
-    titel: "Infographic 2.1 Interactieve webpagina"
+    titel: "Infographic Oplevering"
     deadline: 2027-02-26
     lesuren: 6
     gewicht: 12

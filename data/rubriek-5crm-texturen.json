@@ -1,0 +1,391 @@
+{
+  "source": "Avant Local Grading System",
+  "version": "2.2.0",
+  "assignmentId": "5crm-texturen",
+  "classGroup": "5CRM",
+  "lastUpdated": "2026-12-10T14:22:00.000+01:00",
+  "submissions": {
+    "oplevering": {
+      "id": "oplevering",
+      "title": "Texturen Oplevering",
+      "deadline": "03/12",
+      "weight": 12,
+      "criteriaWeights": {
+        "CRS01": 1,
+        "CRS02": 1,
+        "CRS06": 1,
+        "CRS07": 1,
+        "CRS10": 1,
+        "CRS11": 1,
+        "CRS20": 1,
+        "CRS27": 1,
+        "CRS08": 1,
+        "CRS23": 2,
+        "GEC02": 1,
+        "CRS04": 1,
+        "GEC01": 1
+      },
+      "clusters": [
+        {
+          "id": "4.1",
+          "naam": "Analyse & workflow",
+          "criteria": [
+            {
+              "code": "CRS01",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS02",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.3",
+          "naam": "Multimediaproductie",
+          "criteria": [
+            {
+              "code": "CRS06",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS07",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS10",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS11",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.4",
+          "naam": "Release & presentatie",
+          "criteria": [
+            {
+              "code": "CRS20",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS27",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.5",
+          "naam": "Kwaliteit & context",
+          "criteria": [
+            {
+              "code": "CRS08",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS23",
+              "gewicht": 2
+            },
+            {
+              "code": "GEC02",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.6",
+          "naam": "Professionele competenties",
+          "criteria": [
+            {
+              "code": "CRS04",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC01",
+              "gewicht": 1
+            }
+          ]
+        }
+      ],
+      "evaluations": {
+        "0b2d4d6f3a": {
+          "criteriaLevels": {
+            "CRS01": 1,
+            "CRS02": 2,
+            "CRS04": 3,
+            "CRS06": 1,
+            "CRS07": 1,
+            "CRS08": 1,
+            "CRS10": 1,
+            "CRS11": 1,
+            "CRS20": 3,
+            "CRS23": 0,
+            "CRS27": 2,
+            "GEC01": 3,
+            "GEC02": 1
+          },
+          "feedback": "Je maakte een ruime reeks testopnames, maar bij de vijf finale beelden liep de export mis: je leverde onverwerkte DNG-bestanden (met dubbel puntje in de naam) in plaats van geëxporteerde JPEG's op 300 dpi. Ook fotografisch zijn enkel het blad en het glanzend plastic echt beeldvullende texturen; bij de overige drie foto's staan storende randen, een raamklink of onscherpe achtergrond in beeld. Focus sterker op beeldvullende kadrering en de juiste JPEG-export.",
+          "scores": {
+            "4.1": 6,
+            "4.3": 4,
+            "4.4": 10,
+            "4.5": 2,
+            "4.6": 12
+          }
+        },
+        "539ecc3e56": {
+          "criteriaLevels": {
+            "CRS01": 3,
+            "CRS02": 3,
+            "CRS04": 3,
+            "CRS06": 3,
+            "CRS07": 3,
+            "CRS08": 3,
+            "CRS10": 3,
+            "CRS11": 3,
+            "CRS20": 3,
+            "CRS23": 3,
+            "CRS27": 2,
+            "GEC01": 3,
+            "GEC02": 3
+          },
+          "feedback": "Je leverde een knappe, consistente reeks van vijf beeldvullende texturen af die stuk voor stuk direct bruikbaar zijn voor drukwerk en web. Scherpte, contrast en microcontrast zitten overal sterk, aangevuld met een rijke selectie testopnames. Enkel het contactblad staat staand in plaats van liggend, en de bestandsnamen wijken minimaal af van de gevraagde notatie (contactbladnaam en voorloopnul). Verder technisch en fotografisch sterk gewerkt.",
+          "scores": {
+            "4.1": 12,
+            "4.3": 12,
+            "4.4": 10,
+            "4.5": 12,
+            "4.6": 12
+          }
+        },
+        "60c8618064": {
+          "criteriaLevels": {
+            "CRS01": 2,
+            "CRS02": 2,
+            "CRS04": 3,
+            "CRS06": 2,
+            "CRS07": 1,
+            "CRS08": 1,
+            "CRS10": 2,
+            "CRS11": 1,
+            "CRS20": 3,
+            "CRS23": 2,
+            "CRS27": 3,
+            "GEC01": 3,
+            "GEC02": 2
+          },
+          "feedback": "Je pakket is netjes geordend, maar inhoudelijk en qua kadrering passen niet alle beelden als bruikbare textuur: de doornentak en het glitterbeertje zijn foto's van voorwerpen met achtergrond, en bij het leer en de trui zitten onscherpe zones of randen. Het schuimbeeld is wel een fijne textuur, maar blijft met 1530 × 2040 pixels onder de gevraagde 3000 pixels. Let bij een volgende reeks sterker op beeldvullende vlakken.",
+          "scores": {
+            "4.1": 8,
+            "4.3": 6,
+            "4.4": 12,
+            "4.5": 7,
+            "4.6": 12
+          }
+        },
+        "7b34d9351e": {
+          "criteriaLevels": {
+            "CRS01": 1,
+            "CRS02": 3,
+            "CRS04": 3,
+            "CRS06": 2,
+            "CRS07": 3,
+            "CRS08": 3,
+            "CRS10": 2,
+            "CRS11": 2,
+            "CRS20": 3,
+            "CRS23": 1,
+            "CRS27": 2,
+            "GEC01": 3,
+            "GEC02": 2
+          },
+          "feedback": "Je fotografeerde vijf sterke, gevarieerde en scherpe texturen. Bij de export ging het wel fout met de bestandsformaten: de eerste vier texturen zijn nog DNG-bestanden en het vijfde beeld is een PNG van 121 MB, in plaats van vijf geëxporteerde JPEG's op 300 dpi. Bij de groene tegel mag je links en rechts de voegen nog strakker wegsnijden. Fotografisch zit je sterk, enkel de uiteindelijke export verdient extra aandacht.",
+          "scores": {
+            "4.1": 8,
+            "4.3": 9,
+            "4.4": 10,
+            "4.5": 7,
+            "4.6": 12
+          }
+        },
+        "8ab009875a": {
+          "criteriaLevels": {
+            "CRS01": 2,
+            "CRS02": 3,
+            "CRS04": 2,
+            "CRS06": 2,
+            "CRS07": 2,
+            "CRS08": 2,
+            "CRS10": 3,
+            "CRS11": 2,
+            "CRS20": 2,
+            "CRS23": 3,
+            "CRS27": 1,
+            "GEC01": 3,
+            "GEC02": 2
+          },
+          "feedback": "Je fotografeerde en bewerkte gevarieerde, bruikbare texturen. Het contactblad bevat echter maar zes bewerkte beelden in plaats van minimaal tien testopnames. In het archief zitten ook zes losse originele foto's door elkaar en de map- en bestandsnamen wijken af van de gevraagde conventie. Bij het wattenbeeld zit linksonder nog een donker randje dat je best wegcropt, en de JPEG-compressie mag iets minder sterk. Verder een degelijke reeks.",
+          "scores": {
+            "4.1": 10,
+            "4.3": 9,
+            "4.4": 6,
+            "4.5": 10,
+            "4.6": 10
+          }
+        },
+        "8ec556f315": {
+          "criteriaLevels": {
+            "CRS01": 1,
+            "CRS02": 3,
+            "CRS04": 2,
+            "CRS06": 1,
+            "CRS07": 2,
+            "CRS08": 1,
+            "CRS10": 1,
+            "CRS11": 2,
+            "CRS20": 3,
+            "CRS23": 0,
+            "CRS27": 2,
+            "GEC01": 3,
+            "GEC02": 1
+          },
+          "feedback": "Je bracht vijf gevarieerde materialen samen, maar technisch loopt het mis bij de export: geen enkel beeld staat op 300 dpi, en vier van de vijf bestanden (waaronder drie op 1242 × 2208 px aan 72 dpi) halen de vereiste 3000 pixels niet en zijn te sterk gecomprimeerd voor drukwerk. Ook bij het eerste glasbeeld is het licht erg uitgebeten en het contactblad staat staand. Op technisch vlak is er dus nog ruimte om op te bouwen.",
+          "scores": {
+            "4.1": 8,
+            "4.3": 6,
+            "4.4": 10,
+            "4.5": 2,
+            "4.6": 10
+          }
+        },
+        "9a8226cc52": {
+          "criteriaLevels": {
+            "CRS01": 3,
+            "CRS02": 3,
+            "CRS04": 3,
+            "CRS06": 3,
+            "CRS07": 3,
+            "CRS08": 3,
+            "CRS10": 3,
+            "CRS11": 3,
+            "CRS20": 3,
+            "CRS23": 3,
+            "CRS27": 3,
+            "GEC01": 3,
+            "GEC02": 3
+          },
+          "feedback": "Je leverde een volledig en proper afgewerkt textuurpakket af met vijf haarscherpe, beeldvullende texturen. Alle beelden zijn met aandacht voor contrast, doortekening en microcontrast bewerkt, waardoor ze direct inzetbaar zijn voor drukwerk en digitaal ontwerp. Al leunen enkele structuren dicht bij elkaar in de natuursfeer, vormt dit een sterke en verzorgde oplevering.",
+          "scores": {
+            "4.1": 12,
+            "4.3": 12,
+            "4.4": 12,
+            "4.5": 12,
+            "4.6": 12
+          }
+        },
+        "bcfe83d392": {
+          "criteriaLevels": {
+            "CRS01": 3,
+            "CRS02": 3,
+            "CRS04": 3,
+            "CRS06": 3,
+            "CRS07": 3,
+            "CRS08": 3,
+            "CRS10": 3,
+            "CRS11": 3,
+            "CRS20": 3,
+            "CRS23": 3,
+            "CRS27": 2,
+            "GEC01": 3,
+            "GEC02": 3
+          },
+          "feedback": "Je leverde vijf sterke, gevarieerde en beeldvullende texturen af, waaronder opvallende grafische structuren zoals het gaas en de blauwe spatten. Alle beelden zijn scherp en verzorgd bewerkt voor drukwerk. Bij het houtbeeld valt links nog een donkere schaduwrand op die je lichtjes kan wegcroppen, en let op kleine naamgevingsdetails (de W in de ZIP-naam en de voorloopnul). Verder sterk en verzorgd gewerkt.",
+          "scores": {
+            "4.1": 12,
+            "4.3": 12,
+            "4.4": 10,
+            "4.5": 12,
+            "4.6": 12
+          }
+        },
+        "c8424a486b": {
+          "criteriaLevels": {
+            "CRS01": 1,
+            "CRS02": 2,
+            "CRS04": 2,
+            "CRS06": 1,
+            "CRS07": 2,
+            "CRS08": 2,
+            "CRS10": 2,
+            "CRS11": 2,
+            "CRS20": 3,
+            "CRS23": 0,
+            "CRS27": 2,
+            "GEC01": 3,
+            "GEC02": 1
+          },
+          "feedback": "Technisch staan alle vijf de texturen op 72 dpi in plaats van 300 dpi, en het eerste beeld is met 450 × 300 pixels veel te klein voor drukwerk. De variatie blijft ook wat aan de grijze kant (vier bodem- of betonstructuren en een fletse lucht), en bij het vierde beeld ligt rechts nog een los blaadje in de rand. Vermeld ook je voornaam en initiaal in de bestandsnamen en zet het contactblad liggend. Op technisch vlak is er nog ruimte om bij te sturen.",
+          "scores": {
+            "4.1": 6,
+            "4.3": 7,
+            "4.4": 10,
+            "4.5": 3,
+            "4.6": 10
+          }
+        },
+        "d61daca6ab": {
+          "criteriaLevels": {
+            "CRS01": 2,
+            "CRS02": 3,
+            "CRS04": 3,
+            "CRS06": 3,
+            "CRS07": 3,
+            "CRS08": 3,
+            "CRS10": 3,
+            "CRS11": 3,
+            "CRS20": 3,
+            "CRS23": 2,
+            "CRS27": 2,
+            "GEC01": 3,
+            "GEC02": 3
+          },
+          "feedback": "Je leverde een sterke, gevarieerde en beeldvullende reeks texturen af met een verzorgde contrast- en kleurbewerking. Je exporteerde de beelden echter als zware PNG-bestanden (24 tot 51 MB per beeld) in plaats van hoogwaardige JPEG's, en het contactblad staat staand in plaats van liggend. Trek het blauwe geperforeerde paneel ook nog net iets rechter en vijf finale texturen volstaan. Verder fotografisch en vormelijk sterk gewerkt.",
+          "scores": {
+            "4.1": 10,
+            "4.3": 12,
+            "4.4": 10,
+            "4.5": 10,
+            "4.6": 12
+          }
+        },
+        "dc2916b34a": {
+          "criteriaLevels": {
+            "CRS01": 2,
+            "CRS02": 3,
+            "CRS04": 2,
+            "CRS06": 2,
+            "CRS07": 2,
+            "CRS08": 2,
+            "CRS10": 2,
+            "CRS11": 2,
+            "CRS20": 3,
+            "CRS23": 1,
+            "CRS27": 2,
+            "GEC01": 3,
+            "GEC02": 2
+          },
+          "feedback": "Je schoonde je tweede upload netjes op tot vijf gevarieerde texturen. Alle vijf de finale beelden hebben ruime pixelafmetingen, maar staan op 72 dpi in plaats van 300 dpi. Bij de metalen plaat valt de beperkte scherptediepte en de lichte rand bovenaan op, en bij het hout loopt een schuine schaduw door het vlak. Zet het contactblad ook liggend en let op het puntje in de ZIP-naam. Verder een goede basis.",
+          "scores": {
+            "4.1": 10,
+            "4.3": 8,
+            "4.4": 10,
+            "4.5": 6,
+            "4.6": 10
+          }
+        }
+      }
+    }
+  }
+}

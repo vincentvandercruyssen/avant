@@ -6,68 +6,55 @@ klas: "5CRM"
 vak: "beeld"
 auteurs:
   - "Vincent Vander Cruyssen"
-periode: "Januari - Februari"
+periode: "November - December"
 thema: "Water"
 software:
   - "Camera"
   - "Adobe Bridge"
   - "Adobe Photoshop"
 indieningen:
-  - id: "selectie"
-    titel: "Texturen 1.1 Contactblad en selectie"
-    deadline: 2027-01-24
-    lesuren: 2
-    gewicht: 3
+  - id: "oplevering"
+    titel: "Texturen Oplevering"
+    deadline: 2026-12-03
+    lesuren: 6
+    gewicht: 12
     leerplandoelen:
       - code: "CRS01"
         gewicht: 1
-        criterium: "Productievereisten en bestandsnaamgeving toepassen voor de contactblad met minimaal 10 testopnames (VoornaamA_Texturen-Contactblad.pdf)."
+        criterium: "Productievereisten toepassen: contactblad met minimaal 10 testopnames (A4 liggend, PDF) en vijf afgewerkte texturen als JPEG op 300 dpi (minimaal 3000 px langs de lange zijde)."
       - code: "CRS02"
         gewicht: 1
-        criterium: "Doelgericht gevarieerde oppervlakken, structuren en lichtwerking plannen en selecteren."
-      - code: "CRS07"
-        gewicht: 1
-        criterium: "Zelfstandig kwalitatief fotografisch bronmateriaal van texturen vastleggen (belichting, scherpte, compositie)."
-      - code: "CRS08"
-        gewicht: 1
-        criterium: "De opnames in Adobe Bridge kritisch beoordelen op scherptediepte, ruis en bruikbaarheid als textuurlaag."
-      - code: "CRS04"
-        gewicht: 1
-        criterium: "Ruwe opnames gestructureerd en tijdig beheren in de map 01_raw/ op de eigen OneDrive-vakmap."
-      - code: "GEC01"
-        gewicht: 1
-        criterium: "De tussentijdse deadline en inleverafspraken voor de contactblad stipt naleven."
-
-  - id: "oplevering"
-    titel: "Texturen 2.1 Oplevering"
-    deadline: 2027-02-12
-    lesuren: 3
-    gewicht: 9
-    leerplandoelen:
+        criterium: "Doelgericht gevarieerde oppervlakken, structuren en lichtwerking plannen en selecteren (minimaal 3 verschillende types materiaal)."
       - code: "CRS06"
         gewicht: 1
-        criterium: "Vlot en doelgericht werken met Camera Raw en Photoshop voor geavanceerde textuurbewerking."
+        criterium: "Vlot en doelgericht werken met Adobe Bridge, Camera Raw en Photoshop voor selectie en textuurbewerking."
+      - code: "CRS07"
+        gewicht: 1
+        criterium: "Zelfstandig kwalitatief, scherp en beeldvullend fotografisch bronmateriaal van texturen vastleggen zonder storende randen."
       - code: "CRS10"
         gewicht: 1
-        criterium: "Contrast, doortekening in hooglichten/schaduwen en kleurbalans vakkundig optimaliseren."
+        criterium: "Contrast, doortekening in hooglichten/schaduwen, microcontrast en kleurbalans vakkundig optimaliseren."
       - code: "CRS11"
         gewicht: 1
-        criterium: "De texturen doordacht uitsnijden en afwerken tot direct inzetbare grafische achtergronden."
-      - code: "CRS23"
+        criterium: "De vijf texturen doordacht uitsnijden en afwerken tot direct inzetbare grafische achtergronden of overlays."
+      - code: "CRS20"
         gewicht: 1
-        criterium: "De vijf afgewerkte texturen controleren op strikte 300 dpi resolutie, kleurprofiel en afwezigheid van compressiefouten."
-      - code: "GEC02"
-        gewicht: 1
-        criterium: "Kwaliteitsbewust handelen door professionele inzetbaarheid voor drukwerk en digitale media te garanderen."
+        criterium: "Contactblad en vijf finale texturen volledig bundelen in één overzichtelijke projectmap zonder ontbrekende of overbodige bestanden."
       - code: "CRS27"
         gewicht: 1
-        criterium: "Het volledige projectpakket VoornaamA_Texturen.zip volgens de afgesproken mappenstructuur opleveren."
-      - code: "CRS28"
+        criterium: "Het volledige projectpakket VoornaamA_Texturen.zip volgens de afgesproken mappenstructuur en bestandsnaamgeving opleveren."
+      - code: "CRS08"
         gewicht: 1
-        criterium: "De texturen digitaal beschikbaar stellen voor de boekcover van Grafische vormgeving en de Web+Story campagne."
+        criterium: "De testopnames kritisch selecteren op scherpte, ruis, kadrering en bruikbaarheid als grafische textuurlaag."
+      - code: "CRS23"
+        gewicht: 2
+        criterium: "De vijf afgewerkte texturen controleren op strikte 300 dpi resolutie, minimaal 3000 px langs de lange zijde, kleurprofiel en JPEG-kwaliteit."
+      - code: "GEC02"
+        gewicht: 1
+        criterium: "Kwaliteitsbewust handelen door grafische inzetbaarheid en propere afwerking voor drukwerk en digitale media te garanderen."
       - code: "CRS04"
         gewicht: 1
-        criterium: "De projectmap en bewerkte masterbestanden ordelijk bewaren en tijdig beheren op de OneDrive-vakmap."
+        criterium: "De projectmap, het contactblad en de afgewerkte bestanden ordelijk en tijdig beheren volgens de bestandsafspraken."
       - code: "GEC01"
         gewicht: 1
         criterium: "De finale deadline en alle inleverafspraken van de oplevering stipt naleven."

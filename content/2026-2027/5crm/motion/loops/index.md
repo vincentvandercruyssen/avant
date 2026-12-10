@@ -6,42 +6,70 @@ klas: "5CRM"
 vak: "motion"
 auteurs:
   - "Vincent Vander Cruyssen"
-periode: "Januari - Februari"
+periode: "November - Februari"
 thema: "Water"
 software:
   - "After Effects"
   - "Media Encoder"
 indieningen:
   - id: "onderzoek"
-    titel: "Loops 1.1 Onderzoek & techniekkeuze"
-    deadline: 2027-01-24
-    lesuren: 2
-    gewicht: 4
+    titel: "Loops Onderzoek"
+    deadline: 2026-11-26
+    lesuren: 4
+    gewicht: 6
     leerplandoelen:
       - code: "13.01"
-        gewicht: 1
-        criterium: "Minimaal vijf inspirerende voorbeelden van water-loops doelgericht verzamelen en analyseren via Pinterest en video."
+        gewicht: 2
+        criterium: "Minimaal vijf inspirerende voorbeelden van loops doelgericht verzamelen en analyseren via Pinterest en video."
       - code: "CRS01"
         gewicht: 1
         criterium: "Productievereisten en bestandsnaamgeving toepassen voor het onderzoeksdocument (VoornaamA_Loops-Onderzoek.pdf)."
       - code: "CRS02"
         gewicht: 1
-        criterium: "Doelgericht de geschikte animatietechniek selecteren en motiveren voor de rustanimatie van de mascotte."
+        criterium: "Doelgericht de geschikte animatietechnieken selecteren en motiveren voor mascotte, deeltjes en info-iconen."
       - code: "CRS25"
         gewicht: 1
-        criterium: "De gekozen animatietechnieken en bewegingstempo's afstemmen op de belevingswereld van de gekozen doelgroep."
+        criterium: "De gekozen animatietechnieken, balans en bewegingstempo's afstemmen op de belevingswereld van de gekozen doelgroep."
       - code: "CRS24"
         gewicht: 1
-        criterium: "Een heldere visuele compositie en timing voor de loops plannen in verhouding tot het dragende schermformaat."
+        criterium: "Een verzorgd onderzoeksdocument opmaken en timing en visuele samenhang voor de verschillende loops plannen."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het onderzoeksdocument, video-voorbeelden en notities gestructureerd en tijdig beheren op de OneDrive-vakmap."
+        criterium: "Het onderzoeksdocument, video-voorbeelden en notities gestructureerd en tijdig beheren volgens de bestandsafspraken."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken van het onderzoek stipt naleven."
 
+  - id: "storyboards"
+    titel: "Loops Storyboard mascotte"
+    deadline: 2026-12-06
+    lesuren: 2
+    gewicht: 3
+    leerplandoelen:
+      - code: "CRS01"
+        gewicht: 1
+        criterium: "De productievereisten (minimaal één A4-pagina, leesbare scan of foto en herkenbare bestandsnaamgeving) toepassen."
+      - code: "CRS02"
+        gewicht: 1
+        criterium: "Een passende animatietechniek en technische basisinstellingen voor de rustanimatie van de mascotte selecteren en noteren."
+      - code: "CRS03"
+        gewicht: 2
+        criterium: "Het bewegingsverloop, de timing, de duur en een naadloze lusovergang vooraf plannen in het storyboard."
+      - code: "15.02"
+        gewicht: 1
+        criterium: "Creatieve en passende rustbewegingen bedenken en uittekenen voor de eigen mascotte."
+      - code: "CRS24"
+        gewicht: 1
+        criterium: "Een overzichtelijk en verzorgd storyboard opbouwen met duidelijke kaders, bewegingspijlen en tussenstappen."
+      - code: "CRS04"
+        gewicht: 1
+        criterium: "Het storyboard ordelijk en tijdig beheren en aanleveren volgens de bestandsafspraken."
+      - code: "GEC01"
+        gewicht: 1
+        criterium: "De tussentijdse deadline en inleverafspraken van het storyboard stipt naleven."
+
   - id: "oplevering"
-    titel: "Loops 2.1 Oplevering"
+    titel: "Loops Oplevering"
     deadline: 2027-02-19
     lesuren: 6
     gewicht: 12
@@ -61,6 +89,9 @@ indieningen:
       - code: "GEC02"
         gewicht: 1
         criterium: "Kwaliteitsbewust handelen door verfijnde detailafwerking, propere loop-punten en afwezige dode momenten."
+      - code: "CRS20"
+        gewicht: 1
+        criterium: "Werkbestanden, onderzoeksdocumenten, assets en exports volledig bundelen in de projectmap."
       - code: "CRS27"
         gewicht: 1
         criterium: "Het volledige projectpakket VoornaamA_Loops.zip conform de vereiste mappenstructuur en naamconventie tijdig opleveren."

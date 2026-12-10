@@ -1,0 +1,267 @@
+{
+  "source": "Avant Local Grading System",
+  "version": "2.2.0",
+  "assignmentId": "5crm-grafixx",
+  "classGroup": "5CRM",
+  "lastUpdated": "2026-12-10T16:05:00.000+01:00",
+  "submissions": {
+    "vlog": {
+      "id": "vlog",
+      "title": "Grafixx Vlog",
+      "deadline": "25/11",
+      "weight": 3,
+      "criteriaWeights": {
+        "13.01": 1,
+        "CRS01": 1,
+        "16.04": 1,
+        "CRS21": 1,
+        "15.04": 1,
+        "CRS14": 1,
+        "CRS20": 1,
+        "CRS27": 1,
+        "16.02": 1,
+        "GEC02": 1,
+        "CRS04": 1,
+        "GEC01": 1
+      },
+      "clusters": [
+        {
+          "id": "4.1",
+          "naam": "Analyse & workflow",
+          "criteria": [
+            {
+              "code": "13.01",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS01",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.2",
+          "naam": "Design & lay-out",
+          "criteria": [
+            {
+              "code": "16.04",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS21",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.3",
+          "naam": "Multimediaproductie",
+          "criteria": [
+            {
+              "code": "15.04",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS14",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.4",
+          "naam": "Release & presentatie",
+          "criteria": [
+            {
+              "code": "CRS20",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS27",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.5",
+          "naam": "Kwaliteit & context",
+          "criteria": [
+            {
+              "code": "16.02",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC02",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.6",
+          "naam": "Professionele competenties",
+          "criteria": [
+            {
+              "code": "CRS04",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC01",
+              "gewicht": 1
+            }
+          ]
+        }
+      ],
+      "evaluations": {
+        "8ab009875a": {
+          "criteriaLevels": {
+            "13.01": 3,
+            "CRS01": 2,
+            "16.04": 3,
+            "CRS21": 3,
+            "15.04": 2,
+            "CRS14": 3,
+            "CRS20": 3,
+            "CRS27": 2,
+            "16.02": 3,
+            "GEC02": 2,
+            "CRS04": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je brengt een levendige, persoonlijke vlog waarin bijna alle festivalonderdelen terugkomen, met een fijne mix van muziek, lezing, eigen workshopwerk en een spontaan interview. Met bijna twee minuten loopt het filmpje wel wat uit tegenover de gevraagde minuut, en op het einde sloop er nog één los beeld van een vuilnisbak tussen. Let bij het exporteren ook op Full HD-resolutie en een .mp4-extensie. Verder een sterk en aangenaam verslag.",
+          "scores": {
+            "4.1": 2.5,
+            "4.2": 3,
+            "4.3": 2.5,
+            "4.4": 2.5,
+            "4.5": 2.5,
+            "4.6": 2.5
+          }
+        },
+        "8ec556f315": {
+          "criteriaLevels": {
+            "13.01": 2,
+            "CRS01": 2,
+            "16.04": 2,
+            "CRS21": 1,
+            "15.04": 2,
+            "CRS14": 2,
+            "CRS20": 2,
+            "CRS27": 2,
+            "16.02": 2,
+            "GEC02": 1,
+            "CRS04": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je vlog geeft in een minuut een duidelijk overzicht van het festival, met tentoonstellingen, lezing, screening, workshop en een kort interview. Het fragment van de screening staat wel nog gedraaid en tijdens het interview overstemt de muziek de stem. Ondersteunende typografie beperkt zich tot het openingsscherm en bij de export ontbreekt de .mp4-extensie. Met wat extra aandacht voor afwerking en geluidsbalans til je dit vlot hoger.",
+          "scores": {
+            "4.1": 2,
+            "4.2": 1.5,
+            "4.3": 2,
+            "4.4": 2,
+            "4.5": 1.5,
+            "4.6": 2.5
+          }
+        },
+        "d61daca6ab": {
+          "criteriaLevels": {
+            "13.01": 1,
+            "CRS01": 0,
+            "16.04": 1,
+            "CRS21": 0,
+            "15.04": 1,
+            "CRS14": 0,
+            "CRS20": 1,
+            "CRS27": 2,
+            "16.02": 1,
+            "GEC02": 0,
+            "CRS04": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je verzamelde beelden van de screening, workshop en lezing, maar de montage is nog niet afgewerkt. De video staat in 16:9 in plaats van staand en duurt ruim twee minuten. Halverwege herhaalt hetzelfde fragment en op het einde zit een lang zwart stuk zonder geluid. Typografie, een interview en beelden van de shop ontbreken. Door je montage voor de export rustig na te kijken kan je hier nog veel winst boeken.",
+          "scores": {
+            "4.1": 0.5,
+            "4.2": 0.5,
+            "4.3": 0.5,
+            "4.4": 1.5,
+            "4.5": 0.5,
+            "4.6": 2.5
+          }
+        },
+        "539ecc3e56": {
+          "criteriaLevels": {
+            "13.01": 2,
+            "CRS01": 2,
+            "16.04": 3,
+            "CRS21": 2,
+            "15.04": 3,
+            "CRS14": 2,
+            "CRS20": 2,
+            "CRS27": 2,
+            "16.02": 2,
+            "GEC02": 3,
+            "CRS04": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je leverde een propere, vlot gemonteerde vlog af met een leuke persoonlijke toon en zelfs muziekvermelding in beeld. Het Grafixx-gedeelte blijft mooi rond de minuut en toont tentoonstellingen, screenings, stempelworkshop en lezing, al ontbreken een interview en beelden van de shop. Het bonusstukje op het einde rekt de video wel wat uit, en geef je export voortaan een herkenbare bestandsnaam. Verder verzorgd en aangenaam gemonteerd.",
+          "scores": {
+            "4.1": 2,
+            "4.2": 2.5,
+            "4.3": 2.5,
+            "4.4": 2,
+            "4.5": 2.5,
+            "4.6": 2.5
+          }
+        },
+        "7b34d9351e": {
+          "criteriaLevels": {
+            "13.01": 3,
+            "CRS01": 1,
+            "16.04": 2,
+            "CRS21": 0,
+            "15.04": 1,
+            "CRS14": 3,
+            "CRS20": 3,
+            "CRS27": 2,
+            "16.02": 3,
+            "GEC02": 1,
+            "CRS04": 2,
+            "GEC01": 3
+          },
+          "feedback": "Inhoudelijk is je vlog bij de volledigste van de klas: tentoonstellingen, close-ups, shop, workshop, screening, lezing en een goed verstaanbaar interview zitten er allemaal in, met een rustige soundtrack die mooi in balans blijft. Alleen ontbreekt elke vorm van typografie en werd de video op een lage resolutie (356 × 480 px) zonder .mp4-extensie geëxporteerd. Met een minuut als richtduur kon de lezing ook korter. Inhoudelijk sterk, technisch nog bij te sturen.",
+          "scores": {
+            "4.1": 2,
+            "4.2": 1,
+            "4.3": 2,
+            "4.4": 2.5,
+            "4.5": 2,
+            "4.6": 2.5
+          }
+        },
+        "c8424a486b": {
+          "criteriaLevels": {
+            "13.01": 1,
+            "CRS01": 1,
+            "16.04": 2,
+            "CRS21": 1,
+            "15.04": 1,
+            "CRS14": 2,
+            "CRS20": 1,
+            "CRS27": 3,
+            "16.02": 2,
+            "GEC02": 1,
+            "CRS04": 3,
+            "GEC01": 3
+          },
+          "feedback": "De rustige camerabewegingen en klassieke muziek geven je impressie van de tentoonstellingen, screenings en kleiworkshop een fijne sfeer. De video werd wel liggend in 16:9 geëxporteerd, waardoor er links en rechts brede zwarte balken ontstaan, en blijft met 40 seconden aan de korte kant. De lezing, shop en iemand aan het woord ontbreken, en de enige tekst blijft de hele video onveranderd staan. Qua sfeer een goed vertrekpunt, inhoudelijk en technisch nog verder uit te bouwen.",
+          "scores": {
+            "4.1": 1,
+            "4.2": 1.5,
+            "4.3": 1.5,
+            "4.4": 2,
+            "4.5": 1.5,
+            "4.6": 3
+          }
+        }
+      }
+    }
+  }
+}

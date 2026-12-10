@@ -1,0 +1,192 @@
+{
+  "source": "Avant Local Grading System",
+  "version": "2.2.0",
+  "assignmentId": "6crm-grafixx",
+  "classGroup": "6CRM",
+  "lastUpdated": "2026-12-10T16:05:00.000+01:00",
+  "submissions": {
+    "vlog": {
+      "id": "vlog",
+      "title": "Grafixx Vlog",
+      "deadline": "25/11",
+      "weight": 3,
+      "criteriaWeights": {
+        "13.01": 1,
+        "CRS01": 1,
+        "16.04": 1,
+        "CRS21": 1,
+        "15.04": 1,
+        "CRS14": 1,
+        "CRS20": 1,
+        "CRS27": 1,
+        "16.02": 1,
+        "GEC02": 1,
+        "CRS04": 1,
+        "GEC01": 1
+      },
+      "clusters": [
+        {
+          "id": "4.1",
+          "naam": "Analyse & workflow",
+          "criteria": [
+            {
+              "code": "13.01",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS01",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.2",
+          "naam": "Design & lay-out",
+          "criteria": [
+            {
+              "code": "16.04",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS21",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.3",
+          "naam": "Multimediaproductie",
+          "criteria": [
+            {
+              "code": "15.04",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS14",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.4",
+          "naam": "Release & presentatie",
+          "criteria": [
+            {
+              "code": "CRS20",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS27",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.5",
+          "naam": "Kwaliteit & context",
+          "criteria": [
+            {
+              "code": "16.02",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC02",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.6",
+          "naam": "Professionele competenties",
+          "criteria": [
+            {
+              "code": "CRS04",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC01",
+              "gewicht": 1
+            }
+          ]
+        }
+      ],
+      "evaluations": {
+        "37bc16a272": {
+          "criteriaLevels": {
+            "13.01": 2,
+            "CRS01": 3,
+            "16.04": 3,
+            "CRS21": 2,
+            "15.04": 3,
+            "CRS14": 3,
+            "CRS20": 3,
+            "CRS27": 3,
+            "16.02": 3,
+            "GEC02": 3,
+            "CRS04": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je maakte een sterke, persoonlijke vlog die met de collage-opening en het droge grapje over de duif op het einde een eigen stempel krijgt. Het interview over de screening werkt goed en de klankbalans tussen muziek, gesprek en lezing zit juist. De workshop komt enkel kort voorbij in het begin en de shop ontbreekt, maar het geheel blijft strak rond de minuut. Verder technisch en inhoudelijk sterk gewerkt.",
+          "scores": {
+            "4.1": 2.5,
+            "4.2": 2.5,
+            "4.3": 3,
+            "4.4": 3,
+            "4.5": 3,
+            "4.6": 3
+          }
+        },
+        "bfa5afc5c6": {
+          "criteriaLevels": {
+            "13.01": 2,
+            "CRS01": 1,
+            "16.04": 2,
+            "CRS21": 0,
+            "15.04": 3,
+            "CRS14": 2,
+            "CRS20": 2,
+            "CRS27": 3,
+            "16.02": 2,
+            "GEC02": 2,
+            "CRS04": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je filmde rustig en verzorgd met oog voor detail, waardoor de tentoonstellingen, boekshop, drukworkshop en screening mooi in beeld komen onder passende pianomuziek. Drie gevraagde onderdelen ontbreken wel: beelden van een lezing, iemand aan het woord en ondersteunende typografie. Daarnaast blijft het grote Alight Motion-watermerk doorheen de hele video storend aanwezig. Visueel en qua tempo een degelijke basis waarop je met die extra lagen vlot verder kan bouwen.",
+          "scores": {
+            "4.1": 1.5,
+            "4.2": 1,
+            "4.3": 2.5,
+            "4.4": 2.5,
+            "4.5": 2,
+            "4.6": 3
+          }
+        },
+        "d1effb49ee": {
+          "criteriaLevels": {
+            "13.01": 2,
+            "CRS01": 1,
+            "16.04": 2,
+            "CRS21": 0,
+            "15.04": 2,
+            "CRS14": 2,
+            "CRS20": 2,
+            "CRS27": 3,
+            "16.02": 2,
+            "GEC02": 1,
+            "CRS04": 3,
+            "GEC01": 3
+          },
+          "feedback": "Fijn dat je eerlijk liet weten hoe de dag verlopen is en toch op tijd een samenhangend filmpje monteerde. De muziek en speelse overgangen geven de beelden van de expo, screenings en workshop een aangenaam ritme. Enkele onderdelen en ondersteunende typografie ontbreken nog, en door de lage bitrate oogt de 4K-export zichtbaar korrelig en blokkerig. Met iets verzorgdere exportinstellingen en een paar tussentitels win je meteen aan afwerking.",
+          "scores": {
+            "4.1": 1.5,
+            "4.2": 1,
+            "4.3": 2,
+            "4.4": 2.5,
+            "4.5": 1.5,
+            "4.6": 3
+          }
+        }
+      }
+    }
+  }
+}
