@@ -3,7 +3,7 @@
   "version": "2.2.0",
   "assignmentId": "6crm-stadsgids",
   "classGroup": "6CRM",
-  "lastUpdated": "2026-12-09T15:18:08.391+01:00",
+  "lastUpdated": "2026-12-13T13:14:51.894+01:00",
   "submissions": {
     "onderzoek": {
       "id": "onderzoek",
@@ -473,7 +473,7 @@
             "GEC01": 3,
             "GEC02": 3
           },
-          "feedback": "Je vertaalde je wireframe met veel oog voor detail naar vier gekoppelde pagina's en verwerkte eerdere terugkoppeling sterk. In OneDrive staat alles op tijd en volledig; zet bestanden wel eerst lokaal voor je zipt (0-byte beelden). Op smallere schermen is er nog horizontale scroll (onderdeel info): geef in dit geval section-elementen max-width: 100%. Let op minder leesbare witte tekst op foto's, de ontbrekende tussentitel bij \"Oostende\" en platgeduwde foto's. Verder een knap en zeer verzorgd resultaat.",
+          "feedback": "Je vertaalde je wireframe met veel oog voor detail naar vier gekoppelde pagina's en verwerkte eerdere terugkoppeling sterk. In OneDrive staat alles op tijd en volledig, zet bestanden wel eerst lokaal voor je zipt (0-byte beelden). Op smallere schermen is er nog horizontale scroll (onderdeel info): geef in dit geval section-elementen max-width: 100%. Let op minder leesbare witte tekst op foto's, de ontbrekende tussentitel bij \"Oostende\" en platgeduwde foto's. Verder een knap en zeer verzorgd resultaat.",
           "scores": {
             "4.1": 15,
             "4.2": 15,
@@ -523,7 +523,7 @@
             "GEC01": 3,
             "GEC02": 1
           },
-          "feedback": "Vier gekoppelde Griekenland-pagina's met mooie header/hero, passend displaylettertype en werkend kaartenraster. Times als broodtekst oogt te standaard. Kleurgebruik, header, footer en ruimteverdeling kunnen consistenter (twee aparte stylesheets maken dat nodeloos lastig). Op elke pagina scroll je ver tot de afbeeldingen. Je OneDrive-versie stond nipt op tijd klaar, maar de mapnaam wijkt af. Enkele png's zijn niet webgeoptimaliseerd (tot 50 MB). In de code zitten fout geneste elementen en br-tags voor witruimte; badges en het artikelblok ontbreken. Verder zit het goed.",
+          "feedback": "Je bouwde vier gekoppelde pagina's met een mooie header/hero, passend displaylettertype en werkend kaartenraster. Times als broodtekst oogt te standaard. Kleurgebruik, header, footer en ruimteverdeling kunnen consistenter (twee aparte stylesheets maken dat nodeloos lastig). Op elke pagina moet er ver gescrold worden tot aan de inhoud. Je OneDrive-versie stond nipt op tijd klaar, maar de mapnaam wijkt af. Enkele png's zijn niet webgeoptimaliseerd (tot 50 MB). In de code zitten foutief geneste elementen en br-tags voor witruimte. Badges en het artikelblok ontbreken. Verder zit het goed!",
           "scores": {
             "4.1": 7.5,
             "4.2": 10,
@@ -548,7 +548,7 @@
             "GEC01": 2,
             "GEC02": 2
           },
-          "feedback": "Je website stond tijdig in OneDrive en vormt inhoudelijk een goede basis met een warme sfeer. Je bouwde wel één lange pagina met ankerlinks in plaats van vier aparte HTML-pagina's en wijkt af van je wireframe. Daarnaast ontbreken CSS Grid, basisdocumenttags (meta charset/viewport), main en article, en is Poppins wel in CSS opgenomen maar niet gekoppeld. Kaarten missen een beschrijving, badges en een artikelblok, en de mapnaam wijkt af. Op technisch vlak is er dus nog heel wat ruimte om verder te bouwen.",
+          "feedback": "Je website stond tijdig in OneDrive en vormt inhoudelijk een goede basis met een warme sfeer. Je bouwde wel één lange pagina met ankerlinks in plaats van vier aparte HTML-pagina's en wijkt af van je wireframe. Daarnaast ontbreken CSS Grid, basisdocumenttags (meta charset/viewport), main en article, en is het Poppins lettertype wel in CSS opgenomen maar niet correct gekoppeld. Kaarten missen een beschrijving, badges en een artikelblok, en de mapnaam wijkt af. Op technisch vlak is er dus nog heel wat ruimte om verder te bouwen.",
           "scores": {
             "4.1": 5,
             "4.2": 7.5,
