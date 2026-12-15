@@ -16,29 +16,32 @@ software:
   - "Adobe Media Encoder"
 indieningen:
   - id: "onderzoek"
-    titel: "Collageanimatie 1.1 Onderzoek en animatieplan"
-    deadline: 2026-11-26
+    titel: "Collageanimatie Onderzoek"
+    deadline: 2026-11-27
     lesuren: 2
-    gewicht: 4
+    gewicht: 6
     leerplandoelen:
       - code: "13.01"
-        gewicht: 1
+        gewicht: 2
         criterium: "Drie inspirerende cut-out of mixed-media collageanimaties doelgericht verzamelen en analyseren."
       - code: "CRS01"
         gewicht: 1
-        criterium: "De productievereisten (10–20s naadloze loop, staand formaat, maximale webgrootte 10 MB) toepassen in VoornaamA_Collage-Onderzoek.pdf."
+        criterium: "De opdracht- en productievereisten (staande naadloze loop van 10–20s, gevraagde onderdelen en bestandsnaamgeving) correct verwerken."
       - code: "CRS02"
         gewicht: 1
-        criterium: "Doelgericht 2.5D-dieptetechnieken, framerateritme (bv. Posterize Time) en textuuroverlays selecteren."
+        criterium: "Doelgericht keuzes maken rond gelaagdheid, schaduwen, textuur en ritme voor de eigen collageanimatie."
       - code: "15.02"
         gewicht: 1
         criterium: "Een originele visuele choreografie bedenken waarin objecten en texturen reageren op zwaartekracht."
-      - code: "CRS24"
+      - code: "CRS21"
         gewicht: 1
-        criterium: "Voortbouwend op de compositieschets uit Beeld een overzichtelijk storyboard en shotlist uittekenen met voldoende witruimte voor de zwevende typoloops."
+        criterium: "Het onderzoeksdocument overzichtelijk en verzorgd opmaken met duidelijke titels, leesbare tekst en goed geplaatste beelden of schetsen."
+      - code: "CRS24"
+        gewicht: 2
+        criterium: "Voortbouwend op de compositieschets een overzichtelijk storyboard en shotlist uittekenen met voldoende witruimte voor de zwevende typoloops."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het onderzoeksdocument en referentieclips ordelijk en tijdig bijhouden in VoornaamA_Collage/01_onderzoek/ op de OneDrive-vakmap."
+        criterium: "Het onderzoeksdocument en referentieclips ordelijk en tijdig bijhouden."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor het onderzoek stipt naleven."
@@ -59,7 +62,7 @@ indieningen:
         gewicht: 2
         criterium: "Een gelaagde, naadloze collageanimatie (10–20 seconden) realiseren met voelbare diepte en tactiele cut-out beweging."
       - code: "CRS22"
-        gewicht: 1
+        gewicht: 2
         criterium: "Beeldfragmenten, texturen, schaduwen en kleuraccenten esthetisch harmoniseren tot één dromerig of spannend geheel."
       - code: "CRS26"
         gewicht: 1
@@ -77,7 +80,7 @@ indieningen:
         gewicht: 1
         criterium: "De animatie kritisch controleren op schone randen zonder witte halo's, overtuigende diepte en vloeiende loop-overgang."
       - code: "CRS23"
-        gewicht: 1
+        gewicht: 2
         criterium: "De video-export controleren op scherpte, kleurconsistentie, H.264 MP4 (30 fps, zonder audio) en maximale bestandsgrootte van 10 MB."
       - code: "GEC02"
         gewicht: 1

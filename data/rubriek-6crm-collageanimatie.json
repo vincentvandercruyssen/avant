@@ -1,0 +1,257 @@
+{
+  "source": "Avant Local Grading System",
+  "version": "2.2.0",
+  "assignmentId": "6crm-collageanimatie",
+  "classGroup": "6CRM",
+  "lastUpdated": "2026-12-15T16:54:09.051+01:00",
+  "submissions": {
+    "onderzoek": {
+      "id": "onderzoek",
+      "title": "Collageanimatie Onderzoek",
+      "deadline": "27/11",
+      "weight": 6,
+      "criteriaWeights": {
+        "13.01": 2,
+        "CRS01": 1,
+        "CRS02": 1,
+        "15.02": 1,
+        "CRS21": 1,
+        "CRS24": 2,
+        "CRS04": 1,
+        "GEC01": 1
+      },
+      "clusters": [
+        {
+          "id": "4.1",
+          "naam": "Analyse & workflow",
+          "criteria": [
+            {
+              "code": "13.01",
+              "gewicht": 2
+            },
+            {
+              "code": "CRS01",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS02",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.2",
+          "naam": "Design & lay-out",
+          "criteria": [
+            {
+              "code": "15.02",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS21",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS24",
+              "gewicht": 2
+            }
+          ]
+        },
+        {
+          "id": "4.6",
+          "naam": "Professionele competenties",
+          "criteria": [
+            {
+              "code": "CRS04",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC01",
+              "gewicht": 1
+            }
+          ]
+        }
+      ],
+      "evaluations": {
+        "0b6de5c593": {
+          "criteriaLevels": {
+            "13.01": 2,
+            "15.02": 3,
+            "CRS01": 3,
+            "CRS02": 2,
+            "CRS04": 3,
+            "CRS21": 2,
+            "CRS24": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je bouwde met sterke schetsen en duidelijke animatiebeschrijvingen goed verder op je beeldplan, met sprekende zwaartekrachtbewegingen. Een shotlist ontbreekt nog, en de kaders kan je strakker houden door met een lat te werken. Bekijk bij de uitwerking ook hoe het eindframe weer naadloos aansluit op het beginframe. Bij de techniekanalyses ontbreken klikbare Pinterest-links, viel het derde voorbeeldbeeld weg en staat er niet bij hoe je dit in je eigen werk zal verwerken. Inhoudelijk ligt er wel een sterke basis.",
+          "scores": {
+            "4.1": 4.5,
+            "4.2": 4.5,
+            "4.6": 6
+          }
+        },
+        "37bc16a272": {
+          "criteriaLevels": {
+            "13.01": 2,
+            "15.02": 2,
+            "CRS01": 2,
+            "CRS02": 1,
+            "CRS04": 2,
+            "CRS21": 0,
+            "CRS24": 2,
+            "GEC01": 2
+          },
+          "feedback": "Je bouwde met sterke schetsen en duidelijke animatiebeschrijvingen goed verder op je beeldplan, met sprekende zwaartekrachtbewegingen. Een shotlist ontbreekt nog, en de kaders kan je strakker houden door met een lat te werken. Bekijk bij de uitwerking ook hoe het eindframe weer naadloos aansluit op het beginframe. Bij de techniekanalyses ontbreken klikbare Pinterest-links, viel het derde voorbeeldbeeld weg en staat er niet bij hoe je dit in je eigen werk zal verwerken. Inhoudelijk ligt er een sterke basis.",
+          "scores": {
+            "4.1": 3.5,
+            "4.2": 3,
+            "4.6": 4
+          }
+        },
+        "bfa5afc5c6": {
+          "criteriaLevels": {
+            "13.01": 3,
+            "15.02": 3,
+            "CRS01": 2,
+            "CRS02": 1,
+            "CRS04": 2,
+            "CRS21": 0,
+            "CRS24": 3,
+            "GEC01": 2
+          },
+          "feedback": "Je verzamelde sterke voorbeelden in een duidelijke richting op je pinboard en tekende knappe schetsen voor de collageanimatie en typoloops. De schetsen zijn zwak gefotografeerd en verdienen wat meer ruimte in het document zodat alles duidelijk leesbaar blijft. Een shotlist ontbreekt nog. De techniekanalyse blijft bij algemene definities zonder eigen keuzes te benoemen. De opmaak van het document kon beter en je naam en een titel ontbreken. Je diende ook een Word-bestand in terwijl een PDF verwacht werd. Inhoudelijk en qua schetsen zit dit op een zeer sterk spoor.",
+          "scores": {
+            "4.1": 4.5,
+            "4.2": 4.5,
+            "4.6": 4
+          }
+        },
+        "d1effb49ee": {
+          "criteriaLevels": {
+            "13.01": 1,
+            "15.02": 2,
+            "CRS01": 1,
+            "CRS02": 3,
+            "CRS04": 1,
+            "CRS21": 1,
+            "CRS24": 1,
+            "GEC01": 0
+          },
+          "feedback": "Je legt bij de voorbeelden sterk uit hoe je technieken in je eigen werk zal verwerken, maar geen enkele van de drie Pinterest-links opent (vermoedelijk op een privébord). Het idee met het opengaande hoofd en het vliegtuig is goed gevonden. Bij een storyboard staan de kaders los van elkaar met onder elk beeld de beweging en timing, maar dat ontbreekt hier samen met een shotlist. In het document ontbreken opmaak, titel en je naam. Het werk werd acht dagen te laat ingediend. Met publieke bronnen en een uitgewerkt storyboard sta je een stuk sterker.",
+          "scores": {
+            "4.1": 3,
+            "4.2": 2.5,
+            "4.6": 1
+          }
+        }
+      }
+    },
+    "oplevering": {
+      "id": "oplevering",
+      "title": "Collageanimatie 2.1 Oplevering",
+      "deadline": "12/01",
+      "weight": 12,
+      "criteriaWeights": {
+        "CRS22": 2,
+        "CRS26": 1,
+        "CRS29": 1,
+        "CRS06": 1,
+        "CRS15": 1,
+        "CRS16": 2,
+        "CRS20": 1,
+        "CRS27": 1,
+        "CRS08": 1,
+        "CRS23": 2,
+        "GEC02": 1,
+        "CRS04": 1,
+        "GEC01": 1
+      },
+      "clusters": [
+        {
+          "id": "4.2",
+          "naam": "Design & lay-out",
+          "criteria": [
+            {
+              "code": "CRS22",
+              "gewicht": 2
+            },
+            {
+              "code": "CRS26",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS29",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.3",
+          "naam": "Multimediaproductie",
+          "criteria": [
+            {
+              "code": "CRS06",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS15",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS16",
+              "gewicht": 2
+            }
+          ]
+        },
+        {
+          "id": "4.4",
+          "naam": "Release & presentatie",
+          "criteria": [
+            {
+              "code": "CRS20",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS27",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.5",
+          "naam": "Kwaliteit & context",
+          "criteria": [
+            {
+              "code": "CRS08",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS23",
+              "gewicht": 2
+            },
+            {
+              "code": "GEC02",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.6",
+          "naam": "Professionele competenties",
+          "criteria": [
+            {
+              "code": "CRS04",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC01",
+              "gewicht": 1
+            }
+          ]
+        }
+      ],
+      "evaluations": {}
+    }
+  }
+}

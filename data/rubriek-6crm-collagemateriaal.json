@@ -1,0 +1,253 @@
+{
+  "source": "Avant Local Grading System",
+  "version": "2.2.0",
+  "assignmentId": "6crm-collagemateriaal",
+  "classGroup": "6CRM",
+  "lastUpdated": "2026-12-15T14:44:41.187+01:00",
+  "submissions": {
+    "beeldplan": {
+      "id": "beeldplan",
+      "title": "Collagemateriaal Onderzoek",
+      "deadline": "27/11",
+      "weight": 6,
+      "criteriaWeights": {
+        "CRS01": 1,
+        "CRS02": 1,
+        "15.02": 1,
+        "CRS24": 2,
+        "CRS25": 1,
+        "CRS04": 1,
+        "GEC01": 1
+      },
+      "clusters": [
+        {
+          "id": "4.1",
+          "naam": "Analyse & workflow",
+          "criteria": [
+            {
+              "code": "CRS01",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS02",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.2",
+          "naam": "Design & lay-out",
+          "criteria": [
+            {
+              "code": "15.02",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS24",
+              "gewicht": 2
+            },
+            {
+              "code": "CRS25",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.6",
+          "naam": "Professionele competenties",
+          "criteria": [
+            {
+              "code": "CRS04",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC01",
+              "gewicht": 1
+            }
+          ]
+        }
+      ],
+      "evaluations": {
+        "0b6de5c593": {
+          "criteriaLevels": {
+            "15.02": 3,
+            "CRS01": 3,
+            "CRS02": 3,
+            "CRS04": 3,
+            "CRS24": 3,
+            "CRS25": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je vertaalde de kernwoorden uit je gedicht helder naar tastbare voorwerpen en texturen, en gaf concreet aan wat je zelf gaat fotograferen en inscannen. Ook je kleursymboliek is goed bedacht en past bij het gedicht. De compositieschets is compleet en zit sterk in elkaar. Dit is een knap vertrekpunt voor de verdere uitwerking.",
+          "scores": {
+            "4.1": 6,
+            "4.2": 6,
+            "4.6": 6
+          }
+        },
+        "37bc16a272": {
+          "criteriaLevels": {
+            "15.02": 1,
+            "CRS01": 1,
+            "CRS02": 0,
+            "CRS04": 2,
+            "CRS24": 2,
+            "CRS25": 0,
+            "GEC01": 3
+          },
+          "feedback": "Je tekende een duidelijke compositieschets en duidde de betekenis van het gedicht, maar het document blijft inhoudelijk en qua afwerking onder de verwachtingen. Een titel, je naam en duidelijke structuur ontbreken, en de tekst is slordig uitgeschreven. Je vertaalt de kernwoorden niet naar tastbare objecten en maakt geen plan voor eigen foto's, scans of texturen. Daardoor staan de appel en boom hier los van het gedicht. Ook een concreet kleurenpalet gekoppeld aan je beeldelementen ontbreekt. Op inhoud en afwerking is er nog flink wat werk nodig om tot een bruikbaar beeldplan te komen.",
+          "scores": {
+            "4.1": 1,
+            "4.2": 2.5,
+            "4.6": 5
+          }
+        },
+        "bfa5afc5c6": {
+          "criteriaLevels": {
+            "15.02": 3,
+            "CRS01": 2,
+            "CRS02": 2,
+            "CRS04": 2,
+            "CRS24": 2,
+            "CRS25": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je koos een sprekend kleurenpalet en bedacht originele beeldmetaforen. Bij enkele beeldkoppelingen was een korte uitleg welkom geweest. Het gebruik van internetfoto's is niet de bedoeling, dus ga je enkel aan de slag met eigen opnames en scans. De schets toont de collage al in de webpagina-indeling, wat goed werkt. De opmaak van het document kan overzichtelijker en je naam ontbreekt erin. Je diende een Word-bestand in, terwijl een PDF verwacht werd. Verder is dit een sterk plan om mee verder te gaan.",
+          "scores": {
+            "4.1": 4,
+            "4.2": 4.5,
+            "4.6": 5
+          }
+        },
+        "d1effb49ee": {
+          "criteriaLevels": {
+            "15.02": 1,
+            "CRS01": 0,
+            "CRS02": 1,
+            "CRS04": 0,
+            "CRS24": 1,
+            "CRS25": 0,
+            "GEC01": 0
+          },
+          "feedback": "Je bedacht een boeiend idee rond het hoofd en het vliegtuig, maar je legt niet uit waarom je voor die onderwerpen kiest. Een concreet opname- en texturenplan ontbreekt, en bij de kleursymboliek licht je niet toe waarom de kleuren het thema ondersteunen. De witruimte op je schets zit oké, al mankeren kader en laagindeling. Het document werd niet duidelijk opgemaakt en te laat als los Word-bestand met aparte foto ingediend. Met meer onderbouwing leg je een sterkere basis.",
+          "scores": {
+            "4.1": 1,
+            "4.2": 1.5,
+            "4.6": 0
+          }
+        }
+      }
+    },
+    "oplevering": {
+      "id": "oplevering",
+      "title": "Collagemateriaal 2.1 Finale assets",
+      "deadline": "11/12",
+      "weight": 9,
+      "criteriaWeights": {
+        "CRS22": 1,
+        "CRS26": 1,
+        "CRS06": 1,
+        "CRS07": 1,
+        "CRS10": 1,
+        "CRS11": 1,
+        "CRS20": 1,
+        "CRS27": 1,
+        "CRS08": 1,
+        "CRS23": 2,
+        "GEC02": 1,
+        "CRS04": 1,
+        "CRS05": 1,
+        "GEC01": 2
+      },
+      "clusters": [
+        {
+          "id": "4.2",
+          "naam": "Design & lay-out",
+          "criteria": [
+            {
+              "code": "CRS22",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS26",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.3",
+          "naam": "Multimediaproductie",
+          "criteria": [
+            {
+              "code": "CRS06",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS07",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS10",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS11",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.4",
+          "naam": "Release & presentatie",
+          "criteria": [
+            {
+              "code": "CRS20",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS27",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.5",
+          "naam": "Kwaliteit & context",
+          "criteria": [
+            {
+              "code": "CRS08",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS23",
+              "gewicht": 2
+            },
+            {
+              "code": "GEC02",
+              "gewicht": 1
+            }
+          ]
+        },
+        {
+          "id": "4.6",
+          "naam": "Professionele competenties",
+          "criteria": [
+            {
+              "code": "CRS04",
+              "gewicht": 1
+            },
+            {
+              "code": "CRS05",
+              "gewicht": 1
+            },
+            {
+              "code": "GEC01",
+              "gewicht": 2
+            }
+          ]
+        }
+      ],
+      "evaluations": {}
+    }
+  }
+}

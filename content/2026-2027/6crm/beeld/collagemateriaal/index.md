@@ -15,14 +15,14 @@ software:
   - "Adobe Photoshop"
 indieningen:
   - id: "beeldplan"
-    titel: "Collagemateriaal 1.1 Inhoud en beeldplan"
+    titel: "Collagemateriaal Onderzoek"
     deadline: 2026-11-27
     lesuren: 2
-    gewicht: 4
+    gewicht: 6
     leerplandoelen:
       - code: "CRS01"
         gewicht: 1
-        criterium: "De productievereisten, mappenstructuur en bestandsnaamgeving correct toepassen in VoornaamA_Collage-Beeldplan.pdf."
+        criterium: "De productievereisten, mappenstructuur en bestandsnaamgeving correct verwerken."
       - code: "CRS02"
         gewicht: 1
         criterium: "Doelgericht bepalen welke eigen foto's, fysieke scans (objecten, texturen of drukwerk) en materialen nodig zijn in functie van de collageanimatie."
@@ -30,7 +30,7 @@ indieningen:
         gewicht: 1
         criterium: "Kernwoorden uit het gekozen gedicht metaforisch vertalen naar tastbare objecten en texturen rond het thema Zwaartekracht."
       - code: "CRS24"
-        gewicht: 1
+        gewicht: 2
         criterium: "Een evenwichtige compositieschets uittekenen met achtergrond, middenplan en voorgrond, inclusief ademruimte voor de zwevende typoloops op de webpagina."
       - code: "CRS25"
         gewicht: 1
@@ -46,7 +46,7 @@ indieningen:
     titel: "Collagemateriaal 2.1 Finale assets"
     deadline: 2026-12-11
     lesuren: 3
-    gewicht: 10
+    gewicht: 9
     leerplandoelen:
       - code: "CRS06"
         gewicht: 1
@@ -76,7 +76,7 @@ indieningen:
         gewicht: 1
         criterium: "De eigen opnames en scans kritisch beoordelen op scherpte, belichting, ruis en bruikbaarheid voor animatie."
       - code: "CRS23"
-        gewicht: 1
+        gewicht: 2
         criterium: "De finale assets controleren op hoge resolutie (min. 1500 px voor fragmenten, min. 2500 px / 300 dpi voor texturen), zuivere transparantie bij PNG's en afwezige randhalo's."
       - code: "GEC02"
         gewicht: 1
@@ -88,7 +88,7 @@ indieningen:
         gewicht: 1
         criterium: "Uitsluitend werken met eigen fotografisch materiaal en fysieke scans (zonder online stockfoto's te gebruiken)."
       - code: "GEC01"
-        gewicht: 1
+        gewicht: 2
         criterium: "De finale deadline en alle inleverafspraken stipt naleven."
 draft: false
 ---

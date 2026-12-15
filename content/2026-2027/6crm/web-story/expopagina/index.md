@@ -20,10 +20,10 @@ indieningen:
     titel: "Expopagina Onderzoek"
     deadline: 2026-11-30
     lesuren: 2
-    gewicht: 3
+    gewicht: 6
     leerplandoelen:
       - code: "13.01"
-        gewicht: 1
+        gewicht: 2
         criterium: "Drie digitale expo's, poëziepagina's of mobiele artiestenwebsites doelgericht onderzoeken en analyseren op smartphoneformaat."
       - code: "CRS01"
         gewicht: 1
@@ -88,7 +88,7 @@ indieningen:
         gewicht: 1
         criterium: "Het gedicht, de titel en korte toelichtingen typografisch sterk, contrastrijk en vlot leesbaar op een klein scherm vormgeven."
       - code: "CRS24"
-        gewicht: 1
+        gewicht: 2
         criterium: "Een uitgebalanceerde mobiele lay-out (390 px tot desktop) bouwen met doordachte position: absolute coördinaten voor de opduikende typoloops."
       - code: "CRS29"
         gewicht: 1
@@ -112,7 +112,7 @@ indieningen:
         gewicht: 1
         criterium: "Correcte credits en eventuele bronvermeldingen opnemen voor de samenwerking binnen 5BK en 6CRM."
       - code: "GEC01"
-        gewicht: 1
+        gewicht: 2
         criterium: "De finale deadline en alle inleverafspraken voor de expo-lancering stipt naleven."
 draft: false
 ---

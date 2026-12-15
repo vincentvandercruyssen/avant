@@ -3,15 +3,15 @@
   "version": "2.2.0",
   "assignmentId": "6crm-expopagina",
   "classGroup": "6CRM",
-  "lastUpdated": "2026-11-30T14:08:59.349+01:00",
+  "lastUpdated": "2026-12-15T13:17:00.000+01:00",
   "submissions": {
     "onderzoek": {
       "id": "onderzoek",
       "title": "Expopagina Onderzoek",
       "deadline": "30/11",
-      "weight": 3,
+      "weight": 6,
       "criteriaWeights": {
-        "13.01": 1,
+        "13.01": 2,
         "CRS01": 1,
         "CRS02": 1,
         "CRS21": 1,
@@ -26,7 +26,7 @@
           "criteria": [
             {
               "code": "13.01",
-              "gewicht": 1
+              "gewicht": 2
             },
             {
               "code": "CRS01",
@@ -67,7 +67,76 @@
           ]
         }
       ],
-      "evaluations": {}
+      "evaluations": {
+        "0b6de5c593": {
+          "criteriaLevels": {
+            "13.01": 3,
+            "CRS01": 2,
+            "CRS02": 3,
+            "CRS04": 0,
+            "CRS21": 2,
+            "CRS25": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je vergeleek drie passende cultuursites overzichtelijk in een tabel en bundelde titel, gedicht, toelichting, kleurenpalet en een haalbaar CSS-zwaartekrachtaccent in lijn met je andere vakken. De klikbare links, lettertypekeuze en kleurverdeling ontbreken wel nog. Ook stond in de bestandsnaam nog BeyondGravity en staat het document niet in je OneDrive-vakmap. Inhoudelijk is dit wel een sterk vertrekpunt.",
+          "scores": {
+            "4.1": 5.5,
+            "4.2": 5,
+            "4.6": 3
+          }
+        },
+        "37bc16a272": {
+          "criteriaLevels": {
+            "13.01": 1,
+            "CRS01": 2,
+            "CRS02": 2,
+            "CRS04": 0,
+            "CRS21": 2,
+            "CRS25": 2,
+            "GEC01": 0
+          },
+          "feedback": "Je schreef een heldere eigen toelichting bij je gedicht en stelde een kleurenpalet met hexcodes samen dat goed aansluit bij de donkerblauwe sfeer uit Beeld. De drie voorbeelden werden echter niet afzonderlijk geanalyseerd en blijven bij vijf korte algemene opmerkingen. Ook je typografische keuzes en naam ontbreken, en een hover-effect werkt beperkt op smartphone. Het onderzoek werd via Te laat ingediend en ontbreekt in OneDrive. Met concretere voorbeelden en een mobielvriendelijke animatie bouw je hier goed op verder.",
+          "scores": {
+            "4.1": 3,
+            "4.2": 4,
+            "4.6": 0
+          }
+        },
+        "bfa5afc5c6": {
+          "criteriaLevels": {
+            "13.01": 1,
+            "CRS01": 1,
+            "CRS02": 1,
+            "CRS04": 0,
+            "CRS21": 1,
+            "CRS25": 2,
+            "GEC01": 2
+          },
+          "feedback": "Je koos drie uiteenlopende websites en verzamelde je gedicht en een eerste toelichting. De websites werden niet afzonderlijk geanalyseerd, waardoor de antwoorden algemeen blijven. Bij het kleurenpalet ontbreken hexcodes en concrete keuzes, en ook het CSS-zwaartekrachtaccent blijft nog vaag. Het werk werd als Word-bestand met afwijkende naam ingediend en staat niet in OneDrive. Met concretere keuzes wordt dit een stuk bruikbaarder.",
+          "scores": {
+            "4.1": 2,
+            "4.2": 3,
+            "4.6": 2
+          }
+        },
+        "d1effb49ee": {
+          "criteriaLevels": {
+            "13.01": 1,
+            "CRS01": 1,
+            "CRS02": 1,
+            "CRS04": 2,
+            "CRS21": 1,
+            "CRS25": 2,
+            "GEC01": 2
+          },
+          "feedback": "Je bundelde titel, gedicht, toelichting en hexcodes. Uit de chatgpt-verwijzingen in de links en de algemene antwoorden blijkt wel dat de website-analyse gegenereerd werd in plaats van zelf op mobiel bekeken. Bovendien botst het warme beige palet met het donkere concept uit Beeld en Motion. In OneDrive staat je document wel tijdig en juist benoemd, maar op Smartschool diende je twee losse Word-bestanden in plaats van één PDF in. Een eigen analyse en consistente stijl geven je een betere basis.",
+          "scores": {
+            "4.1": 2,
+            "4.2": 3,
+            "4.6": 4
+          }
+        }
+      }
     },
     "wireframe": {
       "id": "wireframe",
@@ -126,7 +195,72 @@
           ]
         }
       ],
-      "evaluations": {}
+      "evaluations": {
+        "0b6de5c593": {
+          "criteriaLevels": {
+            "CRS01": 3,
+            "CRS03": 3,
+            "CRS04": 0,
+            "CRS21": 2,
+            "CRS24": 3,
+            "GEC01": 3
+          },
+          "feedback": "Je werkte een overzichtelijk mobiel wireframe uit met alle gevraagde onderdelen, een duidelijke leesflow en goed gespreide typoloops op de hero. Kleurenpalet, contrast en echte teksten zijn proper doorgetrokken vanuit je onderzoek. De typografische hiërarchie tussen tussentitels en broodtekst blijft nog wat vlak, met enkele tikfoutjes (zoals NO LIMITD). Het ontwerpbestand en de PDF ontbreken ook nog in je OneDrive-vakmap. Vormelijk is dit een sterk ontwerp om naar code om te zetten.",
+          "scores": {
+            "4.1": 3,
+            "4.2": 2.5,
+            "4.6": 1.5
+          }
+        },
+        "37bc16a272": {
+          "criteriaLevels": {
+            "CRS01": 3,
+            "CRS03": 2,
+            "CRS04": 0,
+            "CRS21": 1,
+            "CRS24": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je tekende een helder mobiel skelet met alle onderdelen en goede ademruimte voor de typoloops op de hero. De inhoud werd wel opgesplitst over drie pagina's in plaats van één scrollbare expopagina. Omdat je eigen kleurenpalet, typografie en echte teksten ontbreken en er enkel Lorem ipsum staat, is de leesbaarheid niet afgetoetst. Het ontwerpbestand en de PDF ontbreken ook nog in je OneDrive-vakmap. Met één doorlopende pagina en je eigen styling werk je dit vlot verder af.",
+          "scores": {
+            "4.1": 2.5,
+            "4.2": 1.5,
+            "4.6": 1.5
+          }
+        },
+        "bfa5afc5c6": {
+          "criteriaLevels": {
+            "CRS01": 1,
+            "CRS03": 1,
+            "CRS04": 0,
+            "CRS21": 0,
+            "CRS24": 1,
+            "GEC01": 2
+          },
+          "feedback": "Je zette enkele donkere secties onder elkaar, maar header, typoloop-zones, audiospeler, gedicht, toelichting en affiches ontbreken of blijven onherkenbaar. Zonder echte teksten is de leesbaarheid op mobiel niet afgetoetst, en de dunne rode en blauwe lijnen hebben op zwart te weinig contrast. Het ontwerp werd als brede PNG met afwijkende naam ingediend in plaats van een 390 px PDF en staat niet in OneDrive. Op structuur en typografie is er dus nog ruimte om op te bouwen.",
+          "scores": {
+            "4.1": 1,
+            "4.2": 0.5,
+            "4.6": 1
+          }
+        },
+        "d1effb49ee": {
+          "criteriaLevels": {
+            "CRS01": 0,
+            "CRS03": 0,
+            "CRS04": 0,
+            "CRS21": 0,
+            "CRS24": 0,
+            "GEC01": 0
+          },
+          "feedback": "Het ingediende beeld is geen eigen wireframe uit XD of Figma, maar een AI-gegenereerde afbeelding met verminkte tekst in de toelichting (zoals huitert en vistued). Ook de staande collage-hero en typoloop-zones ontbreken, terwijl er een overbodig hamburgermenu staat. Het bestand werd bovendien te laat als losse PNG met standaardnaam ingediend en ontbreekt in OneDrive. Een eigen opbouw in XD of Figma in lijn met je collage vormt de juiste volgende stap.",
+          "scores": {
+            "4.1": 0,
+            "4.2": 0,
+            "4.6": 0
+          }
+        }
+      }
     },
     "oplevering": {
       "id": "oplevering",
@@ -135,7 +269,7 @@
       "weight": 15,
       "criteriaWeights": {
         "CRS21": 1,
-        "CRS24": 1,
+        "CRS24": 2,
         "CRS29": 1,
         "15.04": 1,
         "CRS06": 1,
@@ -146,7 +280,7 @@
         "GEC02": 1,
         "CRS04": 1,
         "CRS05": 1,
-        "GEC01": 1
+        "GEC01": 2
       },
       "clusters": [
         {
@@ -159,7 +293,7 @@
             },
             {
               "code": "CRS24",
-              "gewicht": 1
+              "gewicht": 2
             },
             {
               "code": "CRS29",
@@ -227,7 +361,7 @@
             },
             {
               "code": "GEC01",
-              "gewicht": 1
+              "gewicht": 2
             }
           ]
         }
