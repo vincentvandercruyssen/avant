@@ -1,0 +1,651 @@
+/* Rapportoverzicht: periodepunten en bewerkbare vakcommentaren per leerling */
+
+:root {
+  --lvl-0: #dc2626;
+  --lvl-1: #b45309;
+  --lvl-2: #15803d;
+  --lvl-3: #1d4ed8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --lvl-0: #f87171;
+    --lvl-1: #fbbf24;
+    --lvl-2: #4ade80;
+    --lvl-3: #60a5fa;
+  }
+}
+
+:root:has(#theme [value="☀️"]:checked) {
+  --lvl-0: #dc2626;
+  --lvl-1: #b45309;
+  --lvl-2: #15803d;
+  --lvl-3: #1d4ed8;
+}
+
+:root:has(#theme [value="🌙"]:checked) {
+  --lvl-0: #f87171;
+  --lvl-1: #fbbf24;
+  --lvl-2: #4ade80;
+  --lvl-3: #60a5fa;
+}
+
+/* Zijbalk navigatie */
+header nav#RapportNav {
+  margin-top: 0.75rem;
+  overflow-y: auto;
+  min-height: 0;
+  flex: 1 1 auto;
+}
+
+header nav#RapportNav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+header nav#RapportNav ul + ul {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid color-mix(in srgb, var(--text) 14%, transparent);
+}
+
+header nav#RapportNav li {
+  margin: 0;
+}
+
+header nav#RapportNav a {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.28rem 0.45rem;
+  font-size: 0.8rem;
+  line-height: 1.35;
+  color: color-mix(in srgb, var(--text) 80%, transparent);
+  border-left: 2px solid transparent;
+  text-decoration: none;
+}
+
+header nav#RapportNav a:hover {
+  color: var(--anchor);
+  background: color-mix(in srgb, var(--text) 5%, transparent);
+}
+
+header nav#RapportNav a[aria-current="page"] {
+  color: var(--text);
+  font-weight: 700;
+  border-left-color: var(--anchor);
+  background: color-mix(in srgb, var(--anchor) 10%, transparent);
+}
+
+header nav#RapportNav a > span:first-child {
+  color: inherit;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+header nav#RapportNav a > span:last-child {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  flex: 0 0 auto;
+}
+
+header nav#RapportNav a em {
+  font-style: normal;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--lvl-0);
+  padding: 0 0.28rem;
+  border: 1px solid color-mix(in srgb, var(--lvl-0) 45%, transparent);
+}
+
+header nav#RapportNav a strong {
+  flex: 0 0 auto;
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hoofdcontainer */
+[data-rapport-overzicht] {
+  width: 100%;
+  padding-bottom: 3rem;
+}
+
+[data-rapport-overzicht] :is(h1, h2, h3, h4)::before,
+[data-rapport-overzicht] ul > li::before {
+  content: none;
+  counter-increment: none;
+}
+
+/* Kleurniveaus */
+[data-level="0"] { color: var(--lvl-0); }
+[data-level="1"] { color: var(--lvl-1); }
+[data-level="2"] { color: var(--lvl-2); }
+[data-level="3"] { color: var(--lvl-3); }
+
+/* Bovenbalk */
+[data-rapport-overzicht] > [data-overzicht-balk] {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem 1.25rem;
+  padding: 0 0 0.75rem 0;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--text) 18%, transparent);
+}
+
+[data-rapport-overzicht] > [data-overzicht-balk] > div:first-child {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
+  min-width: 0;
+}
+
+[data-rapport-overzicht] > [data-overzicht-balk] h1 {
+  font-size: 1.8rem;
+  line-height: 1.2;
+  margin: 0;
+}
+
+[data-rapport-overzicht] > [data-overzicht-balk] #rapport-total {
+  font-size: 1.15rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+[data-rapport-overzicht] [data-meta-lijn] {
+  flex: 1 0 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  margin: 0.15rem 0 0 0;
+  font-size: 0.78rem;
+  color: color-mix(in srgb, var(--text) 58%, transparent);
+}
+
+[data-rapport-overzicht] #rapport-save-status[data-status="saved"] {
+  color: var(--lvl-2);
+}
+
+[data-rapport-overzicht] #rapport-save-status[data-status="dirty"],
+[data-rapport-overzicht] #rapport-save-status[data-status="saving"] {
+  color: var(--lvl-1);
+}
+
+[data-rapport-overzicht] #rapport-save-status[data-status="error"] {
+  color: var(--lvl-0);
+}
+
+[data-rapport-overzicht] > [data-overzicht-balk] > div:last-child {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.82rem;
+}
+
+[data-rapport-overzicht] > [data-overzicht-balk] select {
+  display: none;
+  font: inherit;
+  color: var(--text);
+  background: var(--bgcolor);
+  border: 1px solid color-mix(in srgb, var(--text) 25%, transparent);
+  padding: 0.25rem 0.45rem;
+  max-width: 14rem;
+}
+
+[data-rapport-overzicht] > [data-overzicht-balk] label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  cursor: pointer;
+  user-select: none;
+  color: color-mix(in srgb, var(--text) 80%, transparent);
+}
+
+[data-rapport-overzicht] > [data-overzicht-balk] label span {
+  color: inherit;
+}
+
+[data-rapport-overzicht] > [data-overzicht-balk] input[type="checkbox"] {
+  accent-color: var(--anchor);
+  cursor: pointer;
+}
+
+[data-rapport-overzicht] > [data-overzicht-balk] [role="group"] {
+  display: inline-flex;
+  gap: 0.25rem;
+}
+
+[data-rapport-overzicht] button {
+  font: inherit;
+  color: var(--text);
+  background: transparent;
+  border: 1px solid color-mix(in srgb, var(--text) 22%, transparent);
+  padding: 0.2rem 0.55rem;
+  cursor: pointer;
+  line-height: 1.35;
+}
+
+[data-rapport-overzicht] button:hover:not(:disabled) {
+  border-color: var(--anchor);
+  color: var(--anchor);
+}
+
+[data-rapport-overzicht] button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+[data-rapport-overzicht] button[data-copied="true"] {
+  border-color: var(--lvl-2);
+  color: var(--lvl-2);
+}
+
+/* Sectiekoppen */
+[data-rapport-overzicht] section > h2 {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.6rem;
+  font-size: 1.15rem;
+  line-height: 1.3;
+  margin: 0 0 0.75rem 0;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--text) 14%, transparent);
+}
+
+[data-rapport-overzicht] section > h2 small {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: color-mix(in srgb, var(--text) 55%, transparent);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Rapportcommentaar-boxjes (3 vakken) */
+[data-rapport-commentaren] {
+  margin: 0 0 2rem 0;
+}
+
+[data-rapport-commentaren] > div {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+}
+
+[data-comment-card] {
+  padding: 0.75rem 0.9rem;
+  border: 1px solid color-mix(in srgb, var(--text) 16%, transparent);
+  background: color-mix(in srgb, var(--text) 2.5%, transparent);
+}
+
+[data-comment-card] > div:first-child {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.4rem 1rem;
+  margin-bottom: 0.45rem;
+}
+
+[data-comment-card] > div:first-child > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.55rem;
+}
+
+[data-comment-card] h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+[data-comment-card] h3 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+[data-comment-card] h3 a:hover {
+  color: var(--anchor);
+}
+
+[data-comment-card] > div:first-child strong {
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-comment-card] > div:first-child small {
+  font-size: 0.76rem;
+  color: color-mix(in srgb, var(--text) 55%, transparent);
+  font-variant-numeric: tabular-nums;
+}
+
+[data-comment-card] > div:first-child button {
+  font-size: 0.76rem;
+  padding: 0.14rem 0.5rem;
+}
+
+[data-comment-card] textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  font: inherit;
+  font-size: 0.93rem;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bgcolor);
+  border: 1px solid color-mix(in srgb, var(--text) 18%, transparent);
+  padding: 0.55rem 0.65rem;
+  resize: vertical;
+  min-height: 5.5rem;
+}
+
+[data-comment-card] textarea:focus {
+  outline: none;
+  border-color: var(--anchor);
+}
+
+[data-periode-pct] {
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: color-mix(in srgb, var(--text) 52%, transparent);
+  margin-left: 0.45rem;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-zero-pill] {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--lvl-0);
+  padding: 0.02rem 0.35rem;
+  margin-left: 0.35rem;
+  border: 1px solid color-mix(in srgb, var(--lvl-0) 45%, transparent);
+  vertical-align: middle;
+}
+
+/* Compacte puntentabellen */
+[data-puntentabel] {
+  margin: 0 0 2rem 0;
+}
+
+[data-rapport-overzicht] div[data-scroll-table] {
+  overflow-x: auto;
+}
+
+[data-rapport-overzicht] table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+  margin: 0;
+}
+
+[data-rapport-overzicht] th,
+[data-rapport-overzicht] td {
+  padding: 0.36rem 0.45rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--text) 12%, transparent);
+  vertical-align: middle;
+  text-align: right;
+  white-space: nowrap;
+}
+
+[data-rapport-overzicht] th:first-child,
+[data-rapport-overzicht] td:first-child {
+  text-align: left;
+  padding-left: 0;
+  white-space: normal;
+}
+
+[data-rapport-overzicht] th:last-child,
+[data-rapport-overzicht] td:last-child {
+  padding-right: 0;
+  font-weight: 700;
+}
+
+[data-rapport-overzicht] thead th {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: color-mix(in srgb, var(--text) 62%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--text) 28%, transparent);
+  padding-bottom: 0.45rem;
+}
+
+[data-rapport-overzicht] tbody tr[data-vak-row] td {
+  padding-top: 0.75rem;
+  padding-bottom: 0.3rem;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: color-mix(in srgb, var(--text) 65%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--text) 22%, transparent);
+}
+
+[data-rapport-overzicht] tbody tr[data-clickable] {
+  cursor: pointer;
+}
+
+[data-rapport-overzicht] tbody tr[data-clickable]:hover {
+  background: color-mix(in srgb, var(--text) 5%, transparent);
+}
+
+[data-rapport-overzicht] tbody tr[data-zero] {
+  background: color-mix(in srgb, var(--lvl-0) 7%, transparent);
+}
+
+[data-rapport-overzicht] tbody tr[data-kind="proces"] td:first-child {
+  color: color-mix(in srgb, var(--text) 74%, transparent);
+}
+
+[data-rapport-overzicht] td small {
+  color: color-mix(in srgb, var(--text) 55%, transparent);
+  font-size: 0.78em;
+  font-weight: 400;
+  margin-left: 0.4ch;
+}
+
+[data-rapport-overzicht] td[data-empty] {
+  color: color-mix(in srgb, var(--text) 28%, transparent);
+}
+
+[data-rapport-overzicht] tfoot td {
+  border-top: 1px solid color-mix(in srgb, var(--text) 28%, transparent);
+  border-bottom: none;
+  padding-top: 0.5rem;
+  font-weight: 700;
+}
+
+[data-rapport-overzicht] tfoot tr[data-jaar-row] td {
+  border-top: 1px solid color-mix(in srgb, var(--text) 14%, transparent);
+  padding-top: 0.35rem;
+}
+
+/* Feedbacksecties per vak */
+[data-rapport-overzicht] section[data-opdracht] {
+  margin: 0 0 1.8rem 0;
+}
+
+[data-rapport-overzicht] article[data-indiening] {
+  margin: 0 0 0.85rem 0;
+  padding: 0.1rem 0 0.1rem 0.85rem;
+  border-left: 3px solid color-mix(in srgb, var(--text) 20%, transparent);
+}
+
+[data-rapport-overzicht] article[data-indiening][data-level="0"] { border-left-color: var(--lvl-0); }
+[data-rapport-overzicht] article[data-indiening][data-level="1"] { border-left-color: var(--lvl-1); }
+[data-rapport-overzicht] article[data-indiening][data-level="2"] { border-left-color: var(--lvl-2); }
+[data-rapport-overzicht] article[data-indiening][data-level="3"] { border-left-color: var(--lvl-3); }
+
+[data-rapport-overzicht] article[data-indiening] > div:first-child {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+  margin-bottom: 0.25rem;
+}
+
+[data-rapport-overzicht] article[data-indiening] h3 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--text);
+}
+
+[data-rapport-overzicht] article[data-indiening][data-kind="proces"] h3 {
+  font-weight: 600;
+  color: color-mix(in srgb, var(--text) 78%, transparent);
+}
+
+[data-rapport-overzicht] article[data-indiening] h3 small {
+  font-weight: 400;
+  color: color-mix(in srgb, var(--text) 55%, transparent);
+  margin-left: 0.4ch;
+}
+
+[data-rapport-overzicht] article[data-indiening] > div:first-child > span {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.65rem;
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-rapport-overzicht] article[data-indiening] > div:first-child > span a {
+  font-size: 0.75rem;
+  color: color-mix(in srgb, var(--text) 55%, transparent);
+}
+
+[data-rapport-overzicht] article[data-indiening] > div:first-child > span a:hover {
+  color: var(--anchor);
+}
+
+[data-rapport-overzicht] article[data-indiening] > p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--text);
+  max-width: 78ch;
+}
+
+[data-rapport-overzicht] article[data-indiening][data-kind="proces"] > p {
+  color: color-mix(in srgb, var(--text) 84%, transparent);
+  font-size: 0.88rem;
+}
+
+/* Alle commentaren overzicht */
+[data-student-comm-block] {
+  margin: 0 0 1.8rem 0;
+}
+
+[data-student-comm-block] > h2 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+[data-student-comm-block] > h2 a:hover {
+  color: var(--anchor);
+}
+
+[data-comm-item] {
+  margin: 0 0 0.75rem 0;
+  padding: 0.5rem 0.75rem;
+  border-left: 3px solid color-mix(in srgb, var(--text) 20%, transparent);
+  background: color-mix(in srgb, var(--text) 2.5%, transparent);
+}
+
+[data-comm-item] > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.4rem 1rem;
+  margin-bottom: 0.25rem;
+}
+
+[data-comm-item] h3 {
+  font-size: 0.88rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+[data-comm-item] h3 strong {
+  margin-left: 0.45rem;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-comm-item] > div > span {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  font-size: 0.76rem;
+}
+
+[data-comm-item] > div > span small {
+  color: color-mix(in srgb, var(--text) 55%, transparent);
+}
+
+[data-comm-item] p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  max-width: 82ch;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  [data-rapport-overzicht] > [data-overzicht-balk] select {
+    display: inline-block;
+  }
+}
+
+/* Afdrukweergave */
+@media print {
+  body {
+    display: block;
+    max-width: none;
+    background: #fff;
+    color: #111;
+  }
+
+  body::after,
+  header,
+  #theme,
+  footer,
+  [data-rapport-overzicht] > [data-overzicht-balk] > div:last-child,
+  [data-rapport-overzicht] button,
+  [data-rapport-overzicht] article[data-indiening] > div:first-child > span a,
+  [data-rapport-overzicht] #rapport-save-status {
+    display: none !important;
+  }
+
+  main {
+    margin: 0;
+    padding: 0;
+    background: #fff;
+  }
+
+  [data-comment-card],
+  [data-comm-item],
+  [data-student-comm-block],
+  [data-rapport-overzicht] section[data-opdracht],
+  [data-rapport-overzicht] article[data-indiening] {
+    break-inside: avoid;
+  }
+
+  [data-comment-card] textarea {
+    border: none;
+    padding: 0;
+    background: transparent;
+    resize: none;
+  }
+}

@@ -124,12 +124,25 @@
       {{ $overzichtSection := .Site.GetPage "section" "overzicht" }}
       {{ if and $overzichtSection (gt (len $overzichtSection.RegularPages) 0) }}
         {{ $jaarplanPages := where $overzichtSection.RegularPages "Layout" "jaarplanning" }}
-        {{ $presentatiePages := where $overzichtSection.RegularPages "Layout" "ne" "jaarplanning" }}
+        {{ $rapportPages := where $overzichtSection.RegularPages "Layout" "rapport-overzicht" }}
+        {{ $presentatiePages := where (where $overzichtSection.RegularPages "Layout" "ne" "jaarplanning") "Layout" "ne" "rapport-overzicht" }}
         {{ if gt (len $jaarplanPages) 0 }}
           <div>
             <h2>Jaarplanning</h2>
             <ul>
               {{ range sort $jaarplanPages "Params.klas" "asc" }}
+                <li>
+                  <a href="{{ .RelPermalink }}">{{ with .Params.klas }}{{ . }} · {{ end }}{{ .Title }}</a>
+                </li>
+              {{ end }}
+            </ul>
+          </div>
+        {{ end }}
+        {{ if gt (len $rapportPages) 0 }}
+          <div>
+            <h2>Rapportoverzichten</h2>
+            <ul>
+              {{ range sort $rapportPages "Params.tot" "asc" }}
                 <li>
                   <a href="{{ .RelPermalink }}">{{ with .Params.klas }}{{ . }} · {{ end }}{{ .Title }}</a>
                 </li>
@@ -452,7 +465,8 @@
 {{ $overzichtSection := .Site.GetPage "section" "overzicht" }}
 {{ if and $overzichtSection (gt (len $overzichtSection.RegularPages) 0) }}
   {{ $jaarplanPages := where $overzichtSection.RegularPages "Layout" "jaarplanning" }}
-  {{ $presentatiePages := where $overzichtSection.RegularPages "Layout" "ne" "jaarplanning" }}
+  {{ $rapportPages := where $overzichtSection.RegularPages "Layout" "rapport-overzicht" }}
+  {{ $presentatiePages := where (where $overzichtSection.RegularPages "Layout" "ne" "jaarplanning") "Layout" "ne" "rapport-overzicht" }}
   {{ if gt (len $jaarplanPages) 0 }}
   <section>
     <h2>Jaarplanning</h2>
@@ -462,6 +476,22 @@
         {{ range sort $jaarplanPages "Params.klas" "asc" }}
         <div>
           <a href="{{ .RelPermalink }}">{{ with .Params.klas }}{{ . }} · {{ end }}{{ .Title }}</a>
+        </div>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+  {{ end }}
+  {{ if gt (len $rapportPages) 0 }}
+  <section>
+    <h2>Rapportoverzichten</h2>
+    <div>
+      <h3>Punten &amp; rapportcommentaren per periode</h3>
+      <div class="kolommen">
+        {{ range sort $rapportPages "Params.tot" "asc" }}
+        <div>
+          <a href="{{ .RelPermalink }}">{{ with .Params.klas }}{{ . }} · {{ end }}{{ .Title }}</a>
+          {{ with .Params.afsluiting }}<small>Afsluiting {{ . }}</small>{{ end }}
         </div>
         {{ end }}
       </div>

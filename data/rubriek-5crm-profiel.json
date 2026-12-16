@@ -3,7 +3,7 @@
   "version": "2.2.0",
   "assignmentId": "5crm-profiel",
   "classGroup": "5CRM",
-  "lastUpdated": "2026-10-31T09:41:30.826498+01:00",
+  "lastUpdated": "2026-12-16T20:39:33.839+01:00",
   "submissions": {
     "interview": {
       "id": "interview",
@@ -644,18 +644,18 @@
         },
         "bcfe83d392": {
           "criteriaLevels": {
-            "CRS01": 0,
-            "CRS02": 0,
-            "CRS03": 0,
+            "CRS01": 2,
+            "CRS02": 1,
+            "CRS03": 1,
             "CRS04": 0,
-            "CRS24": 0,
-            "CRS25": 0,
+            "CRS24": 1,
+            "CRS25": 3,
             "GEC01": 0
           },
-          "feedback": "De opdracht werd nog niet ingediend. Te remediëren via de te laat-map op Smartschool.",
+          "feedback": "Alle zes de profielonderdelen staan op je schets en het bestand kreeg de gevraagde naam. Er werd geen schermkader rond de pagina getekend en de foto staat gekanteld. De tags h1, h2, ul, ol en li zijn aangeduid, maar img, p en a ontbreken (bij de link staat foutief een ol-lijst). Het wireframe werd pas achteraf tijdens de remediëring ingediend. Inhoudelijk wel een bruikbare basis.",
           "scores": {
-            "4.1": 0,
-            "4.2": 0,
+            "4.1": 1.3,
+            "4.2": 2,
             "4.6": 0
           }
         },
@@ -1241,26 +1241,26 @@
         },
         "bcfe83d392": {
           "criteriaLevels": {
-            "CRS01": 0,
-            "CRS02": 0,
+            "CRS01": 2,
+            "CRS02": 1,
             "CRS04": 0,
-            "CRS06": 0,
-            "CRS18": 0,
-            "CRS20": 0,
+            "CRS06": 1,
+            "CRS18": 1,
+            "CRS20": 1,
             "CRS21": 0,
-            "CRS23": 0,
+            "CRS23": 1,
             "CRS24": 0,
-            "CRS27": 0,
+            "CRS27": 1,
             "GEC01": 0,
             "GEC02": 0
           },
-          "feedback": "De opdracht werd niet ingediend. Te remediëren door in te leveren via de te laat-map op Smartschool.",
+          "feedback": "Je leverde een eerste aanzet in waarin de naam, de foto uit de map images, de hobby's en de top 3 staan. Het bestand style.css bleef echter leeg en werd niet gekoppeld in index.html (enkel in het dubbele bestand VincentW_Profiel-Wireframe.html staat één inline achtergrondkleur). De introductietekst, een werkende inspiratielink en de alt-tekst ontbreken. In de HTML bleven open tags (h2, h4, ul) staan en ontbreken sluitingstags voor body en html. Het werk werd ruim na de deadline ingediend. Goed dat je op de remediëring inging, al vraagt de afwerking nog veel aandacht.",
           "scores": {
-            "4.1": 0,
+            "4.1": 4.5,
             "4.2": 0,
-            "4.3": 0,
-            "4.4": 0,
-            "4.5": 0,
+            "4.3": 3,
+            "4.4": 3,
+            "4.5": 1.5,
             "4.6": 0
           }
         },

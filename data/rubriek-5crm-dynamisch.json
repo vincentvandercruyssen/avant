@@ -3,7 +3,7 @@
   "version": "2.2.0",
   "assignmentId": "5crm-dynamisch",
   "classGroup": "5CRM",
-  "lastUpdated": "2026-12-04T08:36:12.057+01:00",
+  "lastUpdated": "2026-12-16T18:34:00.000+01:00",
   "submissions": {
     "onderzoek": {
       "id": "onderzoek",
@@ -596,32 +596,9 @@
           }
         },
         "9a8226cc52": {
-          "criteriaLevels": {
-            "15.04": 3,
-            "CRS01": 1,
-            "CRS02": 2,
-            "CRS04": 1,
-            "CRS06": 1,
-            "CRS08": 2,
-            "CRS09": 1,
-            "CRS10": 1,
-            "CRS20": 1,
-            "CRS22": 2,
-            "CRS23": 2,
-            "CRS24": 1,
-            "CRS27": 0,
-            "GEC01": 0,
-            "GEC02": 1
-          },
-          "feedback": "Fotografisch goed gezocht, het eindbeeld met de panning op de auto zit in een goede richting. Al zijn nu zowel de camera als het onderwerp in beweging, waardoor ook de achtergrond bewegingsonscherpte krijgt. Hier had je een keuze moeten maken: ofwel het onderwerp, ofwel de achtergrond. Je vijf testshots tonen een gerichte oefening. Het beeld aan de oversteekplaats is fotografisch qua compositie en onderwerp het sterkst, hier had je ook een eindbeeld uit kunnen halen. De testshots-pdf had je eenvoudiger met de Uitvoer-functie van Adobe Bridge kunnen opmaken, deze werd ook niet geëxporteerd naar pdf. Je hebt heel wat tijd gekregen om tijdig te kunnen indienen, neem sneller initiatief om je werk zelfstandig af te werken. Je hebt het werk te laat ingediend met foutieve bestandsnamen.",
-          "scores": {
-            "4.1": 7.5,
-            "4.2": 7.5,
-            "4.3": 7.5,
-            "4.4": 2.5,
-            "4.5": 8.8,
-            "4.6": 2.5
-          }
+          "criteriaLevels": {},
+          "feedback": "Deze indiening kan ik niet verbeteren omdat zowel het eindbeeld als meerdere testshots identiek zijn aan het werk van een medeleerling. Om dit te remediëren maak je eigen opnames en dien je opnieuw in.",
+          "scores": {}
         },
         "bcfe83d392": {
           "criteriaLevels": {
@@ -708,32 +685,9 @@
           }
         },
         "dc2916b34a": {
-          "criteriaLevels": {
-            "15.04": 0,
-            "CRS01": 0,
-            "CRS02": 0,
-            "CRS04": 0,
-            "CRS06": 0,
-            "CRS08": 0,
-            "CRS09": 0,
-            "CRS10": 0,
-            "CRS20": 0,
-            "CRS22": 0,
-            "CRS23": 0,
-            "CRS24": 0,
-            "CRS27": 0,
-            "GEC01": 0,
-            "GEC02": 0
-          },
+          "criteriaLevels": {},
           "feedback": "Deze indiening kan ik niet verbeteren omdat zowel het eindbeeld als meerdere testshots identiek zijn aan het werk van een medeleerling. Om dit te remediëren maak je eigen opnames en dien je opnieuw in.",
-          "scores": {
-            "4.1": 0,
-            "4.2": 0,
-            "4.3": 0,
-            "4.4": 0,
-            "4.5": 0,
-            "4.6": 0
-          }
+          "scores": {}
         }
       }
     }

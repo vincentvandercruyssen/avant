@@ -3,7 +3,7 @@
   "version": "2.2.0",
   "assignmentId": "5crm-poster",
   "classGroup": "5CRM",
-  "lastUpdated": "2026-12-03T21:36:25.723+01:00",
+  "lastUpdated": "2026-12-16T17:37:07.693+01:00",
   "submissions": {
     "oplevering": {
       "id": "oplevering",
@@ -393,28 +393,28 @@
         },
         "dc2916b34a": {
           "criteriaLevels": {
-            "CRS01": 0,
+            "CRS01": 2,
             "CRS02": 0,
             "CRS04": 0,
-            "CRS06": 0,
-            "CRS15": 0,
-            "CRS16": 0,
-            "CRS20": 0,
-            "CRS21": 0,
-            "CRS22": 0,
-            "CRS23": 0,
-            "CRS24": 0,
-            "CRS27": 0,
+            "CRS06": 1,
+            "CRS15": 3,
+            "CRS16": 2,
+            "CRS20": 3,
+            "CRS21": 2,
+            "CRS22": 2,
+            "CRS23": 2,
+            "CRS24": 3,
+            "CRS27": 2,
             "GEC01": 0,
-            "GEC02": 0
+            "GEC02": 2
           },
-          "feedback": "Je werk kan niet volledig verbeterd worden zonder .aep-bestand inbegrepen in het zip-project. Om dit onderdeel te remediëren, dien je het volledige project opnieuw in via de map \"Te laat\".",
+          "feedback": "Je splitste het Illustrator-ontwerp overzichtelijk op. De typografie die de diepte in verdwijnt en het schuivende middenwoord geven een vloeiende animatie met Easy Ease. Motion Tile, Toggle Hold-ritme, een Adjustment Layer en geanimeerde achtergrondkleur ontbreken wel. Het Fog 3D-effect doet trouwens niets op een 2D-laag. Op het einde sluiten enkele lagen net niet aan op het beginframe. De compositie mist de gevraagde naam en het projectbestand zit in de exportmap. Door laattijdig indienen verlies je de punten op inleverafspraken. Grafisch zit je basis zeer goed, al vragen technieken en afspraken nog aandacht.",
           "scores": {
-            "4.1": 0,
-            "4.2": 0,
-            "4.3": 0,
-            "4.4": 0,
-            "4.5": 0,
+            "4.1": 5,
+            "4.2": 11.3,
+            "4.3": 10,
+            "4.4": 12.5,
+            "4.5": 10,
             "4.6": 0
           }
         }

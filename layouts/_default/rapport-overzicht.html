@@ -1,0 +1,181 @@
+{{ define "title" }}{{ .Params.klas | default "5CRM" }} · {{ .Title }} — Rapportoverzicht{{ end }}
+
+{{ define "header" }}
+<div class="fixed">
+  <h1>
+    <span class="vaknaam">{{ .Params.klas | default "5CRM" }}{{ with .Params.schooljaar }} · {{ . }}{{ end }}</span>
+    <span class="opdrachtnaam">{{ .Title }}</span>
+  </h1>
+  <a href="{{ "" | relURL }}" class="terug-link">← Terug naar start</a>
+  {{ if eq hugo.Environment "development" }}
+    {{ $curPath := .RelPermalink }}
+    {{ $curKlas := upper (.Params.klas | default "5CRM") }}
+    {{ $curJaar := .Params.schooljaar | default "" }}
+    {{ with site.GetPage "section" "overzicht" }}
+      {{ range sort (where .RegularPages "Layout" "rapport-overzicht") "Params.tot" "asc" }}
+        {{ $pKlas := upper (.Params.klas | default "") }}
+        {{ $pJaar := .Params.schooljaar | default "" }}
+        {{ if and (ne .RelPermalink $curPath) (eq $pKlas $curKlas) (or (eq $curJaar "") (eq $pJaar $curJaar)) }}
+          <a href="{{ .RelPermalink }}" class="terug-link" data-rapport-switch>→ {{ $pKlas }} · {{ .Title }}</a>
+        {{ end }}
+      {{ end }}
+    {{ end }}
+  <nav id="RapportNav" aria-label="Leerlingen"></nav>
+  {{ end }}
+</div>
+{{ end }}
+
+{{ define "main" }}
+{{ $klas := upper (.Params.klas | default "5CRM") }}
+{{ $schooljaar := .Params.schooljaar | default "" }}
+{{ $van := .Params.van | default "2000-01-01" }}
+{{ $tot := .Params.tot | default "2099-12-31" }}
+{{ $afsluiting := .Params.afsluiting | default "" }}
+{{ $periodeLabel := .Params.periode_label | default .Title }}
+{{ $datafile := .Params.datafile | default (printf "rapport-%s-%s" (lower $klas) (urlize .Title)) }}
+{{ $savedData := index site.Data $datafile | default dict }}
+
+{{ if eq hugo.Environment "development" }}
+  {{/* Verzamel alle opdrachten en indieningen binnen [van, tot] voor de drie vakken */}}
+  {{ $vakOrder := slice "beeld" "motion" "web-story" }}
+  {{ $assignments := slice }}
+
+  {{ range $vakKey := $vakOrder }}
+    {{ range sort site.RegularPages "Date" "asc" }}
+      {{ if and (not (in .RelPermalink "/cursus/")) (not (in .RelPermalink "/doelen/")) (not (in .RelPermalink "/overzicht/")) }}
+        {{ $pKlas := upper (.Params.klas | default "") }}
+        {{ if not $pKlas }}
+          {{ if in (lower .RelPermalink) "/5crm/" }}{{ $pKlas = "5CRM" }}{{ end }}
+          {{ if in (lower .RelPermalink) "/6crm/" }}{{ $pKlas = "6CRM" }}{{ end }}
+        {{ end }}
+        {{ $pVak := lower (.Params.vak | default "") }}
+        {{ if eq $pVak "web" }}{{ $pVak = "web-story" }}{{ end }}
+        {{ $pJaar := .Params.schooljaar | default "" }}
+
+        {{ if and (eq $pKlas $klas) (eq $pVak $vakKey) (or (eq $schooljaar "") (eq $pJaar $schooljaar)) }}
+          {{ $slug := .File.ContentBaseName | default .Slug | default "opdracht" }}
+          {{ $assignmentId := printf "%s-%s" (lower $klas) $slug }}
+          {{ $rubriekKey := printf "rubriek-%s" $assignmentId }}
+          {{ $rubriekData := index site.Data $rubriekKey }}
+
+          {{ if and $rubriekData $rubriekData.submissions }}
+            {{ $matchedSubs := slice }}
+
+            {{ with .Params.indieningen }}
+              {{ range . }}
+                {{ $sid := .id }}
+                {{ $rawDl := printf "%v" (.deadline | default "") }}
+                {{ $isoDl := "" }}
+                {{ if ge (len $rawDl) 10 }}
+                  {{ $isoDl = substr $rawDl 0 10 }}
+                {{ end }}
+                {{ if and $isoDl (le $isoDl $tot) }}
+                  {{ with index $rubriekData.submissions $sid }}
+                    {{ $inPeriode := ge $isoDl $van }}
+                    {{ $subWithIso := merge . (dict "isoDeadline" $isoDl "inPeriode" $inPeriode) }}
+                    {{ $matchedSubs = $matchedSubs | append $subWithIso }}
+                  {{ end }}
+                {{ end }}
+              {{ end }}
+            {{ else }}
+              {{ $rawDl := printf "%v" (.Params.deadline | default "") }}
+              {{ $isoDl := "" }}
+              {{ if ge (len $rawDl) 10 }}
+                {{ $isoDl = substr $rawDl 0 10 }}
+              {{ end }}
+              {{ if and $isoDl (le $isoDl $tot) }}
+                {{ $inPeriode := ge $isoDl $van }}
+                {{ range $sid, $sub := $rubriekData.submissions }}
+                  {{ $subWithIso := merge $sub (dict "isoDeadline" $isoDl "inPeriode" $inPeriode) }}
+                  {{ $matchedSubs = $matchedSubs | append $subWithIso }}
+                {{ end }}
+              {{ end }}
+            {{ end }}
+
+            {{ if gt (len $matchedSubs) 0 }}
+              {{ $puntenUrl := "" }}
+              {{ with .OutputFormats.Get "Puntenverdeling" }}
+                {{ $puntenUrl = .RelPermalink }}
+              {{ end }}
+
+              {{ $vakLabel := index site.Params.sectionNames $vakKey | default ($vakKey | title) }}
+              {{ $assignments = $assignments | append (dict
+                "id" $assignmentId
+                "slug" $slug
+                "title" .Title
+                "thema" (.Params.thema | default "")
+                "vak" $vakKey
+                "vakLabel" $vakLabel
+                "permalink" .RelPermalink
+                "puntenverdelingUrl" $puntenUrl
+                "submissions" $matchedSubs
+              ) }}
+            {{ end }}
+          {{ end }}
+        {{ end }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+
+  {{ $encData := index site.Data "leerlingen_enc" | default (index site.Data "leerlingen.enc") | default dict }}
+
+  <article data-rapport-overzicht
+           data-klas="{{ $klas }}"
+           data-schooljaar="{{ $schooljaar }}"
+           data-title="{{ .Title }}"
+           data-periode-label="{{ $periodeLabel }}"
+           data-van="{{ $van }}"
+           data-tot="{{ $tot }}"
+           data-afsluiting="{{ $afsluiting }}"
+           data-datafile="{{ $datafile }}">
+    <div data-overzicht-balk>
+      <div>
+        <h1 id="rapport-heading">{{ $klas }} · {{ $periodeLabel }}</h1>
+        <span id="rapport-total" hidden></span>
+        <p data-meta-lijn>
+          {{- with $afsluiting }}<span>Afsluiting {{ . }}</span>{{ end -}}
+          <span id="rapport-save-status" data-status="connecting">Lokaal verbinden…</span>
+        </p>
+      </div>
+      <div>
+        <select id="rapport-student-select" aria-label="Kies leerling of overzicht"></select>
+        <label>
+          <input type="checkbox" id="rapport-only-final">
+          <span>Enkel opleveringen</span>
+        </label>
+        <div role="group" aria-label="Navigeer tussen leerlingen">
+          <button type="button" id="rapport-prev" title="Vorige leerling (←)">←</button>
+          <button type="button" id="rapport-next" title="Volgende leerling (→)">→</button>
+        </div>
+        <button type="button" id="rapport-print" title="Pagina afdrukken">Afdrukken</button>
+      </div>
+    </div>
+
+    <div id="rapport-content">
+      <p>Gegevens laden…</p>
+    </div>
+  </article>
+
+  <script id="rapport-encrypted-students" type="application/json">
+    {{ $encData | jsonify | safeJS }}
+  </script>
+  <script id="rapport-assignments-data" type="application/json">
+    {{ $assignments | jsonify | safeJS }}
+  </script>
+  <script id="rapport-saved-data" type="application/json">
+    {{ $savedData | jsonify | safeJS }}
+  </script>
+
+  {{- with resources.Get "css/rapport-overzicht.css" }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}?v={{ now.Unix }}">
+  {{- end }}
+  {{- with resources.Get "js/rapport-overzicht.js" }}
+    <script src="{{ .RelPermalink }}?v={{ now.Unix }}" defer></script>
+  {{- end }}
+{{ else }}
+  <article data-rapport-overzicht>
+    <h1>{{ $klas }} · {{ $periodeLabel }}</h1>
+    <p>Dit rapportoverzicht is enkel lokaal beschikbaar voor de leerkracht.</p>
+  </article>
+{{ end }}
+{{ end }}
