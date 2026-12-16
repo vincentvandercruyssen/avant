@@ -27,7 +27,7 @@ indieningen:
         criterium: "Drie digitale expo's, poëziepagina's of mobiele artiestenwebsites doelgericht onderzoeken en analyseren op smartphoneformaat."
       - code: "CRS01"
         gewicht: 1
-        criterium: "De productievereisten (mobile-first, mappenstructuur, bestandsconventies) en naamgeving toepassen in VoornaamA_Expopagina-Onderzoek.pdf."
+        criterium: "De productievereisten (mobile-first, mappenstructuur, bestandsconventies) en naamgeving verwerken."
       - code: "CRS02"
         gewicht: 1
         criterium: "Doelgericht HTML5-media-elementen (video, audio) en een eigen CSS-zwaartekrachtaccent plannen in functie van de mobiele expopagina."
@@ -61,10 +61,10 @@ indieningen:
         criterium: "Typografische hiërarchie, contrast en leesbaarheid van titel, gedicht en toelichting helder aftoetsen op smartphoneformaat."
       - code: "CRS24"
         gewicht: 1
-        criterium: "Een heldere verticale leesflow en voldoende ademruimte tussen de overlay-typoloops en de collage-hero uitwerken."
+        criterium: "Een duidelijke verticale leesvolgorde en voldoende witruimte tussen de overlay-typoloops en de collage-hero uitwerken."
       - code: "CRS04"
         gewicht: 1
-        criterium: "Het ontwerpbestand en de PDF-export overzichtelijk en tijdig beheren in de map 01_onderzoek op OneDrive."
+        criterium: "Het ontwerpbestand en de PDF-export overzichtelijk en tijdig beheren in OneDrive."
       - code: "GEC01"
         gewicht: 1
         criterium: "De tussentijdse deadline en inleverafspraken voor het wireframe stipt naleven."
