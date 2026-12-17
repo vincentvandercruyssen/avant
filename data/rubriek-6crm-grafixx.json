@@ -3,7 +3,7 @@
   "version": "2.2.0",
   "assignmentId": "6crm-grafixx",
   "classGroup": "6CRM",
-  "lastUpdated": "2026-12-16T14:56:38.866+01:00",
+  "lastUpdated": "2026-12-17T15:10:10.681+01:00",
   "submissions": {
     "vlog": {
       "id": "vlog",
@@ -111,6 +111,11 @@
         }
       ],
       "evaluations": {
+        "0b6de5c593": {
+          "criteriaLevels": {},
+          "feedback": "",
+          "scores": {}
+        },
         "37bc16a272": {
           "criteriaLevels": {
             "13.01": 2,
@@ -138,23 +143,23 @@
         },
         "bfa5afc5c6": {
           "criteriaLevels": {
-            "13.01": 2,
+            "13.01": 3,
             "15.04": 3,
             "16.02": 2,
-            "16.04": 2,
-            "CRS01": 1,
+            "16.04": 3,
+            "CRS01": 2,
             "CRS04": 3,
             "CRS14": 2,
             "CRS20": 2,
-            "CRS21": 0,
+            "CRS21": 2,
             "CRS27": 3,
             "GEC01": 3,
             "GEC02": 2
           },
-          "feedback": "Je filmde rustig en verzorgd met oog voor detail, waardoor de tentoonstellingen, boekshop, drukworkshop en screening mooi in beeld komen onder passende pianomuziek. Drie gevraagde onderdelen ontbreken wel: beelden van een lezing, iemand aan het woord en ondersteunende typografie. Daarnaast blijft het grote Alight Motion-watermerk doorheen de hele video storend aanwezig. Visueel en qua tempo een degelijke basis waarop je met die extra lagen vlot verder kan bouwen.",
+          "feedback": "Je filmde rustig en verzorgd met oog voor detail, waardoor het festival mooi in beeld komt onder de muziek. Ook het tempo en de afwisseling tussen overzicht en details zitten goed. Enkel het grote Alight Motion-watermerk blijft doorheen de hele video wat storend aanwezig. Visueel een knappe en verzorgde vlog.",
           "scores": {
-            "4.1": 1.5,
-            "4.2": 1,
+            "4.1": 2.5,
+            "4.2": 2.5,
             "4.3": 2.5,
             "4.4": 2.5,
             "4.5": 2,
@@ -167,29 +172,24 @@
             "15.04": 2,
             "16.02": 2,
             "16.04": 2,
-            "CRS01": 1,
+            "CRS01": 2,
             "CRS04": 3,
             "CRS14": 2,
             "CRS20": 2,
-            "CRS21": 0,
+            "CRS21": 2,
             "CRS27": 3,
             "GEC01": 3,
             "GEC02": 1
           },
-          "feedback": "Fijn dat je eerlijk liet weten hoe de dag verlopen is en toch op tijd een samenhangend filmpje monteerde. De muziek en speelse overgangen geven de beelden van de expo, screenings en workshop een aangenaam ritme. Enkele onderdelen en ondersteunende typografie ontbreken nog, en door de lage bitrate oogt de 4K-export zichtbaar korrelig en blokkerig. Met iets verzorgdere exportinstellingen en een paar tussentitels win je meteen aan afwerking.",
+          "feedback": "Jammer dat je niet veel van de expo kon meepikken, maar fijn dat je toch een eigen, samenhangende montage maakte. De muziek en speelse overgangen geven de beelden een aangenaam ritme. Door de lage bitrate oogt de 4K-export wel zichtbaar korrelig en blokkerig. Met verzorgdere exportinstellingen win je meteen aan afwerking, verder een mooie inspanning.",
           "scores": {
-            "4.1": 1.5,
-            "4.2": 1,
+            "4.1": 2,
+            "4.2": 2,
             "4.3": 2,
             "4.4": 2.5,
             "4.5": 1.5,
             "4.6": 3
           }
-        },
-        "0b6de5c593": {
-          "scores": {},
-          "criteriaLevels": {},
-          "feedback": ""
         }
       }
     }

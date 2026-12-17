@@ -3,7 +3,7 @@
   "version": "2.2.0",
   "assignmentId": "5crm-grafixx",
   "classGroup": "5CRM",
-  "lastUpdated": "2026-12-10T16:05:00.000+01:00",
+  "lastUpdated": "2026-12-17T12:38:00.000+01:00",
   "submissions": {
     "vlog": {
       "id": "vlog",
@@ -126,7 +126,7 @@
             "CRS04": 2,
             "GEC01": 3
           },
-          "feedback": "Je brengt een levendige, persoonlijke vlog waarin bijna alle festivalonderdelen terugkomen, met een fijne mix van muziek, lezing, eigen workshopwerk en een spontaan interview. Met bijna twee minuten loopt het filmpje wel wat uit tegenover de gevraagde minuut, en op het einde sloop er nog één los beeld van een vuilnisbak tussen. Let bij het exporteren ook op Full HD-resolutie en een .mp4-extensie. Verder een sterk en aangenaam verslag.",
+          "feedback": "Je brengt een levendige, persoonlijke vlog waarin bijna alle festivalonderdelen terugkomen, met een spontaan interview als fijne uitschieter. Met bijna twee minuten loopt het filmpje wel wat uit tegenover de gevraagde minuut, en op het einde sloop er nog één los beeld van een vuilnisbak tussen. Bij de export ontbreken nog de Full HD-resolutie en de .mp4-extensie. Verder een sterk en aangenaam verslag.",
           "scores": {
             "4.1": 2.5,
             "4.2": 3,
@@ -151,7 +151,7 @@
             "CRS04": 2,
             "GEC01": 3
           },
-          "feedback": "Je vlog geeft in een minuut een duidelijk overzicht van het festival, met tentoonstellingen, lezing, screening, workshop en een kort interview. Het fragment van de screening staat wel nog gedraaid en tijdens het interview overstemt de muziek de stem. Ondersteunende typografie beperkt zich tot het openingsscherm en bij de export ontbreekt de .mp4-extensie. Met wat extra aandacht voor afwerking en geluidsbalans til je dit vlot hoger.",
+          "feedback": "Je vlog geeft in een minuut een duidelijk overzicht van het festival. Het fragment van de screening staat wel nog gedraaid en tijdens het interview overstemt de muziek de stem. Ondersteunende typografie beperkt zich tot het openingsscherm. Bij de export ontbreekt bovendien de .mp4-extensie. Met wat extra aandacht voor afwerking en geluidsbalans til je dit vlot hoger.",
           "scores": {
             "4.1": 2,
             "4.2": 1.5,
@@ -163,26 +163,26 @@
         },
         "d61daca6ab": {
           "criteriaLevels": {
-            "13.01": 1,
-            "CRS01": 0,
-            "16.04": 1,
+            "13.01": 2,
+            "CRS01": 1,
+            "16.04": 2,
             "CRS21": 0,
             "15.04": 1,
-            "CRS14": 0,
+            "CRS14": 1,
             "CRS20": 1,
             "CRS27": 2,
-            "16.02": 1,
-            "GEC02": 0,
+            "16.02": 2,
+            "GEC02": 1,
             "CRS04": 2,
             "GEC01": 3
           },
-          "feedback": "Je verzamelde beelden van de screening, workshop en lezing, maar de montage is nog niet afgewerkt. De video staat in 16:9 in plaats van staand en duurt ruim twee minuten. Halverwege herhaalt hetzelfde fragment en op het einde zit een lang zwart stuk zonder geluid. Typografie, een interview en beelden van de shop ontbreken. Door je montage voor de export rustig na te kijken kan je hier nog veel winst boeken.",
+          "feedback": "Je verzamelde bruikbaar beeldmateriaal van het festival, maar de montage is nog niet afgewerkt. De video staat in 16:9 in plaats van staand en duurt ruim twee minuten. Halverwege herhaalt hetzelfde fragment en op het einde zit een zwart stuk zonder geluid. Typografie, een interview en beelden van de shop ontbreken. Door je montage voor de export rustig na te kijken kan je hier nog veel winst boeken.",
           "scores": {
-            "4.1": 0.5,
-            "4.2": 0.5,
-            "4.3": 0.5,
+            "4.1": 1.5,
+            "4.2": 1,
+            "4.3": 1,
             "4.4": 1.5,
-            "4.5": 0.5,
+            "4.5": 1.5,
             "4.6": 2.5
           }
         },
@@ -201,7 +201,7 @@
             "CRS04": 2,
             "GEC01": 3
           },
-          "feedback": "Je leverde een propere, vlot gemonteerde vlog af met een leuke persoonlijke toon en zelfs muziekvermelding in beeld. Het Grafixx-gedeelte blijft mooi rond de minuut en toont tentoonstellingen, screenings, stempelworkshop en lezing, al ontbreken een interview en beelden van de shop. Het bonusstukje op het einde rekt de video wel wat uit, en geef je export voortaan een herkenbare bestandsnaam. Verder verzorgd en aangenaam gemonteerd.",
+          "feedback": "Je leverde een propere, vlot gemonteerde vlog af met een leuke persoonlijke toon en muziekvermelding in beeld. Het Grafixx-gedeelte blijft mooi rond de minuut, al ontbreken nog een interview en beelden van de shop. Het bonusstukje op het einde rekt de duur wat uit, maar is op zich een leuke extra. De export kreeg wel geen herkenbare bestandsnaam. Verder verzorgd en aangenaam gemonteerd.",
           "scores": {
             "4.1": 2,
             "4.2": 2.5,
@@ -226,7 +226,7 @@
             "CRS04": 2,
             "GEC01": 3
           },
-          "feedback": "Inhoudelijk is je vlog bij de volledigste van de klas: tentoonstellingen, close-ups, shop, workshop, screening, lezing en een goed verstaanbaar interview zitten er allemaal in, met een rustige soundtrack die mooi in balans blijft. Alleen ontbreekt elke vorm van typografie en werd de video op een lage resolutie (356 × 480 px) zonder .mp4-extensie geëxporteerd. Met een minuut als richtduur kon de lezing ook korter. Inhoudelijk sterk, technisch nog bij te sturen.",
+          "feedback": "Inhoudelijk is je vlog helemaal volledig, met een goed verstaanbaar interview en een rustige soundtrack die mooi in balans blijft. Alleen ontbreekt elke vorm van typografie en met een minuut als richtduur kon de lezing wat korter. Technisch werd de video op een lage resolutie (356 × 480 px) en zonder .mp4-extensie geëxporteerd. Inhoudelijk sterk, technisch nog bij te sturen.",
           "scores": {
             "4.1": 2,
             "4.2": 1,
@@ -251,7 +251,7 @@
             "CRS04": 3,
             "GEC01": 3
           },
-          "feedback": "De rustige camerabewegingen en klassieke muziek geven je impressie van de tentoonstellingen, screenings en kleiworkshop een fijne sfeer. De video werd wel liggend in 16:9 geëxporteerd, waardoor er links en rechts brede zwarte balken ontstaan, en blijft met 40 seconden aan de korte kant. De lezing, shop en iemand aan het woord ontbreken, en de enige tekst blijft de hele video onveranderd staan. Qua sfeer een goed vertrekpunt, inhoudelijk en technisch nog verder uit te bouwen.",
+          "feedback": "De rustige camerabewegingen en klassieke muziek geven je sfeerimpressie van het festival een fijne toon. Inhoudelijk ontbreken wel de lezing, de shop en iemand aan het woord, en de enige tekst blijft de hele video onveranderd staan. De video werd bovendien liggend in 16:9 geëxporteerd met brede zwarte balken en blijft met 40 seconden wat kort. Qua sfeer een goed vertrekpunt, inhoudelijk en technisch nog verder uit te bouwen.",
           "scores": {
             "4.1": 1,
             "4.2": 1.5,
@@ -259,6 +259,131 @@
             "4.4": 2,
             "4.5": 1.5,
             "4.6": 3
+          }
+        },
+        "dc2916b34a": {
+          "criteriaLevels": {
+            "13.01": 2,
+            "CRS01": 1,
+            "16.04": 2,
+            "CRS21": 1,
+            "15.04": 2,
+            "CRS14": 2,
+            "CRS20": 2,
+            "CRS27": 2,
+            "16.02": 2,
+            "GEC02": 1,
+            "CRS04": 2,
+            "GEC01": 2
+          },
+          "feedback": "Het ritme van je vlog zit goed en je audiokeuze past mooi bij het geheel. Je intro versterk je met tekst, maar dit mis ik verderop en op het einde. Ook de overgangen mochten wat origineler. Met extra tekst en creatievere overgangen had je je beelden sterker kunnen ondersteunen.",
+          "scores": {
+            "4.1": 1.5,
+            "4.2": 1.5,
+            "4.3": 2,
+            "4.4": 2,
+            "4.5": 1.5,
+            "4.6": 2
+          }
+        },
+        "60c8618064": {
+          "criteriaLevels": {
+            "13.01": 3,
+            "CRS01": 1,
+            "16.04": 2,
+            "CRS21": 2,
+            "15.04": 2,
+            "CRS14": 2,
+            "CRS20": 1,
+            "CRS27": 2,
+            "16.02": 2,
+            "GEC02": 1,
+            "CRS04": 2,
+            "GEC01": 2
+          },
+          "feedback": "Leuk dat je af en toe versnelt, zo krijg je veel te zien op korte tijd. De afwisseling tussen het interview en het originele geluid van de lezing zorgt voor variatie. Jammer dat je vlog bijna dubbel zo lang is als gevraagd in de briefing. Hierdoor wordt het geheel wat langdradig. Probeer je beelden gerichter te selecteren en de afgesproken lengte te respecteren.",
+          "scores": {
+            "4.1": 2,
+            "4.2": 2,
+            "4.3": 2,
+            "4.4": 1.5,
+            "4.5": 1.5,
+            "4.6": 2
+          }
+        },
+        "9a8226cc52": {
+          "criteriaLevels": {
+            "13.01": 2,
+            "CRS01": 1,
+            "16.04": 2,
+            "CRS21": 1,
+            "15.04": 2,
+            "CRS14": 2,
+            "CRS20": 1,
+            "CRS27": 2,
+            "16.02": 2,
+            "GEC02": 1,
+            "CRS04": 2,
+            "GEC01": 2
+          },
+          "feedback": "Bij de intro is het wat vreemd dat je jezelf toont, maar niets zegt. Een korte inleiding maakt je vlog sterker en kan ook met tekst ondersteund worden. Die tekstuele ondersteuning mis ik verderop in je vlog. Leuk dat je afwisseling brengt met een interview. Jammer dat je geen beelden van de workshops hebt toegevoegd, zo had je een vollediger beeld van het evenement kunnen geven.",
+          "scores": {
+            "4.1": 1.5,
+            "4.2": 1.5,
+            "4.3": 2,
+            "4.4": 1.5,
+            "4.5": 1.5,
+            "4.6": 2
+          }
+        },
+        "0b2d4d6f3a": {
+          "criteriaLevels": {
+            "13.01": 3,
+            "CRS01": 2,
+            "16.04": 2,
+            "CRS21": 3,
+            "15.04": 2,
+            "CRS14": 2,
+            "CRS20": 1,
+            "CRS27": 2,
+            "16.02": 2,
+            "GEC02": 2,
+            "CRS04": 2,
+            "GEC01": 3
+          },
+          "feedback": "Je brengt variatie in je vlog en alle onderdelen komen aan bod. De typografie is een leuke toevoeging en ondersteunt je beelden op een toffe manier. Let wel op de lengte: je vlog mocht ongeveer 1 minuut duren. Volg de briefing goed op en maak gerichte keuzes in je beeldmateriaal, zodat je vlog krachtig en vlot blijft.",
+          "scores": {
+            "4.1": 2.5,
+            "4.2": 2.5,
+            "4.3": 2,
+            "4.4": 1.5,
+            "4.5": 2,
+            "4.6": 2.5
+          }
+        },
+        "bcfe83d392": {
+          "criteriaLevels": {
+            "13.01": 2,
+            "CRS01": 1,
+            "16.04": 2,
+            "CRS21": 2,
+            "15.04": 1,
+            "CRS14": 1,
+            "CRS20": 1,
+            "CRS27": 2,
+            "16.02": 1,
+            "GEC02": 1,
+            "CRS04": 1,
+            "GEC01": 3
+          },
+          "feedback": "Je hebt een leuke intro gemaakt en het ritme zit goed. Ook de audiokeuze en de overlapping van beelden zorgen voor een fijne afwisseling. Op vlak van volledigheid en afwerking kon het beter: je vlog stopt al na 40 seconden, waarna er nog tot 3 minuten zwart beeld volgt. Zorg steeds voor een duidelijk einde en controleer je video voor het indienen.",
+          "scores": {
+            "4.1": 1.5,
+            "4.2": 2,
+            "4.3": 1,
+            "4.4": 1.5,
+            "4.5": 1,
+            "4.6": 2
           }
         }
       }
