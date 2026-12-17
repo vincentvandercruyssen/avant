@@ -606,6 +606,10 @@
             </div>
           </div>
           <textarea
+            id="rapport-comment-${escapeHtml(student.hash)}-${vak.key}"
+            name="rapport-comment-${escapeHtml(student.hash)}-${vak.key}"
+            autocomplete="off"
+            data-student-hash="${escapeHtml(student.hash)}"
             data-comment-input="${vak.key}"
             rows="3"
             placeholder="Schrijf rapportcommentaar voor ${escapeHtml(vak.label)}…">${escapeHtml(val)}</textarea>
@@ -777,10 +781,13 @@
 
     // Bind textareas & copy-knoppen
     container.querySelectorAll('textarea[data-comment-input]').forEach((ta) => {
+      const vakKey = ta.dataset.commentInput;
+      ta.value = commentObj[vakKey] || '';
       autoResizeTextarea(ta);
       ta.addEventListener('input', () => {
-        const vakKey = ta.dataset.commentInput;
-        const obj = getCommentObj(student.hash);
+        const activeStudent = state.students[state.activeStudentIndex];
+        if (!ta.isConnected || !activeStudent || ta.dataset.studentHash !== activeStudent.hash) return;
+        const obj = getCommentObj(activeStudent.hash);
         obj[vakKey] = ta.value;
         autoResizeTextarea(ta);
         const counter = container.querySelector(`[data-word-count="${vakKey}"]`);

@@ -1125,6 +1125,9 @@
         ` : ''}
       </div>
       <textarea id="student-feedback-input" 
+                name="feedback-${escapeHtml(sub.id)}-${escapeHtml(student.hash)}"
+                autocomplete="off"
+                data-student-hash="${escapeHtml(student.hash)}"
                 class="student-feedback-textarea" 
                 rows="4" 
                 placeholder="Typ gerichte individuele feedback voor deze leerling...">${escapeHtml(initialFeedback)}</textarea>
@@ -1165,6 +1168,7 @@
     }
 
     const textarea = feedbackBox.querySelector('textarea');
+    textarea.value = initialFeedback;
     const counter = feedbackBox.querySelector('[data-cel-teller]');
     const autoResize = () => {
       textarea.style.height = 'auto';
@@ -1173,13 +1177,15 @@
     };
 
     textarea.addEventListener('input', () => {
+      const activeStudent = state.students[state.activeStudentIndex];
+      if (!textarea.isConnected || !activeStudent || textarea.dataset.studentHash !== activeStudent.hash) return;
       if (!CSS.supports?.('field-sizing', 'content')) {
         autoResize();
       }
-      if (!subEvals[student.hash]) {
-        subEvals[student.hash] = { scores: {}, criteriaLevels: {} };
+      if (!subEvals[activeStudent.hash]) {
+        subEvals[activeStudent.hash] = { scores: {}, criteriaLevels: {} };
       }
-      subEvals[student.hash].feedback = textarea.value;
+      subEvals[activeStudent.hash].feedback = textarea.value;
       const info = getFeedbackLimitInfo(textarea.value);
       if (counter) counter.textContent = `${info.words}w · ${info.chars}t`;
       if (info.level !== 'ok') {

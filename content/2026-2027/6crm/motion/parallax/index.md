@@ -40,6 +40,7 @@ indieningen:
 
   - id: "ontwerp"
     titel: "Parallax 3.3 Ontwerp"
+    vak: "beeld"
     deadline: 2026-09-15
     lesuren: 4
     gewicht: 9
